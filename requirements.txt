@@ -1,5 +1,5 @@
 # Core Dependencies pinned according to UTS 36120 AT3 Specification
-python-version = "3.12.13"
+# Python version: 3.12.x
 
 # Numerical and Data Analysis
 pandas==2.2.2
