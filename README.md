@@ -118,16 +118,3 @@ Interactive API documentation will be available at: `http://localhost:8000/docs`
    - Set **Health Check Path**: `/health`.
 3. Click **Deploy Web Service**.
 
----
-
-## 👥 GitHub Administrator Access Requirements
-Teaching staff accounts requiring administrator access:
-- `anthony.so@uts.edu.au`
-- `reasmey.tith@uts.edu.au`
-- `nino.eclarin@uts.edu.au`
-- `savinay.singh@uts.edu.au`
-- `thehai.bui@uts.edu.au`
-- `siddharth.arora@uts.edu.au`
-- `sidhant.bajaj@uts.edu.au`
-- `yasi.mohammadi@uts.edu.au`
-- `tyler.htun@uts.edu.au`
