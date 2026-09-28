@@ -1,0 +1,29 @@
+# Core Dependencies pinned according to UTS 36120 AT3 Specification
+python-version = "3.12.13"
+
+# Numerical and Data Analysis
+pandas==2.2.2
+numpy<2.0.0
+scipy>=1.13.0
+
+# Interactive & Notebook
+jupyterlab==4.6.1
+matplotlib==3.11.0
+
+# Machine Learning & MLOps
+scikit-learn==1.6.1
+xgboost==3.3.0
+lightgbm==4.6.0
+optuna==4.9.0
+joblib==1.5.3
+wandb==0.28.0
+lime==0.2.0.1
+# tensorflow==2.21.0  # Optional/deep-learning as listed in spec
+
+# Web & API Frameworks
+streamlit==1.59.0
+fastapi[standard]==0.139.0
+uvicorn==0.50.0
+pydantic>=2.7.0
+requests>=2.32.0
+python-dotenv>=1.0.0

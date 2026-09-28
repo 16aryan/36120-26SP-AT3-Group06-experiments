@@ -1,0 +1,86 @@
+{
+  "project": "Asset Performance Index API",
+  "description": "Predicts the Asset Performance Index (API) of cryptocurrencies 7 days into the future.",
+  "student": "Student A",
+  "role": "Asset Performance Analytics",
+  "target": "Asset Performance Index",
+  "target_type": "Regression",
+  "algorithm": "XGBoost Regressor",
+  "forecast_horizon": 7,
+  "token": "BTC",
+  "owned_features": [
+    "DailyReturn",
+    "Return5",
+    "Return20",
+    "Momentum"
+  ],
+  "features": [
+    "Return20",
+    "TrendStrength",
+    "RelativeVolume",
+    "Volatility20"
+  ],
+  "feature_importance": {
+    "Return20": 0.4095,
+    "TrendStrength": 0.4039,
+    "RelativeVolume": 0.0731,
+    "Volatility20": 0.1135
+  },
+  "best_hyperparameters": {
+    "n_estimators": 100,
+    "max_depth": 2,
+    "learning_rate": 0.03548223149096838,
+    "subsample": 0.8,
+    "colsample_bytree": 0.6,
+    "min_child_weight": 7,
+    "reg_alpha": 0.011407101446268698,
+    "reg_lambda": 0.4962940310018045
+  },
+  "search_space": {
+    "n_estimators": "Integer [100, 600], controls ensemble capacity",
+    "max_depth": "Integer [2, 6], limits tree depth to prevent overfitting on noisy financial data",
+    "learning_rate": "Log-uniform [0.01, 0.2], shrinkage rate for gradient boosting steps",
+    "subsample": "Uniform [0.6, 1.0], row sampling ratio per boosting round",
+    "colsample_bytree": "Uniform [0.6, 1.0], feature subsampling ratio per tree",
+    "min_child_weight": "Integer [1, 8], minimum sum of instance weight in a leaf",
+    "reg_alpha": "Log-uniform [0.001, 10.0], L1 regularization to encourage feature sparsity",
+    "reg_lambda": "Log-uniform [0.001, 10.0], L2 regularization on leaf weights"
+  },
+  "evaluation_metrics": {
+    "naive_baseline": {
+      "rmse": 14.7752,
+      "mae": 11.4091,
+      "r2": 0.2874
+    },
+    "default_xgboost": {
+      "rmse": 15.4184,
+      "mae": 11.6636,
+      "r2": 0.224
+    },
+    "tuned_xgboost": {
+      "rmse": 13.8031,
+      "mae": 10.3357,
+      "r2": 0.3781
+    }
+  },
+  "sample_prediction": {
+    "prediction": 58.77,
+    "forecast_horizon": 7,
+    "date": "2026-09-28 00:00:00+00:00"
+  },
+  "data_summary": {
+    "total_records": 721,
+    "start_date": "2024-10-08 00:00:00+00:00",
+    "end_date": "2026-09-28 00:00:00+00:00",
+    "duplicates": 0,
+    "gaps_in_daily_series": 0,
+    "missing_values": {
+      "open": 0,
+      "high": 0,
+      "low": 0,
+      "close": 0,
+      "volume": 0
+    },
+    "zero_or_negative_volumes": 0
+  }
+}
