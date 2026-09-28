@@ -5,11 +5,12 @@
 ---
 
 ## 👥 Student & Group Information
-- **Group Number:** Group XX
-- **Student A Name:** Aryan Goel
-- **Student A ID:** 26040826
-- **Role:** Asset Performance Analytics
-- **Assigned Target:** Asset Performance Index (API)
+- **Group Number:** Group 06
+- **Student A Name:** Aryan Goel (Student ID: 26040826) - Asset Performance Analytics
+- **Student B Name:** [Student B Name] (Student ID: [ID]) - Market Risk Analytics
+- **Student C Name:** [Student C Name] (Student ID: [ID]) - Trend Detection Analytics
+- **Student D Name:** [Student D Name] (Student ID: [ID]) - Trading Opportunity Analytics
+- **Assigned Target (Student A):** Asset Performance Index (API)
 - **Model Type:** Regression (XGBoost Regressor)
 - **Forecast Horizon:** +7 Days ($t+7$)
 
