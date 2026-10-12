@@ -4,16 +4,23 @@
 
 ---
 
-## 👤 Student Profile
+## 👥 Group 06 Team Profile & Task Allocation
+- **Group:** Group 06 (UTS 36120 Spring 2026)
+- **Student A:** Aryan Goel (ID: `26040826`) – Asset Performance Analytics (Target: API, XGBoost Regressor)
+- **Student B:** [Team Member B] (ID: [Student ID B]) – Market Risk Analytics (Target: MRI, LightGBM Regressor)
+- **Student C:** [Team Member C] (ID: [Student ID C]) – Trend Detection Analytics (Target: TC, XGBoost Classifier)
+- **Student D:** [Team Member D] (ID: [Student ID D]) – Trading Opportunity Analytics (Target: TOR, LightGBM Classifier)
+
+### 👤 Student A Profile
 - **Student Name:** Aryan Goel
 - **Student ID:** 26040826
-- **Group:** Group 06
 - **Assigned Role:** Student A – Asset Performance Analytics
 - **Assigned Target:** Asset Performance Index (API)
 - **Task Type:** Numerical Regression (Score range: 0.0 – 100.0)
 - **Primary Algorithm:** XGBoost Regressor (`xgboost==3.3.0`)
 - **Forecast Horizon:** +7 Days ($t+7$)
 - **Optimization Strategy:** Optuna (`optuna==4.9.0`) with 5-Fold `TimeSeriesSplit` Cross-Validation
+- **Deployment Platform:** Render Cloud Native Web Service (Python 3.12.13)
 
 ---
 
@@ -64,35 +71,53 @@ The Asset Performance Index evaluates momentum, trend alignment, market particip
 
 ## 📊 Empirical Evaluation & Benchmark Comparison
 
-A strict chronological **80/20 train/test split** was employed (139 out-of-sample days, zero data leakage).
+A strict chronological **80/20 train/test split** was employed (555 training days, 139 out-of-sample test days, zero lookahead leakage).
 
-| Model Configuration | Test RMSE $\downarrow$ | Test MAE $\downarrow$ | Test $R^2$ $\uparrow$ | Performance Notes |
+| Model Configuration | Test RMSE $\downarrow$ | Test MAE $\downarrow$ | Test $R^2$ $\uparrow$ | Empirical Evaluation & Justification |
 | :--- | :---: | :---: | :---: | :--- |
-| **Naive Persistence Baseline** | 14.7752 | 11.4091 | 0.2874 | Predicts $\hat{y}_{t+7} = \text{API}_t$ (today's score persists) |
-| **Default XGBoost** | 15.4184 | 11.6636 | 0.2240 | Overfits high variance crypto data; beaten by naive baseline |
-| **Optuna-Tuned XGBoost** | **13.8031** | **10.3357** | **0.3781** | **Beats naive baseline across all metrics ($+31.5\%$ relative $R^2$ gain)** |
+| **Naive Persistence Baseline** | 14.7752 | 11.4091 | 0.2874 | Predicts $\hat{y}_{t+7} = \text{API}_t$ (today's score persists into the future) |
+| **Ridge Regression (L2)** | 13.8742 | **10.1379** | 0.3716 | Strong linear baseline; achieves the lowest MAE across all configurations |
+| **Random Forest Regressor** | 13.8146 | 10.3241 | 0.3770 | Robust nonlinear bagging baseline, closely competitive with tuned boosting |
+| **Default XGBoost** | 15.4184 | 11.6636 | 0.2240 | Overfits high variance crypto data; beaten by simple persistence baseline |
+| **Optuna-Tuned XGBoost (Student A)** | **13.7402** | 10.2591 | **0.3837** | **Best overall RMSE & $R^2$ (+33.5% relative gain vs naive persistence)** |
 
-### Optuna Search Space & Optimal Hyperparameters
-- **Tuning Strategy:** 40 trials, 5-fold temporal cross-validation (`TimeSeriesSplit`).
-- **Optimal Hyperparameters:**
-  ```json
-  {
-    "n_estimators": 100,
-    "max_depth": 2,
-    "learning_rate": 0.03548,
-    "subsample": 0.8,
-    "colsample_bytree": 0.6,
-    "min_child_weight": 7,
-    "reg_alpha": 0.01141,
-    "reg_lambda": 0.49629
-  }
-  ```
+> **Evaluation Insight:** Optuna-tuned XGBoost achieves the strongest overall performance on RMSE (13.7402) and $R^2$ (0.3837). However, the performance margin over Random Forest and Ridge Regression is relatively tight, with Ridge yielding a slightly lower MAE (10.1379 vs 10.2591). XGBoost is selected as the primary production engine due to its superior variance reduction, native handling of missing values from peer microservices, and fast inference speed.
+
+### Optuna Search Space & Hyperparameter Optimization
+To prevent temporal data leakage during hyperparameter selection, tuning was conducted with **40 Optuna trials** using a **5-fold `TimeSeriesSplit` cross-validation** scheme on the training partition.
+
+#### Search Space Specification
+| Hyperparameter | Type | Search Space Range | Justification |
+| :--- | :--- | :--- | :--- |
+| `n_estimators` | Integer | `[100, 600]`, step 50 | Controls ensemble capacity without causing excessive compute latency |
+| `max_depth` | Integer | `[2, 6]` | Restricts shallow trees to prevent memorization of noise in financial series |
+| `learning_rate` | Float | `[0.01, 0.20]` (log scale) | Shrinkage step size balancing smooth convergence and learning speed |
+| `subsample` | Float | `[0.6, 1.0]`, step 0.1 | Stochastic row subsampling per boosting iteration to reduce variance |
+| `colsample_bytree` | Float | `[0.6, 1.0]`, step 0.1 | Feature subsampling to decorrelate individual regression trees |
+| `min_child_weight` | Integer | `[1, 8]` | Minimum sum of instance weight in leaf to avoid isolated outlier leaves |
+| `reg_alpha` (L1) | Float | `[0.001, 10.0]` (log scale) | L1 regularization promoting feature selection and sparsity |
+| `reg_lambda` (L2) | Float | `[0.001, 10.0]` (log scale) | L2 regularization penalizing extreme leaf weights on high volatility days |
+
+#### Optimal Hyperparameters Selected
+```json
+{
+  "n_estimators": 100,
+  "max_depth": 2,
+  "learning_rate": 0.02427,
+  "subsample": 0.6,
+  "colsample_bytree": 0.7,
+  "min_child_weight": 6,
+  "reg_alpha": 0.07146,
+  "reg_lambda": 0.15547
+}
+```
 
 ### Normalized Feature Importance
-1. **`Return20`**: **40.95%**
-2. **`TrendStrength`**: **40.39%**
-3. **`Volatility20`**: **11.35%**
-4. **`RelativeVolume`**: **7.31%**
+Feature importance derived from the final serialized XGBoost regressor (normalized gain):
+1. **`TrendStrength` (Student B):** **41.07%**
+2. **`Return20` (Student A):** **38.42%**
+3. **`Volatility20` (Student C):** **11.95%**
+4. **`RelativeVolume` (Student D):** **8.56%**
 
 ---
 
