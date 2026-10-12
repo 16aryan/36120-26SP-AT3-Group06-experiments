@@ -7,7 +7,7 @@ name = "cryptocurrency-financial-intelligence-platform"
 version = "0.1.0"
 description = "UTS 36120 Advanced Machine Learning Applications - Assessment Task 3: Distributed Crypto ML Platform"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.12.13"
 dependencies = [
     "pandas==2.2.2",
     "scikit-learn==1.6.1",
