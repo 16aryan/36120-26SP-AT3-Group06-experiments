@@ -9,6 +9,7 @@ scipy>=1.13.0
 # Interactive & Notebook
 jupyterlab==4.6.1
 matplotlib==3.11.0
+utstd==0.1.9            # print_tile helper used by the course notebook template
 
 # Machine Learning & MLOps
 scikit-learn==1.6.1
@@ -27,3 +28,6 @@ uvicorn==0.50.0
 pydantic>=2.7.0
 requests>=2.32.0
 python-dotenv>=1.0.0
+
+# Testing
+pytest>=8.3

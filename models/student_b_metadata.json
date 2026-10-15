@@ -1,0 +1,191 @@
+{
+  "project": "Market Risk Index API",
+  "student": {
+    "name": "Dhruv Sharma",
+    "id": "25974991",
+    "role": "Student B - Market Risk Analytics",
+    "group": "Group 06"
+  },
+  "target": "Market Risk Index (MRI)",
+  "target_description": "0-100 composite of 20-day volatility (40%), drawdown from the 20-day high (30%), downside 20-day return (20%) and gap risk (10%), forecast for t+7.",
+  "target_formula": "MRI = 100 * (0.40*VRN + 0.30*DRN + 0.20*RRN + 0.10*GRN)",
+  "algorithm": "LightGBM Regressor",
+  "forecast_horizon": 7,
+  "anchor": "CarryMRI",
+  "prediction_formula": "MRI(t+7) = clip(CarryMRI(t) + LightGBM(features(t)), 0, 100)",
+  "features": [
+    "Return20",
+    "Volatility20",
+    "DrawdownRisk",
+    "GR",
+    "CurrentMRI",
+    "Volatility13",
+    "Drawdown13",
+    "Return13",
+    "CarryMRI"
+  ],
+  "required_inputs": {
+    "Return20": "student_a",
+    "Volatility20": "student_c",
+    "MaxPrice20": "student_c",
+    "GR": "student_c"
+  },
+  "feature_sources": {
+    "Return20": "Student A /features",
+    "Volatility20": "Student C /features",
+    "DrawdownRisk": "Student C MaxPrice20 + own Close",
+    "GR": "Student C /features",
+    "CurrentMRI": "MRI formula over the four required inputs",
+    "Volatility13": "Student B (own Kraken OHLCV)",
+    "Drawdown13": "Student B (own Kraken OHLCV)",
+    "Return13": "Student B (own Kraken OHLCV)",
+    "CarryMRI": "Student B (own Kraken OHLCV)"
+  },
+  "owned_features": [
+    "MA5",
+    "MA20",
+    "TrendStrength"
+  ],
+  "feature_importance": {
+    "Return20": 0.0924,
+    "Volatility20": 0.0591,
+    "DrawdownRisk": 0.0275,
+    "GR": 0.0316,
+    "CurrentMRI": 0.0126,
+    "Volatility13": 0.0385,
+    "Drawdown13": 0.4608,
+    "Return13": 0.1415,
+    "CarryMRI": 0.136
+  },
+  "feature_importance_type": "normalised total split gain of the deployed LightGBM model",
+  "shap_importance": {
+    "Drawdown13": 0.3978,
+    "CarryMRI": 0.2066,
+    "Return13": 0.1092,
+    "Return20": 0.1045,
+    "Volatility20": 0.0651,
+    "Volatility13": 0.0328,
+    "DrawdownRisk": 0.0319,
+    "GR": 0.0296,
+    "CurrentMRI": 0.0225
+  },
+  "risk_bands": {
+    "Low": 0.0,
+    "Moderate": 20.0,
+    "High": 40.0,
+    "Extreme": 60.0
+  },
+  "hyperparameters": {
+    "objective": "huber",
+    "alpha": 2.2961631919654613,
+    "n_estimators": 1100,
+    "learning_rate": 0.005808956224506207,
+    "num_leaves": 46,
+    "max_depth": 2,
+    "min_child_samples": 278,
+    "subsample": 0.7458962242907261,
+    "colsample_bytree": 0.5165869981033133,
+    "reg_alpha": 4.948153489629108,
+    "reg_lambda": 0.004744483116668918
+  },
+  "hyperparameter_search": {
+    "library": "optuna 4.9.0",
+    "sampler": "TPESampler(seed=42)",
+    "n_trials": 100,
+    "objective": "mean MAE over 5 expanding-window date folds (7-day embargo) on the training period",
+    "best_cv_mae": 6.6757,
+    "search_space": {
+      "objective": "categorical {regression (L2), huber, regression_l1 (L1)}",
+      "alpha": "float [1, 15] (Huber transition point in MRI points; only when objective = huber)",
+      "n_estimators": "int [100, 1500], step 50",
+      "learning_rate": "float [0.005, 0.2], log",
+      "num_leaves": "int [4, 64], log",
+      "max_depth": "int [2, 10]",
+      "min_child_samples": "int [10, 300], log",
+      "subsample": "float [0.5, 1.0] (bagging every iteration)",
+      "colsample_bytree": "float [0.5, 1.0]",
+      "reg_alpha": "float [1e-4, 10], log",
+      "reg_lambda": "float [1e-4, 10], log"
+    }
+  },
+  "missing_value_strategy": "Peer inputs that cannot be fetched are sent as NaN. The model was trained with 25% masked copies per outage scenario, so LightGBM's native missing-value splits route them; the CarryMRI anchor is computed from the service's own OHLCV and is always available.",
+  "evaluation": {
+    "protocol": "chronological split by date with 7-day embargoes; test scored once after refitting on train+validation",
+    "train": {
+      "start": "2024-11-09",
+      "end": "2026-02-22",
+      "rows": 3768
+    },
+    "validation": {
+      "start": "2026-03-02",
+      "end": "2026-06-13",
+      "rows": 832
+    },
+    "test": {
+      "start": "2026-06-21",
+      "end": "2026-10-02",
+      "rows": 832
+    },
+    "test_metrics": {
+      "MAE": 3.7805,
+      "RMSE": 4.9255,
+      "R2": 0.6377,
+      "Bias": 0.9645,
+      "BandAccuracy": 0.8329,
+      "HighRiskRecall": 0.5714,
+      "HighRiskPrecision": 0.25,
+      "MAE_Skill_vs_Persistence": 0.0901
+    },
+    "baselines_test": {
+      "persistence": {
+        "MAE": 4.1546,
+        "RMSE": 5.85,
+        "R2": 0.4889,
+        "Bias": 0.6424,
+        "BandAccuracy": 0.8089,
+        "HighRiskRecall": 0.5714,
+        "HighRiskPrecision": 0.2222
+      },
+      "carry_forward": {
+        "MAE": 3.6498,
+        "RMSE": 5.0539,
+        "R2": 0.6186,
+        "Bias": -0.954,
+        "BandAccuracy": 0.8413,
+        "HighRiskRecall": 0.5714,
+        "HighRiskPrecision": 0.2667
+      }
+    }
+  },
+  "prediction_interval": {
+    "coverage": 0.8,
+    "method": "empirical quantiles of out-of-sample validation and test residuals",
+    "low": -6.6185,
+    "high": 6.2436
+  },
+  "training_data": {
+    "source": "Kraken public REST API /0/public/OHLC (interval=1440)",
+    "tokens": [
+      "BTC",
+      "DOGE",
+      "ETH",
+      "SOL",
+      "TRX",
+      "XLM",
+      "XMR",
+      "XRP"
+    ],
+    "start": "2024-11-09",
+    "end": "2026-10-02",
+    "rows": 5544
+  },
+  "library_versions": {
+    "python": "3.12.13",
+    "lightgbm": "4.6.0",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.2",
+    "numpy": "1.26.4",
+    "optuna": "4.9.0"
+  },
+  "trained_at": "2026-10-10T09:36:24+00:00"
+}
