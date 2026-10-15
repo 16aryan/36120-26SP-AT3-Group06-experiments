@@ -175,7 +175,7 @@ Fetches/loads Kraken daily candles, computes owned features, runs 40 Optuna TPE 
 
 ### 4. Run the Interactive Experiment Notebook
 ```bash
-jupyter lab notebooks/01_student_a_api_experiment.ipynb
+jupyter lab notebooks/01_student_a_asset_performance_index_experiment.ipynb
 ```
 Follows the UTS experiment template with all 164 cells fully executed, producing 17 publication-quality figures in `reports/figures/student_a/`.
 
