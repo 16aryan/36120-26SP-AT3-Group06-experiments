@@ -176,7 +176,7 @@ def create_report():
     p_meta = doc.add_paragraph()
     p_meta.paragraph_format.space_after = Pt(10)
     r_meta = p_meta.add_run("Aryan Goel  ·  Student ID: 26040826  ·  Group 06  ·  36120 Advanced Machine Learning Applications, Spring 2026\n"
-                           "Team Profile: Student A: Aryan Goel | Student B: [INSERT STUDENT B] | Student C: [INSERT STUDENT C] | Student D: [INSERT STUDENT D]")
+                           "Team Profile: Student A: Aryan Goel (26040826) | Student B: Dhruv Sharma (25974991) | Student C: [INSERT STUDENT C] | Student D: [INSERT STUDENT D]")
     r_meta.font.name = "Calibri"
     r_meta.font.size = Pt(9.5)
     r_meta.font.color.rgb = MUTED

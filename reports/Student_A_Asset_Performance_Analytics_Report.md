@@ -7,7 +7,7 @@
 **Role:** Student A – Asset Performance Analytics (7-day Horizon, XGBoost Regressor)  
 **Team Members:**  
 - Student A: Aryan Goel (ID: 26040826) – Asset Performance Analytics  
-- Student B: [INSERT STUDENT B FULL NAME] (ID: [INSERT STUDENT B ID]) – Market Risk Analytics  
+- Student B: Dhruv Sharma (ID: 25974991) – Market Risk Analytics  
 - Student C: [INSERT STUDENT C FULL NAME] (ID: [INSERT STUDENT C ID]) – Trend Detection Analytics  
 - Student D: [INSERT STUDENT D FULL NAME] (ID: [INSERT STUDENT D ID]) – Trading Opportunity Analytics  
 
