@@ -1,25 +1,25 @@
 config,feature set,formulation,n_features,CV MAE,fold std
-moderate,"S1 required inputs, raw MaxPrice20",direct,4,10.337242082459323,1.9230853576484928
-moderate,"S1 required inputs, raw MaxPrice20",anchored,4,8.179087021721275,1.1122195599328155
-moderate,"S2 required inputs, MaxPrice20 as DrawdownRisk",direct,4,9.059166127552766,1.5601147883538802
-moderate,"S2 required inputs, MaxPrice20 as DrawdownRisk",anchored,4,7.910884179722517,1.3582609796538665
-moderate,S3 S2 + CurrentMRI,direct,5,8.933436912625519,1.4844616820541368
-moderate,S3 S2 + CurrentMRI,anchored,5,7.961113363750327,1.3439777111588536
-moderate,S4 S3 + carry-window features,direct,9,8.099195065267134,1.392116656902593
-moderate,S4 S3 + carry-window features,anchored,9,8.001937145527453,1.2415386257533911
-moderate,S5 S4 + TrendStrength (own),direct,10,8.07908679080209,1.4232446287528213
-moderate,S5 S4 + TrendStrength (own),anchored,10,7.951160982428263,1.2728090246195527
-moderate,S6 S4 without GR,direct,8,7.882697873175883,1.2711640750259952
-moderate,S6 S4 without GR,anchored,8,7.77462515417631,1.1850223086325227
-regularised,"S1 required inputs, raw MaxPrice20",direct,4,10.439384087651181,2.387926394566312
-regularised,"S1 required inputs, raw MaxPrice20",anchored,4,6.762666428982799,1.5351022767786904
-regularised,"S2 required inputs, MaxPrice20 as DrawdownRisk",direct,4,9.967085118638161,2.4432176681611177
-regularised,"S2 required inputs, MaxPrice20 as DrawdownRisk",anchored,4,6.721945612534145,1.559927921704246
-regularised,S3 S2 + CurrentMRI,direct,5,9.400556002209205,2.0854385142649723
-regularised,S3 S2 + CurrentMRI,anchored,5,6.726904775381392,1.5526850236854697
-regularised,S4 S3 + carry-window features,direct,9,8.744420119914846,2.0517255763160556
-regularised,S4 S3 + carry-window features,anchored,9,6.700268586485343,1.4922366946660466
-regularised,S5 S4 + TrendStrength (own),direct,10,8.74270064769891,2.0518112523652925
-regularised,S5 S4 + TrendStrength (own),anchored,10,6.7062596712399625,1.4836718429203253
-regularised,S6 S4 without GR,direct,8,8.749480297236644,2.0536386345313504
-regularised,S6 S4 without GR,anchored,8,6.693566731626648,1.4515474694867454
+moderate,"S1 required inputs, raw MaxPrice20",direct,4,10.259164033799774,1.0232762196871836
+moderate,"S1 required inputs, raw MaxPrice20",anchored,4,8.522110917611403,0.47183150600685714
+moderate,"S2 required inputs, MaxPrice20 as DrawdownRisk",direct,4,9.272086234238973,0.9035369279768956
+moderate,"S2 required inputs, MaxPrice20 as DrawdownRisk",anchored,4,8.124145016115332,0.789201442835581
+moderate,S3 S2 + CurrentMRI,direct,5,9.242618147215648,0.8756038582825119
+moderate,S3 S2 + CurrentMRI,anchored,5,8.120997449600448,0.7916447127700816
+moderate,S4 S3 + carry-window features,direct,9,8.154683365448424,0.7715680988889712
+moderate,S4 S3 + carry-window features,anchored,9,8.118024872227206,0.7845885111681031
+moderate,S5 S4 + TrendStrength (own),direct,10,8.139342857327017,0.793679476957419
+moderate,S5 S4 + TrendStrength (own),anchored,10,8.098818060465337,0.7817648169844749
+moderate,S6 S4 without GR,direct,8,8.139708807288228,0.9209880212458201
+moderate,S6 S4 without GR,anchored,8,8.126328537354574,0.906408985763428
+regularised,"S1 required inputs, raw MaxPrice20",direct,4,12.37536340682681,0.44398383432403504
+regularised,"S1 required inputs, raw MaxPrice20",anchored,4,7.694726597025745,1.1482471883171188
+regularised,"S2 required inputs, MaxPrice20 as DrawdownRisk",direct,4,11.682844394549084,0.4801010340635373
+regularised,"S2 required inputs, MaxPrice20 as DrawdownRisk",anchored,4,7.621246396102063,1.12447803989686
+regularised,S3 S2 + CurrentMRI,direct,5,11.380003936913965,0.5304605098386092
+regularised,S3 S2 + CurrentMRI,anchored,5,7.618782897406308,1.1224859047937188
+regularised,S4 S3 + carry-window features,direct,9,10.434531666320103,0.44308344109556425
+regularised,S4 S3 + carry-window features,anchored,9,7.578146858833145,1.0955083886566286
+regularised,S5 S4 + TrendStrength (own),direct,10,10.430472745156862,0.4437676680634937
+regularised,S5 S4 + TrendStrength (own),anchored,10,7.577762943310826,1.095235964650082
+regularised,S6 S4 without GR,direct,8,10.442485769078472,0.4420233964843011
+regularised,S6 S4 without GR,anchored,8,7.608309452330746,1.0712913562275872
