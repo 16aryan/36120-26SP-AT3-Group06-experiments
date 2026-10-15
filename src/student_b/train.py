@@ -1,10 +1,15 @@
 """End-to-end training of the Student B Market Risk Index model.
 
-Reproduces the final artefacts of notebooks/02_student_b_mri_experiment.ipynb:
+Reproduces the final artefacts of notebooks/36120_26SP_AT3_Group06_25974991_experiment.ipynb:
 
-    python -m src.student_b.train                # committed Kraken snapshot, 100 Optuna trials
+    python -m src.student_b.train                # provided dataset + committed Kraken snapshot, 100 Optuna trials
     python -m src.student_b.train --refresh      # pull a fresh 720-day window from Kraken first
     python -m src.student_b.train --trials 30    # quicker study
+
+Data design:
+    train + validation  course-provided CoinMarketCap history (labels up to 2025-12-31)
+    test                Kraken API data from 2026 (out of time and out of source), 7-day embargo
+    deployed model      refitted on the provided history plus the labelled 2026 Kraken rows
 
 Outputs:
     models/student_b_lgbm_mri.joblib   LightGBM correction model (predicts MRI_t+7 - CarryMRI_t)
@@ -32,29 +37,49 @@ from . import modeling as bm
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 RAW_SNAPSHOT = PROJECT_ROOT / "data" / "raw" / "student_b" / "kraken_ohlcv_daily.csv"
+PROVIDED_DIR = PROJECT_ROOT / "data" / "raw" / "coinmarketcap"
+SOURCE_SWITCH = pd.Timestamp("2026-01-01")  # provided history ends 2025-12-31; API data takes over
 MODEL_PATH = PROJECT_ROOT / "models" / "student_b_lgbm_mri.joblib"
 METADATA_PATH = PROJECT_ROOT / "models" / "student_b_metadata.json"
 N_TRIALS = 100
 INTERVAL_COVERAGE = 0.80
 
 
-def labelled_dataset(raw: pd.DataFrame) -> pd.DataFrame:
-    """Model table with warm-up rows and unlabelled (last 7 days) rows removed."""
+def load_sources(refresh: bool = False) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """(provided CoinMarketCap history on a daily calendar, closed Kraken candles)."""
+    provided = bdata.reindex_daily(bdata.load_provided_dataset(PROVIDED_DIR))
+    kraken = bdata.load_or_fetch_snapshot(RAW_SNAPSHOT, refresh=refresh)
+    return provided, kraken
+
+
+def labelled_dataset(raw: pd.DataFrame, source: str | None = None) -> pd.DataFrame:
+    """Model table with warm-up rows, gap-affected rows and unlabelled (last 7 days) rows removed."""
     ds = bfeat.build_dataset(raw)
     needed = list(bfeat.REQUIRED_INPUTS) + bfeat.CARRY_FEATURES + ["target_MRI"]
-    return ds.dropna(subset=needed).sort_values(["date", "token"]).reset_index(drop=True)
+    ds = ds.dropna(subset=needed).sort_values(["date", "token"]).reset_index(drop=True)
+    if source:
+        ds["source"] = source
+    return ds
 
 
-def evaluation_splits(ds: pd.DataFrame) -> dict[str, pd.DataFrame]:
-    """Train / validation / test, plus 'development' = everything before the test embargo."""
-    tr, va, te = bm.date_split(ds["date"])
-    test_start = ds.loc[te, "date"].min()
-    dev = ds["date"] < test_start - pd.Timedelta(days=bfeat.HORIZON)
+def evaluation_splits(provided_ds: pd.DataFrame, kraken_ds: pd.DataFrame, val_frac: float = 0.15) -> dict[str, pd.DataFrame]:
+    """Train / validation from the provided history, test from 2026 API data.
+
+    'development' (train + validation + the embargo between them) is what the test model
+    is fitted on; 'deployment' adds the labelled 2026 API rows for the final model.
+    """
+    gap = pd.Timedelta(days=bfeat.HORIZON)
+    dev = provided_ds[provided_ds["target_date"] < SOURCE_SWITCH].reset_index(drop=True)
+    days = np.sort(dev["date"].unique())
+    val_start = days[len(days) - round(len(days) * val_frac)]
+    test = kraken_ds[kraken_ds["date"] >= SOURCE_SWITCH + gap].reset_index(drop=True)
+    recent = kraken_ds[kraken_ds["date"] >= SOURCE_SWITCH].reset_index(drop=True)
     return {
-        "train": ds[tr].reset_index(drop=True),
-        "val": ds[va].reset_index(drop=True),
-        "test": ds[te].reset_index(drop=True),
-        "development": ds[dev].reset_index(drop=True),
+        "train": dev[dev["date"] < val_start - gap].reset_index(drop=True),
+        "val": dev[dev["date"] >= val_start].reset_index(drop=True),
+        "test": test,
+        "development": dev,
+        "deployment": pd.concat([dev, recent], ignore_index=True),
     }
 
 
@@ -118,7 +143,6 @@ def _round(obj, ndigits: int = 4):
 
 
 def build_metadata(
-    ds: pd.DataFrame,
     splits: dict[str, pd.DataFrame],
     model: lgb.LGBMRegressor,
     params: dict,
@@ -126,6 +150,7 @@ def build_metadata(
     test_result: dict,
 ) -> dict:
     """Everything the FastAPI service and the report need to describe the model."""
+    ds = splits["deployment"]
     shap = bm.mean_abs_shap(model, ds[bfeat.MODEL_FEATURES])
     span = lambda f: {"start": str(f["date"].min().date()), "end": str(f["date"].max().date()), "rows": len(f)}
     return {
@@ -174,7 +199,10 @@ def build_metadata(
             "them; the CarryMRI anchor is computed from the service's own OHLCV and is always available."
         ),
         "evaluation": {
-            "protocol": "chronological split by date with 7-day embargoes; test scored once after refitting on train+validation",
+            "protocol": (
+                "train/validation on the provided CoinMarketCap history (chronological, 7-day embargo); "
+                "test on 2026 Kraken API data, scored once after refitting on train+validation"
+            ),
             "train": span(splits["train"]),
             "validation": span(splits["val"]),
             "test": span(splits["test"]),
@@ -187,7 +215,10 @@ def build_metadata(
             **_round(test_result["residual_quantiles"]),
         },
         "training_data": {
-            "source": "Kraken public REST API /0/public/OHLC (interval=1440)",
+            "source": (
+                "course-provided CoinMarketCap daily history (to 2025-12-31) plus Kraken public REST API "
+                "/0/public/OHLC (interval=1440) for 2026; inference uses Kraken only"
+            ),
             "tokens": sorted(ds["token"].unique().tolist()),
             **span(ds),
         },
@@ -215,14 +246,13 @@ def main(argv: list[str] | None = None) -> dict:
     parser.add_argument("--trials", type=int, default=N_TRIALS)
     args = parser.parse_args(argv)
 
-    raw = bdata.load_or_fetch_snapshot(RAW_SNAPSHOT, refresh=args.refresh)
-    ds = labelled_dataset(raw)
-    splits = evaluation_splits(ds)
+    provided, kraken = load_sources(refresh=args.refresh)
+    splits = evaluation_splits(labelled_dataset(provided, "provided"), labelled_dataset(kraken, "kraken"))
     study = run_study(splits["train"], n_trials=args.trials)
     params = study.best_params
     result = test_evaluation(splits, params)
-    final_model = fit_lgbm(ds, params)
-    metadata = build_metadata(ds, splits, final_model, params, study, result)
+    final_model = fit_lgbm(splits["deployment"], params)
+    metadata = build_metadata(splits, final_model, params, study, result)
     save_artifacts(final_model, metadata)
     print(json.dumps({"best_cv_mae": metadata["hyperparameter_search"]["best_cv_mae"], **metadata["evaluation"]["test_metrics"]}, indent=2))
     return metadata

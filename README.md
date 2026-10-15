@@ -7,7 +7,7 @@
 ## 👥 Group 06 Team Profile & Task Allocation
 - **Group:** Group 06 (UTS 36120 Spring 2026)
 - **Student A:** Aryan Goel (ID: `26040826`) – Asset Performance Analytics (Target: API, XGBoost Regressor)
-- **Student B:** Dhruv Sharma (ID: `25974991`) – Market Risk Analytics (Target: MRI, LightGBM Regressor) – branch `Student_B_25974991`, notebook `notebooks/02_student_b_mri_experiment.ipynb`
+- **Student B:** Dhruv Sharma (ID: `25974991`) – Market Risk Analytics (Target: MRI, LightGBM Regressor) – branch `Student_B_25974991`, notebook `notebooks/36120_26SP_AT3_Group06_25974991_experiment.ipynb`
 - **Student C:** [Team Member C] (ID: [Student ID C]) – Trend Detection Analytics (Target: TC, XGBoost Classifier)
 - **Student D:** [Team Member D] (ID: [Student ID D]) – Trading Opportunity Analytics (Target: TOR, LightGBM Classifier)
 
@@ -199,10 +199,10 @@ Interactive Swagger documentation is accessible at `http://localhost:8000/docs`.
 | Student | Dhruv Sharma (25974991) |
 | Target | Market Risk Index (MRI) at t+7, regression on a 0-100 scale |
 | Algorithm | LightGBM Regressor (`lightgbm==4.6.0`), Optuna (`optuna==4.9.0`), 100 TPE trials |
-| Notebook | `notebooks/02_student_b_mri_experiment.ipynb` (follows the course experiment template) |
+| Notebook | `notebooks/36120_26SP_AT3_Group06_25974991_experiment.ipynb` (course AT3 experiment template) |
 | Code | `src/student_b/` (`data.py`, `features.py`, `modeling.py`, `train.py`), tests in `tests/test_student_b.py` |
 | Artefacts | `models/student_b_lgbm_mri.joblib`, `models/student_b_metadata.json` |
-| API | [36120-26SP-AT3-Group06-StudentB-25974991-api](https://github.com/OPSdrag/36120-26SP-AT3-Group06-StudentB-25974991-api) |
+| API | [36120-26SP-AT3-Group06-StudentB-25974991-api](https://github.com/OPSdrag/36120-26SP-AT3-Group06-StudentB-25974991-api), deployed at https://at3-group06-studentb-mri-api.onrender.com |
 
 ### Reproduce
 
@@ -211,65 +211,69 @@ Python 3.12.13 was used.
 ```bash
 python3.12 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-pytest tests -q                                   # feature formulas, target alignment, embargoed splits, outage masking
-jupyter lab notebooks/02_student_b_mri_experiment.ipynb   # Run All, about 5 minutes on a laptop
-python -m src.student_b.train                     # headless: rebuilds models/student_b_* from the snapshot
+pytest tests -q                                   # loaders, feature formulas, target alignment, embargoed splits, outage masking
+jupyter lab notebooks/36120_26SP_AT3_Group06_25974991_experiment.ipynb   # Run All, about 10 minutes on a laptop
+python -m src.student_b.train                     # headless: rebuilds models/student_b_* from the committed data
 ```
 
-**Data.** Daily candles for BTC, ETH, XRP, SOL, DOGE, XMR, XLM and TRX come from Kraken's public OHLC API.
-Kraken only serves the latest 720 days, so the pull used for every result is committed as
-`data/raw/student_b/kraken_ohlcv_daily.csv` (8 tokens × 720 closed days, 2024-10-20 to 2026-10-09) and the
-notebook loads it by default. Set `REFRESH_DATA = True` in the notebook, or run
-`python -m src.student_b.train --refresh`, to rebuild from the live API (numbers will then change).
-Processed splits are written to `data/processed/student_b/`, figures to `reports/figures/student_b/` and
-result tables to `reports/student_b/`.
+**Data.** Two sources, each with one job:
+
+* **Provided dataset** (`data/raw/coinmarketcap/<TOKEN>/`, the course CoinMarketCap exports, 2014-11-27 to
+  2025-12-31, 28,784 unique token-days): training and validation. The loader skips
+  6 empty yearly files, removes 1148 duplicated boundary rows and reindexes to a daily calendar,
+  because XLM has no 2023 export (332 missing days).
+* **Kraken public OHLC API**: the 2026 test period and all live inference. Kraken serves only the latest 720 days, so
+  the pull used here is committed as `data/raw/student_b/kraken_ohlcv_daily.csv`; set `REFRESH_DATA = True` in the
+  notebook, or run `python -m src.student_b.train --refresh`, to rebuild it (test numbers will then change).
+
+Over their 14-month overlap the two sources agree on MRI with correlation 0.9987 (median difference
+0.15 points), which is why the model can be trained on one and served with the other. Processed
+splits are written to `data/processed/student_b/`, figures to `reports/figures/student_b/` and tables to `reports/student_b/`.
 
 ### Approach
 
-* **Target:** `MRI(t+7)` built with the brief's formula and paired by calendar date per token. The in-progress
-  Kraken candle is dropped so that "day t" means the same thing in training and in the API.
-* **Features:** the required inputs `Return20` (Student A) and `Volatility20`, `MaxPrice20`, `GR`
-  (Student C); `MaxPrice20` enters as the scale-free `DrawdownRisk` because a dollar price level is not
-  comparable across tokens; `CurrentMRI`; and four **carry-window features** over the 13 days that are still
-  inside the t+7 window (`Volatility13`, `Drawdown13`, `Return13`, `CarryMRI`).
+* **Target:** `MRI(t+7)` built with the brief's formula, paired by calendar date per token.
+* **Features:** `Return20` (Student A) and `Volatility20`, `MaxPrice20`, `GR` (Student C); `MaxPrice20` enters as the
+  scale-free `DrawdownRisk`; `CurrentMRI`; and four **carry-window features** over the 13 days of the t+7 window that
+  are already known (`Volatility13`, `Drawdown13`, `Return13`, `CarryMRI`).
 * **Formulation:** LightGBM predicts the correction `MRI(t+7) − CarryMRI(t)`; the forecast is
-  `clip(CarryMRI + correction, 0, 100)`. This removes the level shift that defeats tree models when the test
-  regime is calmer than training.
-* **Validation:** chronological 70/15/15 split by date with 7-day embargoes; Optuna minimises MAE over 5
-  embargoed expanding-window folds; the test period is scored once.
-* **Missing peers:** 25% masked copies of the training rows per outage scenario (Student A down, Student C
-  down, both), so LightGBM's native missing-value handling is learned rather than defaulting NaN to 0.
+  `clip(CarryMRI + correction, 0, 100)`, so the model cannot be stranded by a regime outside its training range.
+* **Validation:** train 2014-12-17 to 2024-04-22 and validation 2024-04-30 to
+  2025-12-24 (provided data), test 2026-01-08 to 2026-10-02 (Kraken API, scored once), with
+  7-day embargoes; Optuna minimises MAE over 5 embargoed expanding-window folds of the training period.
+* **Missing peers:** 25% masked copies of the training rows per outage scenario, so LightGBM's native missing-value
+  handling is learned rather than defaulting NaN to 0.
 
 ### Optuna search space and best parameters
 
 | Parameter | Search space | Best |
 |---|---|---|
-| objective | {L2, Huber, L1} | huber (alpha = 2.30) |
-| n_estimators | 100-1500 (step 50) | 1100 |
-| learning_rate | 0.005-0.2 (log) | 0.0058 |
-| num_leaves | 4-64 (log) | 46 (not binding: max_depth 2 caps trees at 4 leaves) |
-| max_depth | 2-10 | 2 |
-| min_child_samples | 10-300 (log) | 278 |
-| subsample | 0.5-1.0 | 0.746 |
-| colsample_bytree | 0.5-1.0 | 0.517 |
-| reg_alpha | 1e-4 to 10 (log) | 4.95 |
-| reg_lambda | 1e-4 to 10 (log) | 0.0047 |
+| objective | {L2, Huber, L1} | regression_l1 |
+| n_estimators | 100-1500 (step 50) | 400 |
+| learning_rate | 0.005-0.2 (log) | 0.0087 |
+| num_leaves | 4-64 (log) | 6 |
+| max_depth | 2-10 | 8 |
+| min_child_samples | 10-300 (log) | 300 |
+| subsample | 0.5-1.0 | 0.915 |
+| colsample_bytree | 0.5-1.0 | 0.845 |
+| reg_alpha | 1e-4 to 10 (log) | 0.1867 |
+| reg_lambda | 1e-4 to 10 (log) | 0.0019 |
 
-Best CV MAE 6.676 (CarryMRI anchor alone: 6.794; persistence: 8.094; best tuned direct LightGBM: 7.088).
+Best CV MAE 7.485 (CarryMRI anchor alone 7.842, persistence
+9.459, best tuned direct LightGBM 7.554).
 
 ### Results
 
 | Model | Validation MAE | Test MAE | Test RMSE | Test R² |
 |---|---|---|---|---|
-| Persistence, MRI(t) | 5.73 | 4.15 | 5.85 | 0.49 |
-| Carry-forward, CarryMRI(t) | 5.31 | 3.65 | 5.05 | 0.62 |
-| LightGBM default, direct | 6.39 | | | |
-| LightGBM Optuna, direct | 5.60 | | | |
-| Ridge, anchored | 5.66 | | | |
-| **LightGBM Optuna, anchored (deployed)** | **5.33** | **3.78** | **4.93** | **0.64** |
+| Persistence, MRI(t) | 7.36 | 6.35 | 9.35 | 0.62 |
+| Carry-forward, CarryMRI(t) | 6.35 | 5.32 | 8.18 | 0.71 |
+| LightGBM default, direct | 7.85 |  |  |  |
+| LightGBM Optuna, direct | 6.09 |  |  |  |
+| Ridge, anchored | 6.56 |  |  |  |
+| **LightGBM Optuna, anchored (deployed)** | **6.08** | **5.14** | **7.94** | **0.73** |
 
-The deployed model beats persistence significantly on the test period (paired block bootstrap, 95% CI of the
-MAE difference −0.90 to −0.01). It ties with the structural carry-forward baseline on MAE (difference +0.13,
-CI −0.17 to 0.39) and has lower RMSE. Losing Student A, Student C or both changes test MAE by at most 0.03.
-Most of the skill comes from the carry-window structure of the target; the learned correction is small. The
-notebook documents every step and the reasoning behind the final model choice.
+Paired block bootstrap on the test period: MAE difference -1.20 against persistence (95% CI -2.54 to -0.27) and -0.18 against the carry-forward baseline (95% CI -0.33 to -0.04). The same configuration trained only on Kraken's 2024-2025 window scores test MAE
+5.28, so the longer provided history improves the model. Losing Student A, Student C or both changes
+test MAE by at most a few hundredths of a point. The notebook documents every step and the reasoning behind the final
+model choice.

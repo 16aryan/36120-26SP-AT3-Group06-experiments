@@ -1,0 +1,52 @@
+{
+  "target_mean": 32.55454034921846,
+  "target_median": 28.26939611646863,
+  "target_p99": 88.76045007364417,
+  "year_max": 2018,
+  "year_max_mri": 47.543112466094286,
+  "year_min": 2023,
+  "year_min_mri": 18.890304076729446,
+  "token_min": "BTC",
+  "token_min_mri": 21.88170293269161,
+  "token_max": "SOL",
+  "token_max_mri": 38.71564690970946,
+  "grn_mean": 0.11880295773640485,
+  "lag7_corr": 0.7429874127321702,
+  "high_share": 0.2947338915945482,
+  "provided_rows": 28784,
+  "provided_start": "2014-11-27",
+  "provided_end": "2025-12-31",
+  "source_mri_corr": 0.9987344231245068,
+  "source_mri_mad": 0.15199511898401274,
+  "source_gr_corr": 0.023146027252306797,
+  "empty_files": 6,
+  "duplicate_rows": 1148,
+  "xlm_gap_days": 332,
+  "carry_train_mae": 7.7871034310083544,
+  "persist_train_mae": 9.400097302901766,
+  "cv_carry": 7.841968757766326,
+  "cv_persistence": 9.459340836726742,
+  "cv_direct_best": 7.554390778657476,
+  "boot": {
+    "vs persistence": {
+      "MAE(model) - MAE(baseline)": -1.2045,
+      "95% CI low": -2.5414,
+      "95% CI high": -0.2724,
+      "bootstrap share where model is better": 0.996
+    },
+    "vs carry-forward": {
+      "MAE(model) - MAE(baseline)": -0.1786,
+      "95% CI low": -0.3262,
+      "95% CI high": -0.0359,
+      "bootstrap share where model is better": 0.997
+    }
+  },
+  "experiment_outcome": "Hypothesis Confirmed",
+  "texts": {
+    "hyperparameters": "\nThe search covers the parameters that control model capacity and regularisation, which matters most when the\nlearnable signal is small and noisy: tree size (num_leaves 4-64, max_depth 2-10), number of trees and\nlearning rate (100-1500 trees, 0.005-0.2 log scale), minimum leaf size (10-300 rows, log scale, so a leaf\ncannot fit a single week of one token), row and feature subsampling (0.5-1.0) and L1/L2 penalties (1e-4 to 10,\nlog scale). The loss is also searched (L2, Huber with its threshold, L1) because the target is\nheavy-tailed and the metric is MAE. TPE (seed 42) ran 100 trials per study, each scored by mean\nMAE on 5 embargoed expanding-window folds with outage augmentation applied to the training folds. The best\nanchored configuration (CV MAE 7.485, against 7.842 for the anchor\nalone) uses the regression_l1 loss, 400 trees at learning rate 0.0087, at most\n6 leaves per tree (num_leaves is the binding limit) and at least 300 rows per leaf:\nsmall, heavily shrunk trees, which is what a weak signal calls for. In the fANOVA importance plot,\nobjective (which loss is minimised) and learning_rate (how far each tree moves the forecast) explain most of the\nvariation in CV error. The tuned direct model reaches 7.554, so the anchored formulation is\nstill better after both are tuned.\n",
+    "model_selection": "\nThe final model is the Optuna-tuned, anchored LightGBM trained with outage augmentation. On validation it scores\nMAE 6.08, clearly better than the CarryMRI anchor (6.35) and persistence (7.36), and\nbetter than anchored Ridge (6.56) and anchored LightGBM with default settings (7.82); defaults are\nworse than the anchor itself, which shows that tuning, not the algorithm alone, makes the correction useful.\nThe tuned direct model is close on validation (6.09), but the anchored form wins in cross-validation\n(7.485 vs 7.554) and, unlike a level model, cannot be stranded when the market regime\nmoves outside the training range. Augmentation was kept although its twin without augmentation is marginally better\non validation (6.078 vs 6.082, and +0.014 averaged over outage scenarios): without augmentation LightGBM\nmaps a missing input to 0 (\"zero volatility, zero drawdown\"), which is undefined behaviour that happens to be harmless\nhere, whereas augmentation makes the routing of missing values a learned, tested part of the model. The cost is a few\nhundredths of a point, far inside the fold-to-fold noise.\n",
+    "model_performance": "\nOn the untouched 2026 Kraken test period (2026-01-08 to 2026-10-02, model refitted on train +\nvalidation) the model scores MAE 5.14, RMSE 7.94 and R2 0.73. Persistence scores 6.35 / 9.35 / 0.62\nand the CarryMRI anchor 5.32 / 8.18 / 0.71. The paired block bootstrap puts the MAE difference at\n-1.20 against persistence (95% CI -2.54 to -0.27) and -0.18 against the anchor (CI -0.33 to\n-0.04), so the model is significantly better than persistence and significantly better than\nthe anchor, while also making fewer large errors (lower RMSE). It beats persistence on\n8 of 8 tokens and the anchor on 5 of 8. Most of the skill still comes from the\ncarry-window structure (the anchor alone removes 1.03 points of persistence error, the learned correction a further\n0.18). Its bias is -1.69, against -2.51 for the anchor: on average it still under-states next week's\nrisk, but by less than the anchor. Simulated peer outages change test MAE by at most\n0.02 points. Split gain and SHAP agree that the correction is driven mainly by Drawdown13 (how far price sits below its 13-day high)\nand CarryMRI (the carried-forward risk level). GR receives 11% of split gain and 21% of the mean absolute SHAP on\nthe Kraken test set, but there its contribution is almost constant (mean -0.48, std 0.14 points,\nnegative for every token): the trees learned GR splits from the provided data's larger,\nsource-specific gaps (C.1b), while Kraken's gaps are an order of magnitude smaller, so nearly every API row falls\non the same side of those splits and is shifted by about 0.5 points. This is a measurable train/serve skew\nthat adds to the under-warning bias. It does not stop the model beating both baselines, and it was found after\ntesting, so it is reported as a limitation rather than used to change the model; the fix is to compute GR from\nthe same exchange data in training and serving.\nTrained on Kraken's 2024-2025 window alone instead of the provided history, the same configuration scores MAE\n5.28 on this test set (post-hoc check), so the longer history is worth 0.13 points.\n",
+    "business_impacts": "\nFor a user, the forecast is typically within 5.1 MRI points of the realised index a week later and lands in\nthe right risk band 77% of the time (persistence 71%, anchor 77%). The costly error is under-warning:\n10.6% of test forecasts were more than 10 points too low, against 2.0% more than 10 points too high, and the\naverage bias is -1.7 points, so the model under-states risk slightly on average. Of the 271\nHigh/Extreme token-weeks in the test period the model flagged 57% (persistence 68%, anchor\n59%), but its High/Extreme warnings were right 86% of the time against 68% for\npersistence. Persistence keeps showing \"high risk\" for a week after a spike has already rolled out of the window,\nwhich catches more of the weeks that stay risky but raises many false alarms; the model's warnings are fewer and\nmore reliable, so users are not pushed into late de-risking trades. Sudden news-driven spikes cannot be seen in\npast prices, so the forecast should be presented as an expected level with its 80% interval and band, never as a\nguarantee, and the page must say it is not financial advice. If missed warnings matter more than false alarms\nfor a given user, an asymmetric loss or a lower warning threshold would trade precision for recall.\n",
+    "feature_selection": "\nScored jointly on five folds spanning 2016-2024, three findings stand out. First, each engineered\nfeature helps the direct formulation: with the moderate configuration CV MAE falls from\n10.26 (S1, raw MaxPrice20) to 9.27 (S2, DrawdownRisk), 9.24 (S3, + CurrentMRI) and\n8.15 (S4, + carry-window features), which beats persistence (9.46) but never the CarryMRI anchor\nalone (7.84). Second, capacity decides whether a correction to the anchor helps: with the moderate\nconfiguration every anchored set is worse than the anchor (8.10 to 8.52), because 15-leaf trees fit\nnoise in the residual; with the shallow, regularised configuration every anchored set beats it\n(7.58 to 7.69), and S4 is the best. Third, the remaining choices barely matter: adding my own\nTrendStrength (S5: 7.578) changes nothing, and removing GR (S6: 7.608) is slightly worse than\nkeeping it (7.578), both differences far below the fold-to-fold standard deviation (about 0.8).\n"
+  }
+}

@@ -1,13 +1,19 @@
-"""Kraken daily OHLCV ingestion for the Market Risk Index (Student B).
+"""Data ingestion for the Market Risk Index (Student B).
 
-Kraken's public OHLC endpoint returns the most recent 720 daily candles per pair.
-Each candle is stamped with the start of its UTC day, and the newest candle is the
-day still in progress. That candle is dropped so that features are only ever built
-from closed days, exactly as the deployed API does at inference time.
+Two sources, used for different jobs:
+
+* The course-provided CoinMarketCap history (``data/raw/coinmarketcap``, 2014-2025)
+  is the training and validation data: 11 years cover far more risk regimes than any
+  free API window.
+* Kraken's public OHLC API is what the deployed service reads. Its newest 720 daily
+  candles give the out-of-source test period (2026) and the live inference data.
+  Each candle is stamped with the start of its UTC day and the newest one is still in
+  progress, so it is dropped: features are only ever built from closed days.
 """
 
 from __future__ import annotations
 
+import re
 import time
 from pathlib import Path
 
@@ -112,3 +118,47 @@ def audit_ohlcv(df: pd.DataFrame) -> pd.DataFrame:
             }
         )
     return pd.DataFrame(rows)
+
+
+PROVIDED_COLUMNS = ["date", "token", "open", "high", "low", "close", "volume", "marketCap"]
+
+
+def load_provided_dataset(root: str | Path) -> pd.DataFrame:
+    """Read the CoinMarketCap yearly exports (one folder per token, ';'-separated, newest first).
+
+    Empty yearly files (years before a token existed) are skipped. Consecutive yearly
+    files overlap at their boundary dates; those duplicate rows are identical, so the
+    last copy is kept.
+    """
+    frames = []
+    for path in sorted(Path(root).glob("*/*.csv")):
+        if path.stat().st_size < 200:  # header-only placeholder file
+            continue
+        df = pd.read_csv(path, sep=";", encoding="utf-8-sig")
+        df["token"] = path.parent.name
+        frames.append(df)
+    raw = pd.concat(frames, ignore_index=True)
+    raw["date"] = pd.to_datetime(raw["timeOpen"], utc=True).dt.tz_localize(None).dt.normalize()
+    raw = raw.sort_values(["token", "date"]).drop_duplicates(["token", "date"], keep="last")
+    return raw[PROVIDED_COLUMNS].reset_index(drop=True)
+
+
+def reindex_daily(df: pd.DataFrame) -> pd.DataFrame:
+    """Insert empty rows for missing calendar days so rolling windows never span a gap."""
+    parts = []
+    for token, g in df.groupby("token", sort=False):
+        days = pd.DataFrame({"date": pd.date_range(g["date"].min(), g["date"].max(), freq="D"), "token": token})
+        parts.append(days.merge(g, on=["date", "token"], how="left"))
+    return pd.concat(parts, ignore_index=True)
+
+
+def provided_file_inventory(root: str | Path) -> pd.DataFrame:
+    """One row per yearly export file: token, file name, rows, and whether it is empty."""
+    rows = []
+    for path in sorted(Path(root).glob("*/*.csv")):
+        n = 0 if path.stat().st_size < 200 else sum(1 for _ in path.open(encoding="utf-8-sig")) - 1
+        year = re.search(r"_(\d{4})-", path.name)
+        rows.append({"token": path.parent.name, "file": path.name, "start_year": int(year.group(1)) if year else None,
+                     "rows": n, "is_empty": n == 0})
+    return pd.DataFrame(rows)
+
