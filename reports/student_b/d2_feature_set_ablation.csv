@@ -1,0 +1,25 @@
+config,feature set,formulation,n_features,CV MAE,fold std
+moderate,"S1 required inputs, raw MaxPrice20",direct,4,10.337242082459323,1.9230853576484928
+moderate,"S1 required inputs, raw MaxPrice20",anchored,4,8.179087021721275,1.1122195599328155
+moderate,"S2 required inputs, MaxPrice20 as DrawdownRisk",direct,4,9.059166127552766,1.5601147883538802
+moderate,"S2 required inputs, MaxPrice20 as DrawdownRisk",anchored,4,7.910884179722517,1.3582609796538665
+moderate,S3 S2 + CurrentMRI,direct,5,8.933436912625519,1.4844616820541368
+moderate,S3 S2 + CurrentMRI,anchored,5,7.961113363750327,1.3439777111588536
+moderate,S4 S3 + carry-window features,direct,9,8.099195065267134,1.392116656902593
+moderate,S4 S3 + carry-window features,anchored,9,8.001937145527453,1.2415386257533911
+moderate,S5 S4 + TrendStrength (own),direct,10,8.07908679080209,1.4232446287528213
+moderate,S5 S4 + TrendStrength (own),anchored,10,7.951160982428263,1.2728090246195527
+moderate,S6 S4 without GR,direct,8,7.882697873175883,1.2711640750259952
+moderate,S6 S4 without GR,anchored,8,7.77462515417631,1.1850223086325227
+regularised,"S1 required inputs, raw MaxPrice20",direct,4,10.439384087651181,2.387926394566312
+regularised,"S1 required inputs, raw MaxPrice20",anchored,4,6.762666428982799,1.5351022767786904
+regularised,"S2 required inputs, MaxPrice20 as DrawdownRisk",direct,4,9.967085118638161,2.4432176681611177
+regularised,"S2 required inputs, MaxPrice20 as DrawdownRisk",anchored,4,6.721945612534145,1.559927921704246
+regularised,S3 S2 + CurrentMRI,direct,5,9.400556002209205,2.0854385142649723
+regularised,S3 S2 + CurrentMRI,anchored,5,6.726904775381392,1.5526850236854697
+regularised,S4 S3 + carry-window features,direct,9,8.744420119914846,2.0517255763160556
+regularised,S4 S3 + carry-window features,anchored,9,6.700268586485343,1.4922366946660466
+regularised,S5 S4 + TrendStrength (own),direct,10,8.74270064769891,2.0518112523652925
+regularised,S5 S4 + TrendStrength (own),anchored,10,6.7062596712399625,1.4836718429203253
+regularised,S6 S4 without GR,direct,8,8.749480297236644,2.0536386345313504
+regularised,S6 S4 without GR,anchored,8,6.693566731626648,1.4515474694867454
