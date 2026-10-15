@@ -1,0 +1,6 @@
+Scenario,RMSE,MAE,R2,Recall_High
+all_peers_up,14.6402,10.4688,0.2274,0.4679
+student_b_down,19.2183,16.5384,-0.3313,1.0
+student_c_down,15.8142,11.0973,0.0986,0.3792
+student_d_down,14.599,10.58,0.2318,0.6147
+all_peers_down,20.834,18.0406,-0.5645,1.0

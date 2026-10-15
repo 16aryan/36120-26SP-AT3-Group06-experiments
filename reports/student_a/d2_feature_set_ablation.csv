@@ -1,0 +1,6 @@
+Feature Set,RMSE,MAE,R2,Recall_High,Features Count
+1. Owned Return20 Only,14.2862,11.4827,0.2407,0.1721,1
+2. Return20 + TrendStrength,14.9361,11.703,0.17,0.3442,2
+3. Core 4 Features (Assigned),15.6384,12.3229,0.0901,0.3674,4
+4. Core + CurrentAPI Anchor,15.4649,12.0155,0.1102,0.4372,5
+5. Core + Full Carry Window,14.3032,11.2928,0.2389,0.3767,10
