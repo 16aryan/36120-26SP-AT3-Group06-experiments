@@ -21,6 +21,9 @@
 - **Forecast Horizon:** +7 Days ($t+7$)
 - **Optimization Strategy:** Optuna (`optuna==4.9.0`) with 5-Fold `TimeSeriesSplit` Cross-Validation
 - **Deployment Platform:** Render Cloud Native Web Service (Python 3.12.13)
+- **Live Production API:** [https://three6120-26sp-at3-group06-studenta.onrender.com](https://three6120-26sp-at3-group06-studenta.onrender.com)
+- **Interactive Swagger UI (API Docs):** [https://three6120-26sp-at3-group06-studenta.onrender.com/docs](https://three6120-26sp-at3-group06-studenta.onrender.com/docs)
+- **Health Check Endpoint:** [https://three6120-26sp-at3-group06-studenta.onrender.com/health](https://three6120-26sp-at3-group06-studenta.onrender.com/health)
 
 ---
 
