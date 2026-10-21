@@ -8,8 +8,9 @@
 - **Group:** Group 06 (UTS 36120 Spring 2026)
 - **Student A:** Aryan Goel (ID: `26040826`) – Asset Performance Analytics (Target: API, XGBoost Regressor)
 - **Student B:** Dhruv Sharma (ID: `25974991`) – Market Risk Analytics (Target: MRI, LightGBM Regressor) – branch `Student_B_25974991`, notebook `notebooks/02_student_b_mri_experiment.ipynb`
-- **Student C:** [Team Member C] (ID: [Student ID C]) – Trend Detection Analytics (Target: TC, XGBoost Classifier)
-- **Student D:** [Team Member D] (ID: [Student ID D]) – Trading Opportunity Analytics (Target: TOR, LightGBM Classifier)
+- **Student C:** Unallocated (2-Person Group Formation) – Trend Detection Analytics (Target: TC; Simulated Peer Service)
+- **Student D:** Unallocated (2-Person Group Formation) – Trading Opportunity Analytics (Target: TOR; Simulated Peer Service)
+
 
 ### 👤 Student A Profile
 - **Student Name:** Aryan Goel
@@ -103,23 +104,23 @@ To prevent temporal data leakage during hyperparameter selection, tuning was con
 #### Optimal Hyperparameters Selected
 ```json
 {
-  "n_estimators": 100,
+  "n_estimators": 150,
   "max_depth": 2,
-  "learning_rate": 0.02427,
+  "learning_rate": 0.01887,
   "subsample": 0.6,
-  "colsample_bytree": 0.7,
-  "min_child_weight": 6,
-  "reg_alpha": 0.07146,
-  "reg_lambda": 0.15547
+  "colsample_bytree": 0.9,
+  "min_child_weight": 4,
+  "reg_alpha": 0.9627,
+  "reg_lambda": 0.0312
 }
 ```
 
 ### Normalized Feature Importance
 Feature importance derived from the final serialized XGBoost regressor (normalized gain):
-1. **`Return20` (Student A):** **41.07%**
-2. **`TrendStrength` (Student B):** **38.42%**
-3. **`Volatility20` (Student C):** **11.95%**
-4. **`RelativeVolume` (Student D):** **8.56%**
+1. **`TrendStrength` (Student B):** **45.74%**
+2. **`Return20` (Student A):** **36.65%**
+3. **`RelativeVolume` (Student D):** **9.69%**
+4. **`Volatility20` (Student C):** **7.92%**
 
 ---
 
@@ -174,7 +175,7 @@ Verifies component clipping, performance band mapping, feature calculations, emb
 ```bash
 python -m src.student_a.train
 ```
-Fetches/loads Kraken daily candles, computes owned features, runs 40 Optuna TPE trials, performs feature ablation and peer outage resilience tests, and exports serialized model artefacts to `models/student_a_xgboost_api.joblib` and `models/student_a/best_xgboost.json`.
+Fetches/loads Kraken daily candles, computes owned features, runs 40 Optuna TPE trials, performs feature ablation and peer outage resilience tests, and exports serialized model artefacts to `models/student_a/student_a_xgboost_api.joblib` and `models/student_a/metadata.json`.
 
 ### 4. Run the Interactive Experiment Notebook
 ```bash
@@ -184,9 +185,10 @@ Follows the UTS experiment template with all 164 cells fully executed, producing
 
 ### 5. Run the FastAPI Microservice Locally
 ```bash
+cd 36120-26SP-AT3-Group06-StudentA-api
 uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 ```
-Interactive Swagger documentation is accessible at `http://localhost:8000/docs`.
+Interactive Swagger documentation is accessible at `http://localhost:8000/docs` (10 unit tests pass in `36120-26SP-AT3-Group06-StudentA-api/tests/test_api.py`).
 
 ---
 

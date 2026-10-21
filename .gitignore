@@ -34,6 +34,11 @@ ENV/
 # Jupyter Notebook
 .ipynb_checkpoints
 
+# Testing & Cache
+.pytest_cache/
+.coverage
+htmlcov/
+
 # IDE files
 .idea/
 .vscode/
