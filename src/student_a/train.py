@@ -22,7 +22,6 @@ from sklearn.metrics import mean_squared_error
 from .data import audit_ohlcv, load_raw_data
 from .features import (
     ALL_CANDIDATE_FEATURES,
-    CARRY_FEATURES,
     CORE_MODEL_FEATURES,
     HORIZON,
     STUDENT_A_OWNED_FEATURES,
@@ -300,3 +299,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     execute_pipeline(refresh=args.refresh, n_trials=args.trials, output_dir=args.output_dir)
+

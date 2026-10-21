@@ -23,10 +23,10 @@ from typing import Any
 
 import numpy as np
 import pandas as pd
-from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 import xgboost as xgb
+from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
-from .features import CORE_MODEL_FEATURES, HORIZON, REQUIRED_INPUTS
+from .features import HORIZON
 
 logger = logging.getLogger(__name__)
 

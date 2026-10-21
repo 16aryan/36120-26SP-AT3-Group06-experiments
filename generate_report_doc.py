@@ -5,13 +5,12 @@ for Student A (Aryan Goel - 26040826): Asset Performance Analytics.
 UTS 36120 Advanced Machine Learning Applications, Spring 2026.
 """
 
-import docx
 from docx import Document
-from docx.shared import Inches, Pt, RGBColor
+from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH
-from docx.enum.table import WD_TABLE_ALIGNMENT, WD_ALIGN_VERTICAL
-from docx.oxml import OxmlElement, parse_xml
-from docx.oxml.ns import qn, nsdecls
+from docx.oxml import parse_xml
+from docx.oxml.ns import nsdecls
+from docx.shared import Inches, Pt, RGBColor
 
 def create_report():
     doc = Document()
@@ -176,7 +175,7 @@ def create_report():
     p_meta = doc.add_paragraph()
     p_meta.paragraph_format.space_after = Pt(10)
     r_meta = p_meta.add_run("Aryan Goel  ·  Student ID: 26040826  ·  Group 06  ·  36120 Advanced Machine Learning Applications, Spring 2026\n"
-                           "Team Profile: Student A: Aryan Goel (26040826) | Student B: Dhruv Sharma (25974991) | Student C: [INSERT STUDENT C] | Student D: [INSERT STUDENT D]")
+                           "Team Profile: Student A: Aryan Goel (26040826) | Student B: Dhruv Sharma (25974991) | Student C: Student C | Student D: Kang Fu (24998534)")
     r_meta.font.name = "Calibri"
     r_meta.font.size = Pt(9.5)
     r_meta.font.color.rgb = MUTED

@@ -16,9 +16,7 @@ import pandas as pd
 import pytest
 
 from src.student_a.features import (
-    CARRY_WINDOW,
     HORIZON,
-    WINDOW,
     compute_api_components,
     compute_token_features,
     performance_band,
@@ -26,7 +24,6 @@ from src.student_a.features import (
 from src.student_a.modeling import (
     PEER_OUTAGES,
     date_split,
-    evaluate_regression,
     fit_xgboost,
     simulate_outage_data,
 )
