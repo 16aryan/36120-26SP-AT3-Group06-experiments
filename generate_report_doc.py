@@ -414,7 +414,7 @@ def create_report():
             ["Structural Carry-Forward (CarryAPI)", "14.93", "10.45", "0.197", "Matches tuned model on MAE (10.45 vs 10.47) due to 65% target window overlap."],
             ["Ridge Regression (L2 Shrinkage)", "15.37", "11.20", "0.149", "Linear baseline; underfits piecewise target bounds."],
             ["Default XGBoost (Untuned)", "16.99", "12.46", "-0.041", "Severely overfits noisy crypto regimes (negative R²)."],
-            ["Optuna-Tuned XGBoost (Production)", "14.64", "10.47", "0.227", "Best overall hold-out model (lowest RMSE, highest R²)."]
+            ["Optuna-Tuned XGBoost (Production)", "14.64", "10.47", "0.227", "Best RMSE (lowest RMSE 14.64, ties carry-forward on MAE 10.45 vs 10.47, highest R² 0.227)."]
         ]
     )
 
@@ -423,6 +423,7 @@ def create_report():
     add_bullet("Relative Improvement vs Baseline: ", "Optuna-tuned XGBoost cuts RMSE by 1.79 points (14.64 vs 16.43, -10.9% error reduction), cuts MAE by 1.28 points (10.47 vs 11.75), and lifts R² from 0.026 to 0.227 (+0.201 increase).")
     add_bullet("Open Reporting of Carry-Forward Baseline: ", "We report openly that on the multi-asset panel hold-out test set, the structural carry-forward baseline (CarryAPI) matches the tuned model on MAE (10.45 vs 10.47). Because 13 of the 20 days in the forward window are already observed at time t (65% overlap), carry-forward is an exceptionally strong benchmark for absolute error. However, Optuna-tuned XGBoost achieves superior quadratic performance (RMSE 14.64 vs 14.93) and higher explained variance (R² 0.227 vs 0.197), demonstrating that the machine learning model better suppresses large variance outliers and non-linear momentum shifts during regime changes.")
     add_bullet("Resolution of Overfitting: ", "Default XGBoost produced a negative R² (-0.041) due to tree memorization. Optuna's shallow tree depth (max_depth=2), conservative shrinkage, and L1/L2 penalties completely resolved this flaw.")
+    add_bullet("Platform Reproducibility: ", "When executing under identical pinned dependencies (numpy==2.5.4, xgboost==3.3.0, optuna==4.9.0), underlying BLAS and multi-threading differences across operating systems (e.g., macOS Darwin vs Linux) can lead Optuna's search trajectories to select different candidate trials under identical random seeds. In a clean Linux build, Optuna selected 550 trees achieving a test RMSE of 14.32 and R² of 0.261 (compared to 150 trees, RMSE 14.64, and R² 0.227 on macOS).")
 
     add_h3("4. Microservice Peer Outage Resilience (Missing-Value Tolerance)")
     add_p("To fulfill UTS assessment criteria on distributed system reliability, inference resilience was evaluated under simulated peer microservice outages (saved to reports/student_a/j4_outage_resilience.csv):")
@@ -471,11 +472,11 @@ def create_report():
 
     add_h3("6. Residual Diagnostics & Error Analysis")
     add_p("Residual analysis on out-of-sample test errors (Residual = y_true - y_pred, saved to reports/figures/student_a/j4_residuals.png):")
-    add_bullet("Mean Error (μ): ", "+4.08 (predictions are well-centered with homoscedastic dispersion across normal market regimes).")
-    add_bullet("Median Error: ", "-2.48 (predictions centered closely around ground truth).")
-    add_bullet("Standard Deviation (σ): ", "14.07 (consistent with hold-out test RMSE of 14.64).")
+    add_bullet("Mean Error (μ): ", "+4.08 (indicating a moderate positive average error offset across the panel hold-out).")
+    add_bullet("Median Error: ", "+1.82 (confirming mild positive bias).")
+    add_bullet("Standard Deviation (σ): ", "14.07 (consistent with hold-out test RMSE of 14.64, spanning -37.48 to +53.94).")
     add_bullet("Decision Band Accuracy: ", "54% agreement when mapping continuous scores into operational decision bands (below 50, 50–70, 70+).")
-    add_bullet("Residual Skewness & Tail Dispersion: ", "Errors exhibit mild positive tail skew during rapid bullish breakout regimes where price momentum accelerates faster than 20-day rolling moving averages can adjust.")
+    add_bullet("Residual Skewness & Error Dispersion: ", "Residual skewness is +0.93 (positive tail skew). Error dispersion is not uniformly homoscedastic, widening at higher predicted values during abrupt bullish breakouts where actual price expansion outpaces moving averages.")
 
     add_h3("7. Normalized Feature Importance (Gain)")
     table_imp = doc.add_table(rows=1, cols=3)

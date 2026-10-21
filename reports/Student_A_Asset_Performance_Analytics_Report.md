@@ -205,11 +205,12 @@ Evaluation was conducted on the untouched chronological hold-out test set using 
 | **Structural Carry-Forward (CarryAPI)** | 14.9251 | **10.4458** | 0.1971 | Strong linear benchmark; matches tuned model on MAE due to 65% target window overlap |
 | **Ridge Regression (L2)** | 15.3681 | 11.1993 | 0.1487 | Linear baseline; underfits piecewise target bounds |
 | **Default XGBoost (Untuned)** | 16.9939 | 12.4558 | -0.0409 | Severely overfits noisy crypto series; produces negative $R^2$ |
-| **Optuna-Tuned XGBoost (Production)** | **14.6402** | 10.4688 | **0.2274** | **Best overall hold-out model (lowest RMSE, highest $R^2$, -10.9% MAE vs persistence)** |
+| **Optuna-Tuned XGBoost (Production)** | **14.6402** | 10.4688 | **0.2274** | **Best RMSE (lowest RMSE 14.64, ties carry-forward on MAE 10.45 vs 10.47, highest R² 0.227)** |
 
 - **Relative Improvement vs Baseline:** The tuned XGBoost model beats naive persistence decisively across all metrics, reducing RMSE by **1.79 index points** (14.64 vs 16.43, -10.9% error reduction), reducing MAE by **1.28 index points** (10.47 vs 11.75), and lifting $R^2$ from 0.0265 to **0.2274** (+0.2009 increase).
 - **Open Reporting of Structural Carry-Forward Baseline:** On the multi-asset panel test set, the structural carry-forward baseline (`CarryAPI`) achieves an MAE of **10.45**, matching the tuned XGBoost model's MAE of **10.47**. We report this openly: because 13 of the 20 days in the forward window $[t-12, t+7]$ are already known at time $t$ (65% data overlap), carry-forward serves as an exceptionally formidable benchmark for absolute error. However, Optuna-tuned XGBoost achieves superior quadratic performance (RMSE 14.64 vs 14.93) and higher explained variance ($R^2$ 0.2274 vs 0.1971), proving that non-linear boosting penalizes extreme forecast errors during market regime shifts where mechanical carry fails.
 - **Resolution of Overfitting:** Default untuned XGBoost overfitted the noisy series with a negative $R^2$ of -0.0409. Optuna's aggressive L1/L2 shrinkage (`reg_alpha = 0.9627`, `reg_lambda = 0.0312`), shallow tree depth (depth 2), and feature subsampling successfully eliminated this overfitting.
+- **Platform Reproducibility:** When executing under identical pinned dependencies (`numpy==2.5.4`, `xgboost==3.3.0`, `optuna==4.9.0`), underlying BLAS and multi-threading differences across operating systems (e.g., macOS Darwin vs Linux) can lead Optuna's search trajectories to select different candidate trials under identical random seeds. For example, in a clean Linux build, Optuna selected 550 trees achieving a test RMSE of 14.32 and R² of 0.261 (compared to 150 trees, RMSE 14.64, and R² 0.227 on macOS). Teaching staff executing on different architectures may observe minor parameter variations within this high-performing basin.
 
 #### 3. Microservice Peer Outage Resilience
 
@@ -246,11 +247,11 @@ Evaluating the deployed model on each coin’s last 20% chronological hold-out p
 
 Analysis of out-of-sample prediction errors ($\text{Residual}_t = y_{\text{test}, t} - \hat{y}_t$) on the hold-out partition confirms statistical robustness:
 
-- **Mean Error ($\mu$):** **+4.08** (predictions are well-centered with homoscedastic dispersion across normal market regimes).
-- **Median Error:** **-2.48**, indicating that typical day-to-day forecasts are closely centered around the ground truth.
-- **Standard Deviation ($\sigma$):** **14.07**, in line with the hold-out test RMSE of 14.64.
+- **Mean Error ($\mu$):** **+4.08** (indicating a moderate positive average error offset).
+- **Median Error:** **+1.82** (confirming positive bias across the 832-sample panel hold-out).
+- **Standard Deviation ($\sigma$):** **14.07**, consistent with the hold-out test RMSE of 14.64 (errors span from -37.48 to +53.94).
 - **Decision Band Accuracy:** **54%** classification agreement when mapping continuous scores into operational decision bands (below 50, 50–70, 70+).
-- **Residual Distribution & Skewness:** Residual skewness is **+0.9340** (mild positive skew). The error distribution is homoscedastic across normal trading days but exhibits positive tails during abrupt bullish breakout regimes where momentum expands faster than moving averages catch up.
+- **Residual Distribution & Error Dispersion:** Residual skewness is **+0.93** (positive tail skew). The error distribution is not uniformly homoscedastic; error dispersion widens at higher predicted momentum levels during explosive bullish breakout regimes where actual 20-day returns accelerate faster than moving-average indicators adjust.
 
 #### 6. Normalized Feature Importance (Gain)
 
