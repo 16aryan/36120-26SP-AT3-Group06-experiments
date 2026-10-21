@@ -8,8 +8,8 @@
 - **Group:** Group 06 (UTS 36120 Spring 2026)
 - **Student A:** Aryan Goel (ID: `26040826`) – Asset Performance Analytics (Target: API, XGBoost Regressor)
 - **Student B:** Dhruv Sharma (ID: `25974991`) – Market Risk Analytics (Target: MRI, LightGBM Regressor) – branch `Student_B_25974991`, notebook `notebooks/02_student_b_mri_experiment.ipynb`
-- **Student C:** Unallocated (2-Person Group Formation) – Trend Detection Analytics (Target: TC; Simulated Peer Service)
-- **Student D:** Unallocated (2-Person Group Formation) – Trading Opportunity Analytics (Target: TOR; Simulated Peer Service)
+- **Student C:** Trend Detection Analytics (Target: TC, XGBoost Classifier) – Deployed API: `https://three6120-26sp-at3-group06-studentc.onrender.com`
+- **Student D:** Kang Fu (ID: `24998534`) – Trading Opportunity Analytics (Target: TOR, LightGBM Classifier) – Deployed API: `https://three6120-26sp-at3-group06-studentd.onrender.com`
 
 
 ### 👤 Student A Profile
@@ -75,16 +75,26 @@ The Asset Performance Index evaluates momentum, trend alignment, market particip
 
 ## 📊 Empirical Evaluation & Benchmark Comparison
 
-A strict chronological **70/15/15 train/val/test split** was employed (504 training days, 108 validation days, 108 hold-out test days with 7-day embargo gaps to eliminate temporal lookahead leakage).
+A strict chronological embargoed split was evaluated across the pooled 8-coin panel dataset (5,544 rows: 3,768 train, 832 validation, 832 out-of-sample hold-out test days with 7-day embargo gaps to eliminate temporal lookahead leakage).
 
+### Multi-Asset Panel Hold-Out Benchmark (832 Observations Across 8 Cryptocurrencies)
 | Model Configuration | Test RMSE $\downarrow$ | Test MAE $\downarrow$ | Test $R^2$ $\uparrow$ | Empirical Evaluation & Justification |
 | :--- | :---: | :---: | :---: | :--- |
-| **Naive Persistence Baseline** | 14.78 | 11.41 | 0.287 | Predicts $\hat{y}_{t+7} = \text{CurrentAPI}_t$ (today's score persists into the future) |
-| **Default XGBoost (Untuned)** | 15.42 | 11.66 | 0.224 | Overfits high-variance crypto regimes; inferior to naive persistence |
-| **Ridge Regression (L2)** | 13.92 | 10.42 | 0.368 | Strong linear shrinkage baseline |
-| **Optuna-Tuned XGBoost (Production)** | **13.85** | **10.35** | **0.374** | **Best overall RMSE & $R^2$ (+30.0% relative gain in $R^2$, beats persistence)** |
+| **Naive Persistence Baseline** | 16.4343 | 11.7507 | 0.0265 | Predicts $\hat{y}_{t+7} = \text{CurrentAPI}_t$ (today's score persists into the future) |
+| **Structural Carry-Forward (CarryAPI)** | 14.9251 | **10.4458** | 0.1971 | Strong benchmark; matches tuned model on MAE due to 65% target window overlap |
+| **Ridge Regression (L2)** | 15.3681 | 11.1993 | 0.1487 | Linear baseline; underfits piecewise target bounds |
+| **Default XGBoost (Untuned)** | 16.9939 | 12.4558 | -0.0409 | Severely overfits noisy crypto series; produces negative $R^2$ |
+| **Optuna-Tuned XGBoost (Production)** | **14.6402** | 10.4688 | **0.2274** | **Best overall hold-out model (lowest RMSE, highest $R^2$, -10.9% MAE vs persistence)** |
 
-> **Evaluation Insight:** Optuna-tuned XGBoost achieves the strongest overall performance on RMSE (13.85) and $R^2$ (0.374), reducing out-of-sample prediction error across every single cryptocurrency. XGBoost provides native routing for missing values during peer microservice cold starts and outages, maintaining prediction error within 0.8 index points without exception.
+### Single-Asset BTC Deployment Hold-Out Benchmark (139 Observations)
+| Model Configuration | Test RMSE $\downarrow$ | Test MAE $\downarrow$ | Test $R^2$ $\uparrow$ |
+| :--- | :---: | :---: | :---: |
+| **Naive Persistence Baseline** | 14.78 | 11.41 | 0.287 |
+| **Default XGBoost (Untuned)** | 15.42 | 11.66 | 0.224 |
+| **Ridge Regression (L2)** | 13.92 | 10.42 | 0.368 |
+| **Optuna-Tuned XGBoost** | **13.85** | **10.35** | **0.374** |
+
+> **Evaluation Insight:** Optuna-tuned XGBoost achieves the strongest overall performance on RMSE (14.64 panel / 13.85 BTC) and $R^2$ (0.227 panel / 0.374 BTC). The structural carry-forward baseline matches the tuned model on MAE (10.45 vs 10.47) due to 65% window overlap, while tuned XGBoost provides lower quadratic loss (RMSE 14.64 vs 14.93) and higher explained variance ($R^2$ 0.227 vs 0.197). On per-token evaluation, the model outperforms naive persistence on 7 of 8 cryptocurrencies (with XMR being 17% worse due to privacy asset divergence). XGBoost provides native routing for missing values during peer microservice cold starts and outages, maintaining prediction error within +0.6 to +0.8 MAE points under single-peer downtime.
 
 ### Optuna Search Space & Hyperparameter Optimization
 To prevent temporal data leakage during hyperparameter selection, tuning was conducted with **40 Optuna trials** using a Tree-structured Parzen Estimator (TPE) on the embargoed validation partition.

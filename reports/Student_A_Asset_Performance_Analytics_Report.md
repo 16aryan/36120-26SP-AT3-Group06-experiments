@@ -209,7 +209,7 @@ Evaluation was conducted on the untouched chronological hold-out test set using 
 
 - **Relative Improvement vs Baseline:** The tuned XGBoost model beats naive persistence decisively across all metrics, reducing RMSE by **1.79 index points** (14.64 vs 16.43, -10.9% error reduction), reducing MAE by **1.28 index points** (10.47 vs 11.75), and lifting $R^2$ from 0.0265 to **0.2274** (+0.2009 increase).
 - **Open Reporting of Structural Carry-Forward Baseline:** On the multi-asset panel test set, the structural carry-forward baseline (`CarryAPI`) achieves an MAE of **10.45**, matching the tuned XGBoost model's MAE of **10.47**. We report this openly: because 13 of the 20 days in the forward window $[t-12, t+7]$ are already known at time $t$ (65% data overlap), carry-forward serves as an exceptionally formidable benchmark for absolute error. However, Optuna-tuned XGBoost achieves superior quadratic performance (RMSE 14.64 vs 14.93) and higher explained variance ($R^2$ 0.2274 vs 0.1971), proving that non-linear boosting penalizes extreme forecast errors during market regime shifts where mechanical carry fails.
-- **Resolution of Overfitting:** Default untuned XGBoost overfitted the noisy series with a negative $R^2$ of -0.0409. Optuna's aggressive L1/L2 shrinkage (`reg_alpha = 0.0715`, `reg_lambda = 0.1555`), shallow tree depth (depth 2), and feature subsampling successfully eliminated this overfitting.
+- **Resolution of Overfitting:** Default untuned XGBoost overfitted the noisy series with a negative $R^2$ of -0.0409. Optuna's aggressive L1/L2 shrinkage (`reg_alpha = 0.9627`, `reg_lambda = 0.0312`), shallow tree depth (depth 2), and feature subsampling successfully eliminated this overfitting.
 
 #### 3. Microservice Peer Outage Resilience
 
