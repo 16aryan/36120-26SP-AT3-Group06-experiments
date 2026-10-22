@@ -152,13 +152,16 @@ All engineered features utilize strictly backward-looking information up to day 
 
 | Candidate Feature | Pearson $r$ | Spearman $r$ | Mutual Info | Pipeline Selection Status |
 | :--- | :---: | :---: | :---: | :--- |
-| **CurrentAPI (today's score)** | **+0.62** | **+0.61** | 0.36 | Benchmark anchor (persistence baseline) |
-| **TrendStrength (Student B)** | **+0.567** | **+0.55** | 0.41 | **Selected: Core Input 2** |
-| **Return20 (Student A)** | **+0.395** | **+0.38** | 0.32 | **Selected: Core Input 1** |
-| **Return5 (Student A)** | +0.352 | +0.34 | 0.21 | Omitted: redundant with Return20 |
-| **DailyReturn (Student A)** | +0.165 | +0.15 | 0.04 | Omitted: high-frequency noise |
-| **RelativeVolume (Student D)** | **+0.174** | **+0.16** | 0.05 | **Selected: Core Input 4** |
-| **Volatility20 (Student C)** | **-0.070** | **-0.06** | 0.18 | **Selected: Core Input 3** |
+| **CurrentAPI (today's score)** | **+0.619** | **+0.622** | 0.287 | Benchmark anchor (persistence baseline) |
+| **TrendStrength (Student B)** | **+0.567** | **+0.659** | 0.339 | **Selected: Core Input 2** |
+| **Return20 (Student A)** | **+0.395** | **+0.577** | 0.277 | **Selected: Core Input 1** |
+| **Return5 (Student A)** | +0.455 | +0.487 | 0.198 | Omitted: redundant with Return20 |
+| **DailyReturn (Student A)** | +0.222 | +0.212 | 0.027 | Omitted: high-frequency noise |
+| **RelativeVolume (Student D)** | **+0.174** | **+0.143** | 0.030 | **Selected: Core Input 4** |
+| **Volatility20 (Student C)** | **-0.070** | **-0.162** | 0.149 | **Selected: Core Input 3** |
+
+*Information Metrics Ranking:* Mutual information was estimated on the 3,768 training rows with scikit-learn's `mutual_info_regression` (n_neighbors=5, random_state=42): TrendStrength 0.339, CurrentAPI 0.287, Return20 0.277, Return5 0.198, Volatility20 0.149, RelativeVolume 0.030, DailyReturn 0.027. The ranking confirms that TrendStrength and Return20 carry the strongest non-linear dependency with the future index, followed by Return5 and Volatility20.
+
 
 #### Candidate Feature Set Ablation Experiment
 
@@ -231,7 +234,7 @@ Evaluation was conducted on the untouched chronological hold-out test set using 
 | Model Configuration | Test RMSE $\downarrow$ | Test MAE $\downarrow$ | Test $R^2$ $\uparrow$ | Empirical Evaluation & Justification |
 | :--- | :---: | :---: | :---: | :--- |
 | **Naive Persistence Baseline** | 16.4343 | 11.7507 | 0.0265 | Predicts $\hat{y}_{t+7} = \text{CurrentAPI}_t$ (today's score persists into the future) |
-| **Structural Carry-Forward (CarryAPI)** | 14.9251 | **10.4458** | 0.1971 | Strong linear benchmark; matches tuned model on MAE due to 65% target window overlap |
+| **Structural Carry-Forward (CarryAPI)** | 14.9251 | **10.4458** | 0.1971 | Strong structural baseline; matches tuned model on MAE due to 65% target window overlap |
 | **Ridge Regression (L2)** | 15.3681 | 11.1993 | 0.1487 | Linear baseline; underfits piecewise target bounds |
 | **Default XGBoost (Untuned)** | 16.9939 | 12.4558 | -0.0409 | Severely overfits noisy crypto series; produces negative $R^2$ |
 | **Optuna-Tuned XGBoost (Production)** | **14.6402** | 10.4688 | **0.2274** | **Best RMSE (lowest RMSE 14.64, ties carry-forward on MAE 10.45 vs 10.47, highest R² 0.227)** |
@@ -266,7 +269,7 @@ Evaluating the deployed model on each coin’s chronological hold-out test parti
 | **SOL** | **12.74** | 13.91 | -8.4% | High beta momentum tracking |
 | **XRP** | **11.39** | 13.78 | -17.4% | Calm consolidation regime |
 | **DOGE** | **11.24** | 13.90 | -19.1% | Volatile volume-driven regime |
-| **XMR** | **10.02** | **8.56** | **+17.0%** | **Worse than persistence (17% worse)**; possibly reflecting Monero's privacy asset divergence |
+| **XMR** | **10.02** | **8.56** | **+17.0%** | **Worse than persistence (17% worse)**; with underperformance hypothesized as divergence in privacy-token market structure |
 | **XLM** | **14.91** | 16.87 | -11.6% | Significant absolute error reduction on wide swings |
 | **TRX** | **4.42** | 4.79 | -7.9% | Strongest overall accuracy; low tracking error |
 
@@ -301,16 +304,16 @@ To verify that the microservice architecture and data ingestion generalize beyon
 
 | Token | Asset Name | Live API Prediction Score | Prediction Date | Feature Provenance (`feature_sources`) | Verified HTTP Status |
 | :--- | :--- | :---: | :---: | :--- | :---: |
-| **BTC** | Bitcoin | **52.26** | 2026-10-20 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
-| **ETH** | Ethereum | **45.71** | 2026-10-20 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
-| **XRP** | Ripple | **40.90** | 2026-10-20 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
-| **SOL** | Solana | **41.40** | 2026-10-20 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
-| **DOGE** | Dogecoin | **39.51** | 2026-10-20 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
-| **XMR** | Monero | **67.50** | 2026-10-20 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
-| **XLM** | Stellar | **35.56** | 2026-10-20 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
-| **TRX** | Tron | **54.22** | 2026-10-20 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **BTC** | Bitcoin | **52.58** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **ETH** | Ethereum | **45.71** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **XRP** | Ripple | **43.98** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **SOL** | Solana | **44.79** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **DOGE** | Dogecoin | **40.68** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **XMR** | Monero | **70.92** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **XLM** | Stellar | **37.43** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **TRX** | Tron | **53.95** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
 
-*Audit Insight:* Live scores reflect prevailing market conditions (October 2026), where all eight tokens fetch live daily candles directly from Kraken. In all cases, live peer provenance was recorded accurately and returned cleanly with HTTP 200.
+*Audit Insight:* Live HTTP calls successfully fetch peer features across the network (`TrendStrength` from Student B and `RelativeVolume` from Student D over live REST contracts), while Student C's `Volatility20` gracefully falls back to local calculation as Student C was unallocated within Group 06. All eight tokens return HTTP 200 with non-trivial scores.
 
 ---
 
