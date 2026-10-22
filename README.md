@@ -183,7 +183,7 @@ Fetches/loads Kraken daily candles, computes owned features, runs 40 Optuna TPE 
 
 ### 4. Run the Interactive Experiment Notebook
 ```bash
-jupyter lab notebooks/01_student_a_asset_performance_index_experiment.ipynb
+jupyter lab notebooks/36120_26SP_AT3_Group06_StudentA_26040826_experiment.ipynb
 ```
 Follows the UTS experiment template with all 164 cells fully executed, producing 17 publication-quality figures in `reports/figures/student_a/`.
 
@@ -292,7 +292,7 @@ notebook documents every step and the reasoning behind the final model choice.
 
 ## Student D — Trading Opportunity Rating (24998534)
 
-Student D's reproducible work is in `src/student_d/`, the executed official-template notebook `notebooks/36120_26SP_AT3_Group06_24998534_experiment.ipynb`, `tests/test_student_d.py`, `models/student_d_lgbm_tor.joblib`, `models/student_d_metadata.json`, and `reports/student_d/`. The five-class t+7 target follows the Canvas TOR formula exactly; the model inputs are Return20 (A), MA5/MA20 (B), Volatility20 (C), and RelativeVolume (D). Student D also owns SMA20(Volume). Gaps are calendarized before rolling windows, and all time splits embargo seven-day labels.
+Student D's reproducible work is in `src/student_d/`, the executed official-template notebook `notebooks/36120_26SP_AT3_Group06_StudentC_24998534_experiment.ipynb`, `tests/test_student_d.py`, `models/student_d_lgbm_tor.joblib`, `models/student_d_metadata.json`, and `reports/student_d/`. The five-class t+7 target follows the Canvas TOR formula exactly; the model inputs are Return20 (A), MA5/MA20 (B), Volatility20 (C), and RelativeVolume (D). Student D also owns SMA20(Volume). Gaps are calendarized before rolling windows, and all time splits embargo seven-day labels.
 
 To reproduce with Python 3.12: install `requirements.txt`, then run `python -m src.student_d.train --trials 20` from this repository root and `pytest -q tests/test_student_d.py`. The training script reads the committed course CoinMarketCap files and the committed Kraken daily snapshot; `scripts/build_student_d_notebook.py` fills a copy of the official template, and `scripts/execute_student_d_notebook.py` runs it using the registered `uts-at3-student-d` kernel. The API production service lives in the separate private Student D repository, not in this shared experiments app.
 
