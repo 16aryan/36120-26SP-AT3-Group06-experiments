@@ -1,5 +1,6 @@
 Model,RMSE,MAE,R2,Recall_High
 Naive Persistence (CurrentAPI),16.4343,11.7507,0.0265,0.6544
+Structural Carry-Forward (CarryAPI),14.9251,10.4458,0.1971,0.5749
 Ridge Regression (L2),15.3681,11.1993,0.1487,0.2508
 Default XGBoost,16.9939,12.4558,-0.0409,0.4985
 Optuna-Tuned XGBoost (Production),14.6402,10.4688,0.2274,0.4679

@@ -88,6 +88,12 @@
         "R2": 0.0265,
         "Recall_High": 0.6544
       },
+      "Structural Carry-Forward (CarryAPI)": {
+        "RMSE": 14.9251,
+        "MAE": 10.4458,
+        "R2": 0.1971,
+        "Recall_High": 0.5749
+      },
       "Ridge Regression (L2)": {
         "RMSE": 15.3681,
         "MAE": 11.1993,
