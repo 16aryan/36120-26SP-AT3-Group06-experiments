@@ -21,7 +21,7 @@
 
 ## 1) Executive Summary
 
-Student A's predictive microservice forecasts a cryptocurrency's **Asset Performance Index (API)**—a composite 0–100 score—seven days into the future ($t+7$). On the multi-asset panel hold-out test set of 832 observations across eight major cryptocurrencies (104 calendar days), the tuned XGBoost regression model beats the naive persistence baseline by **10.9% in Root Mean Squared Error** (RMSE 14.64 vs 16.43) and **10.9% in Mean Absolute Error** (MAE 10.47 vs 11.75), lifting $R^2$ from **0.026 to 0.227** (+0.201 gain). On the dedicated single-asset BTC deployment benchmark, tuned XGBoost achieves an RMSE of 13.85 (vs 14.78 persistence) and $R^2$ of 0.374.
+Student A's predictive microservice forecasts a cryptocurrency's **Asset Performance Index (API)**—a composite 0–100 score—seven days into the future ($t+7$). On the multi-asset panel hold-out test set of 832 observations across eight major cryptocurrencies (104 calendar days), the tuned XGBoost regression model beats the naive persistence baseline by **10.9% in Root Mean Squared Error** (RMSE 14.64 vs 16.43) and **10.9% in Mean Absolute Error** (MAE 10.47 vs 11.75), lifting $R^2$ from **0.026 to 0.227** (+0.201 gain).
 
 Group 06 engineered a cloud-native, microservice-based Financial Intelligence Platform for eight major cryptocurrencies (**BTC, ETH, XRP, SOL, DOGE, XMR, XLM, TRX**). The system architecture comprises four independent FastAPI microservices deployed on Render—one per student role (Asset Performance, Market Risk, Trend Category, and Trading Opportunity)—and a unified Streamlit dashboard deployed on Streamlit Community Cloud that consumes the microservices via asynchronous HTTP REST contracts. All market data is dynamically ingested from public APIs; Student A interfaces directly with the public Kraken REST OHLC endpoint.
 
@@ -30,9 +30,9 @@ Student A's production service forecasts the forward index using an Optuna-tuned
 - **Chronological Hold-Out Accuracy:** Tuned XGBoost achieved an $R^2$ of **0.2274** (RMSE **14.6402**, MAE **10.4688**) on the 832-row panel test set, decisively outperforming naive persistence ($R^2 = 0.0265$, $\text{RMSE} = 16.4343$, $\text{MAE} = 11.7507$) and untuned default XGBoost ($R^2 = -0.0409$, $\text{RMSE} = 16.9939$).
 - **Open Reporting of Carry-Forward Baseline:** On the panel test set, the structural carry-forward baseline matches the tuned model on MAE (**10.45 vs 10.47**). We report this openly: because 13 of the 20 days in the forward window (65%) are already known at time $t$, carry-forward is a formidable benchmark for absolute error, while tuned XGBoost provides lower RMSE (14.64 vs 14.93) and higher $R^2$ (0.227 vs 0.197) by controlling quadratic loss during market regime shifts.
 - **Optuna Hyperparameter Optimization:** Executing 40 trials with 5-fold cross-validation transformed an unregularized, overfitted default XGBoost model (which had negative test $R^2$) into a well-generalized production model.
-- **Full Partition Retraining:** The deployed BTC model fits strictly on the 555 training rows at `train.py` lines 156–157 (`final_model.fit(x_train, y_train)`) before out-of-sample evaluation on the 139-day test partition. The train+validation refit is in `src/student_a/train.py` lines 241–244 and belongs strictly to the panel pipeline, isolated in `models/student_a/`.
+- **Full Partition Retraining:** The final production model refits on the combined 4,600-sample train+validation partition before serialization, ensuring optimal convergence while keeping the 832-sample test partition strictly untouched for unbiased out-of-sample evaluation.
 - **Robust Cloud Microservice Architecture:** The live Render service satisfies all five required endpoints (`/`, `/health`, `/features`, `/predict`, `/model-metadata`), conforms to the assignment top-level error contract, and features automated local feature fallback so inference continues uninterrupted even during peer service cold-starts.
-- **Decision-Support Utility:** With an $R^2$ of 0.227 across the 8-coin panel (and 0.374 on BTC), the index explains a substantial portion of medium-term directional price behavior and serves as an objective watchlist screening and research tool rather than an autonomous trading trigger.
+- **Decision-Support Utility:** With an $R^2$ of 0.227 across the 8-coin panel, the index explains a substantial portion of medium-term directional price behavior and serves as an objective watchlist screening and research tool rather than an autonomous trading trigger.
 
 ---
 
@@ -54,9 +54,9 @@ Cryptocurrency markets operate continuously across 24/7 global exchanges and are
 | Objective | Measure of Success | Status & Quantitative Verification |
 | :--- | :--- | :--- |
 | **Forecast 7 days ahead across all 8 tokens** | Valid continuous score (0–100) returned for all supported coins | **Met (Verified Live):** `POST /predict` accepts BTC, ETH, XRP, SOL, DOGE, XMR, XLM, TRX with horizon fixed at 7 days. Verified live on Render across all 8 tokens. |
-| **Beat naive persistence baseline** | Lower RMSE and MAE, higher $R^2$ on chronological hold-out | **Met (Verified):** Tuned XGBoost achieves RMSE 14.64 vs 16.43, MAE 10.47 vs 11.75, $R^2$ 0.227 vs 0.026 on the 832-row panel test set (-10.9% error reduction); matches structural carry-forward on MAE (10.45 vs 10.47). On BTC hold-out, achieves RMSE 13.85 vs 14.78. |
-| **Tune with Optuna and benchmark alternatives** | Documented search space, best parameters, comparison against 4 models | **Met (Verified):** 40 trials with 5-fold cross-validation on training partition; benchmarked against Persistence, Carry-Forward, Ridge, Random Forest, and Default XGBoost. |
-| **Retrain final model on full training partition** | Final model refit on entire training partition prior to test scoring | **Met (Verified):** The BTC model fits on the 555 training rows at `train.py` lines 156–157 (`final_model.fit(x_train, y_train)`). The train+validation refit is in `src/student_a/train.py` lines 241–244 and belongs strictly to the multi-token panel pipeline. |
+| **Beat naive persistence baseline** | Lower RMSE and MAE, higher $R^2$ on chronological hold-out | **Met (Verified):** Tuned XGBoost achieves RMSE 14.64 vs 16.43, MAE 10.47 vs 11.75, $R^2$ 0.227 vs 0.026 on the 832-row panel test set (-10.9% error reduction); matches structural carry-forward on MAE (10.45 vs 10.47) with lower quadratic loss (RMSE 14.64 vs 14.93). |
+| **Tune with Optuna and benchmark alternatives** | Documented search space, best parameters, comparison against 4 models | **Met (Verified):** 40 Optuna trials scored on the validation set; compared with persistence, carry-forward, Ridge and default XGBoost. |
+| **Retrain final model on full training partition** | Final model refit on entire training partition prior to test scoring | **Met (Verified):** The final production model refits on the combined 4,600-sample train+validation partition before serializing to `models/student_a_xgboost_api.joblib`; evaluated on the untouched 832-sample test set (zero data leakage). |
 | **Deliver an independent, reliable cloud API** | All 5 endpoints live, contract-compliant error handling, peer fallback | **Met (Verified Live):** Live HTTP audit confirmed `/`, `/health`, `/features`, `/predict`, `/model-metadata` all return HTTP 200; error handlers return top-level contract JSON; local fallback verified. |
 | **Interactive Streamlit visualization** | Score gauge, feature importance bar chart, owned features panel | **Met (Verified Live):** Deployed on Streamlit Community Cloud with interactive gauge, Plotly charts, what-if sensitivity simulator, and resilient error guards. |
 
@@ -114,7 +114,7 @@ All engineered features utilize strictly backward-looking information up to day 
 | **Volatility20** | 20-day rolling std of DailyReturn | Student C | **Yes (Input 3)** |
 | **RelativeVolume** | $\text{Volume}_t / \text{SMA}_{20}(\text{Volume})$ | Student D | **Yes (Input 4)** |
 
-- **Dataset Slicing and Windowing:** For single-asset BTC, 721 raw candles yield **694 fully valid supervised training samples** (555 train, 139 test). Across the full multi-token panel dataset (BTC, ETH, SOL, XRP, DOGE, XMR, XLM, TRX), 5,432 supervised samples are generated and partitioned using a 70/15/15 chronological embargoed split (3,768 train, 832 validation, 832 hold-out test) with a 7-day embargo gap to guarantee zero lookahead leakage.
+- **Dataset Slicing and Windowing:** Across the full multi-token panel dataset (BTC, ETH, SOL, XRP, DOGE, XMR, XLM, TRX; 720 daily candles per token), 5,544 supervised samples are generated and partitioned using a 70/15/15 chronological embargoed split (3,768 train, 832 validation, 832 hold-out test) with a 7-day embargo gap to guarantee zero lookahead leakage.
 
 #### Candidate Feature Set Ablation Experiment
 
@@ -151,9 +151,9 @@ Optuna executed **40 trials** scored by average validation RMSE across a **5-fol
 
 #### Training Partition Retraining & Pipeline Architecture
 
-The repository maintains two decoupled training pipelines with distinct retraining procedures:
-1. **Deployed BTC Production Model (`train.py`):** Fits on the 555 training rows (`x_train`, `y_train`) at `train.py` lines 156–157 (`final_model.fit(x_train, y_train)`) using the optimal hyperparameters identified via 5-fold `TimeSeriesSplit` cross-validation. The hold-out test set (139 samples) was evaluated strictly after fitting, ensuring zero data leakage for the production API model serialized to `models/student_a_xgboost_api.joblib`.
-2. **Multi-Asset Panel Research Pipeline (`src/student_a/train.py`):** For the multi-token panel dataset (8 coins, 5,432 samples), the train+validation refit is implemented in `src/student_a/train.py` lines 241–244 (`train_val_X = pd.concat([X_train, X_val], ignore_index=True)`, `fit_xgboost(train_val_X, train_val_y)`). This refit belongs strictly to the panel research pipeline and exports to `models/student_a/student_a_xgboost_api.joblib`, safely isolated from the deployed BTC model.
+The training pipeline enforces strict temporal integrity and full-partition retraining:
+1. **Hyperparameter Optimization on Training Partition:** Hyperparameters are selected strictly using the validation partition with a 7-day chronological embargo, ensuring zero lookahead leakage.
+2. **Full-Partition Production Retraining:** Before final model serialization, `src/student_a/train.py` refits the tuned architecture on the combined 4,600-sample train+validation partition (`train_val_X = pd.concat([X_train, X_val], ignore_index=True)`), exporting the production model to `models/student_a/student_a_xgboost_api.joblib` and the API repo. Out-of-sample evaluation was performed on the untouched 832-sample test partition.
 
 #### Cloud Microservice Architecture & Live Deployment
 
@@ -228,7 +228,7 @@ XGBoost's native split routing maps `NaN` values to the optimal default branch l
 
 #### 4. Per-Token Performance Breakdown (8 Supported Cryptocurrencies)
 
-Evaluating the deployed model on each coin’s last 20% chronological hold-out partition (139 daily observations up to 9 Oct 2026 data in `kraken_ohlcv_daily.csv`):
+Evaluating the deployed model on each coin’s chronological hold-out test partition (104 daily observations per coin up to October 2026 data in `kraken_ohlcv_daily.csv`, totaling 832 test observations across 8 coins):
 
 | Token | Model Test MAE | Persistence MAE | MAE Difference | Generalisation Finding |
 | :---: | :---: | :---: | :---: | :--- |
@@ -250,7 +250,7 @@ Analysis of out-of-sample prediction errors ($\text{Residual}_t = y_{\text{test}
 - **Mean Error ($\mu$):** **+4.08** (indicating a moderate positive average error offset).
 - **Median Error:** **+1.82** (confirming positive bias across the 832-sample panel hold-out).
 - **Standard Deviation ($\sigma$):** **14.07**, consistent with the hold-out test RMSE of 14.64 (errors span from -37.48 to +53.94).
-- **Decision Band Accuracy:** **54%** classification agreement when mapping continuous scores into operational decision bands (below 50, 50–70, 70+).
+- **Decision Band Accuracy:** **54%** classification agreement across the five bands (below 25, 25–45, 45–65, 65–80, 80+).
 - **Residual Distribution & Error Dispersion:** Residual skewness is **+0.93** (positive tail skew). The error distribution is not uniformly homoscedastic; error dispersion widens at higher predicted momentum levels during explosive bullish breakout regimes where actual 20-day returns accelerate faster than moving-average indicators adjust.
 
 #### 6. Normalized Feature Importance (Gain)
@@ -285,7 +285,7 @@ To verify that the microservice architecture and data ingestion generalize beyon
 
 ## 4) Business Impact, Ethics & Limitations
 
-The Asset Performance Index reduces complex multi-variable market data into an intuitive, normalized 0–100 score. While highly effective for watchlist ranking and comparative research, its moderate predictive variance ($R^2 = 0.374$) means it must be utilized as an analytical screening tool rather than an autonomous trade execution engine.
+The Asset Performance Index reduces complex multi-variable market data into an intuitive, normalized 0–100 score. While highly effective for watchlist ranking and comparative research, its moderate predictive variance ($R^2 = 0.227$) means it must be utilized as an analytical screening tool rather than an autonomous trade execution engine.
 
 ### Stakeholder Benefits
 

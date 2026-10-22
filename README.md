@@ -86,15 +86,7 @@ A strict chronological embargoed split was evaluated across the pooled 8-coin pa
 | **Default XGBoost (Untuned)** | 16.9939 | 12.4558 | -0.0409 | Severely overfits noisy crypto series; produces negative $R^2$ |
 | **Optuna-Tuned XGBoost (Production)** | **14.6402** | 10.4688 | **0.2274** | **Best RMSE (lowest RMSE 14.64, ties carry-forward on MAE 10.45 vs 10.47, highest R² 0.227)** |
 
-### Single-Asset BTC Deployment Hold-Out Benchmark (139 Observations)
-| Model Configuration | Test RMSE $\downarrow$ | Test MAE $\downarrow$ | Test $R^2$ $\uparrow$ |
-| :--- | :---: | :---: | :---: |
-| **Naive Persistence Baseline** | 14.78 | 11.41 | 0.287 |
-| **Default XGBoost (Untuned)** | 15.42 | 11.66 | 0.224 |
-| **Ridge Regression (L2)** | 13.92 | 10.42 | 0.368 |
-| **Optuna-Tuned XGBoost** | **13.85** | **10.35** | **0.374** |
-
-> **Evaluation Insight:** Optuna-tuned XGBoost achieves the strongest overall performance on RMSE (14.64 panel / 13.85 BTC) and $R^2$ (0.227 panel / 0.374 BTC). The structural carry-forward baseline matches the tuned model on MAE (10.45 vs 10.47) due to 65% window overlap, while tuned XGBoost provides lower quadratic loss (RMSE 14.64 vs 14.93) and higher explained variance ($R^2$ 0.227 vs 0.197). On per-token evaluation, the model outperforms naive persistence on 7 of 8 cryptocurrencies (with XMR being 17% worse due to privacy asset divergence). XGBoost provides native routing for missing values during peer microservice cold starts and outages, maintaining prediction error within +0.6 to +0.8 MAE points under single-peer downtime.
+> **Evaluation Insight:** Optuna-tuned XGBoost achieves the strongest overall performance on RMSE (14.64) and $R^2$ (0.227) on the multi-asset panel hold-out. The structural carry-forward baseline matches the tuned model on MAE (10.45 vs 10.47) due to 65% window overlap, while tuned XGBoost provides lower quadratic loss (RMSE 14.64 vs 14.93) and higher explained variance ($R^2$ 0.227 vs 0.197). On per-token evaluation, the model outperforms naive persistence on 7 of 8 cryptocurrencies (with XMR being 17% worse due to privacy asset divergence). XGBoost provides native routing for missing values during peer microservice cold starts and outages, maintaining prediction error within +0.6 to +0.8 MAE points under single-peer downtime.
 
 > **Platform Reproducibility Note:** When executing under identical pinned dependencies (`numpy==2.5.4`, `xgboost==3.3.0`, `optuna==4.9.0`), underlying BLAS and multi-threading differences across operating systems (e.g., macOS Darwin vs Linux) can lead Optuna's search trajectories to select different candidate trials under identical random seeds. For example, in a clean Linux build, Optuna selected 550 trees achieving a test RMSE of 14.32 and R² of 0.261 (compared to 150 trees, RMSE 14.64, and R² 0.227 on macOS). Teaching staff executing on different architectures may observe minor parameter variations within this high-performing basin.
 

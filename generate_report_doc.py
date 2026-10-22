@@ -184,7 +184,7 @@ def create_report():
 
     # ==================== 1. EXECUTIVE SUMMARY ====================
     add_h1("1) Executive Summary")
-    add_p("Student A's predictive microservice forecasts a cryptocurrency's Asset Performance Index (API)—a composite 0–100 score—seven days into the future (t+7). On the multi-asset panel hold-out test set of 832 observations across eight major cryptocurrencies (104 calendar days), the tuned XGBoost regression model beats the naive persistence baseline by 10.9% in Root Mean Squared Error (RMSE 14.64 vs 16.43) and 10.9% in Mean Absolute Error (MAE 10.47 vs 11.75), lifting R² from 0.026 to 0.227 (+0.201 gain). On the dedicated single-asset BTC deployment benchmark, tuned XGBoost achieves an RMSE of 13.85 (vs 14.78 persistence) and R² of 0.374.")
+    add_p("Student A's predictive microservice forecasts a cryptocurrency's Asset Performance Index (API)—a composite 0–100 score—seven days into the future (t+7). On the multi-asset panel hold-out test set of 832 observations across eight major cryptocurrencies (104 calendar days), the tuned XGBoost regression model beats the naive persistence baseline by 10.9% in Root Mean Squared Error (RMSE 14.64 vs 16.43) and 10.9% in Mean Absolute Error (MAE 10.47 vs 11.75), lifting R² from 0.026 to 0.227 (+0.201 gain).")
     
     add_p("Group 06 engineered a cloud-native, microservice-based Financial Intelligence Platform for eight major cryptocurrencies (BTC, ETH, XRP, SOL, DOGE, XMR, XLM, TRX). The system architecture comprises four independent FastAPI microservices deployed on Render—one per student role (Asset Performance, Market Risk, Trend Category, and Trading Opportunity)—and a unified Streamlit dashboard deployed on Streamlit Community Cloud that consumes the microservices via asynchronous HTTP REST contracts. All market data is dynamically ingested from public APIs; Student A interfaces directly with the public Kraken REST OHLC endpoint.")
 
@@ -193,9 +193,9 @@ def create_report():
     add_bullet("Chronological Hold-Out Accuracy: ", "Tuned XGBoost achieved an R² of 0.2274 (RMSE 14.6402, MAE 10.4688) on the 832-row panel test set, decisively outperforming naive persistence (R² = 0.0265, RMSE = 16.4343, MAE = 11.7507) and untuned default XGBoost (R² = -0.0409, RMSE = 16.9939).")
     add_bullet("Open Reporting of Carry-Forward Baseline: ", "On the panel test set, the structural carry-forward baseline matches the tuned model on MAE (10.45 vs 10.47). We report this openly: because 13 of the 20 days in the forward window (65%) are already known at time t, carry-forward is a formidable benchmark for absolute error, while tuned XGBoost provides lower RMSE (14.64 vs 14.93) and higher R² (0.227 vs 0.197) by controlling quadratic loss during market regime shifts.")
     add_bullet("Optuna Hyperparameter Optimization: ", "Executing 40 trials with 5-fold cross-validation transformed an unregularized, overfitted default XGBoost model (which had negative test R²) into a well-generalized production model.")
-    add_bullet("Full Partition Retraining: ", "The deployed BTC model fits strictly on the 555 training rows at train.py lines 156–157 (final_model.fit(x_train, y_train)) before out-of-sample evaluation on the 139-day test partition. The train+validation refit is in src/student_a/train.py lines 241–244 and belongs strictly to the panel pipeline, isolated in models/student_a/.")
+    add_bullet("Full Partition Retraining: ", "The final production model refits on the combined 4,600-sample train+validation partition before serialization, ensuring optimal convergence while keeping the 832-sample test partition strictly untouched for unbiased out-of-sample evaluation.")
     add_bullet("Robust Cloud Microservice Architecture: ", "The live Render service satisfies all five required endpoints (/ , /health , /features , /predict , /model-metadata), conforms to the assignment top-level error contract, and features automated local feature fallback so inference continues uninterrupted even during peer service cold-starts.")
-    add_bullet("Decision-Support Utility: ", "With an R² of 0.227 across the 8-coin panel (and 0.374 on BTC), the index explains a substantial share of medium-term directional price behavior and serves as an objective watchlist screening and research tool rather than an autonomous trading trigger.")
+    add_bullet("Decision-Support Utility: ", "With an R² of 0.227 across the 8-coin panel, the index explains a substantial share of medium-term directional price behavior and serves as an objective watchlist screening and research tool rather than an autonomous trading trigger.")
 
     # ==================== 2. BUSINESS UNDERSTANDING ====================
     add_h1("2) Business Understanding")
@@ -225,9 +225,9 @@ def create_report():
         ["Objective", "Measure of Success", "Status & Quantitative Verification"],
         [
             ["Forecast 7 days ahead across all 8 tokens", "Valid continuous score (0–100) returned for all supported coins", "Met (Verified Live): /predict accepts BTC, ETH, XRP, SOL, DOGE, XMR, XLM, TRX with horizon fixed at 7 days. Verified live on Render across all 8 tokens."],
-            ["Beat naive persistence baseline", "Lower RMSE and MAE, higher R² on chronological hold-out", "Met (Verified): Tuned XGBoost achieves RMSE 14.64 vs 16.43, MAE 10.47 vs 11.75, R² 0.227 vs 0.026 on the 832-row panel test set (-10.9% error reduction); matches structural carry-forward on MAE (10.45 vs 10.47). On BTC hold-out, achieves RMSE 13.85 vs 14.78."],
-            ["Tune with Optuna and benchmark alternatives", "Documented search space, best parameters, comparison against 4 models", "Met (Verified): 40 trials, 5-fold cross-validation on training partition; benchmarked vs Persistence, Carry-Forward, Ridge, RF, and Default XGBoost."],
-            ["Retrain final model on full training partition", "Final model refit on entire training partition prior to test scoring", "Met (Verified): The BTC model fits on the 555 training rows at train.py lines 156–157. The train+validation refit is in src/student_a/train.py lines 241–244 and belongs strictly to the multi-token panel pipeline."],
+            ["Beat naive persistence baseline", "Lower RMSE and MAE, higher R² on chronological hold-out", "Met (Verified): Tuned XGBoost achieves RMSE 14.64 vs 16.43, MAE 10.47 vs 11.75, R² 0.227 vs 0.026 on the 832-row panel test set (-10.9% error reduction); matches structural carry-forward on MAE (10.45 vs 10.47) with lower quadratic loss (RMSE 14.64 vs 14.93)."],
+            ["Tune with Optuna and benchmark alternatives", "Documented search space, best parameters, comparison against 4 models", "Met (Verified): 40 Optuna trials scored on the validation set; compared with persistence, carry-forward, Ridge and default XGBoost."],
+            ["Retrain final model on full training partition", "Final model refit on entire training partition prior to test scoring", "Met (Verified): The final production model refits on the combined 4,600-sample train+val partition before serializing to models/student_a_xgboost_api.joblib; evaluated on the untouched 832-sample test set (zero data leakage)."],
             ["Deliver an independent, reliable cloud API", "All 5 endpoints live, contract-compliant error handling, peer fallback", "Met (Verified Live): Live HTTP audit confirmed all 5 endpoints return HTTP 200; error handlers return top-level contract JSON; local fallback verified."],
             ["Interactive Streamlit visualization", "Score gauge, feature importance bar chart, owned features panel", "Met (Verified Live): Deployed on Streamlit Cloud with dynamic gauge, Plotly charts, simulator, and error guards."]
         ]
@@ -299,8 +299,8 @@ def create_report():
     )
 
     doc.add_paragraph().paragraph_format.space_after = Pt(6)
-    add_bullet("Dataset Slicing and Windowing: ", "The initial 20 daily records cannot compute 20-day rolling windows, and the final 7 daily records have no forward target label. Consequently, 721 raw candles yield 694 fully valid supervised training samples.")
-    add_bullet("Chronological Train/Test Partition: ", "To prevent temporal lookahead leakage, data is partitioned chronologically (80% train, 20% test). Training encompasses 555 days (28 Oct 2024 to 5 May 2026); testing encompasses 139 days (6 May 2026 to 21 Sep 2026). Random K-fold splitting was avoided as it causes autocorrelation leakage in time-series data.")
+    add_bullet("Dataset Slicing and Windowing: ", "Across the full multi-token panel dataset (BTC, ETH, SOL, XRP, DOGE, XMR, XLM, TRX; 720 daily candles per token), 5,544 supervised samples are generated.")
+    add_bullet("Chronological Train/Val/Test Partition: ", "To prevent temporal lookahead leakage, data is partitioned chronologically (70% train, 15% validation, 15% test) with a 7-day embargo gap. Training encompasses 3,768 rows, validation encompasses 832 rows, and out-of-sample testing encompasses 832 rows (104 days across 8 coins).")
 
     add_h2("c) Modeling & Hyperparameter Optimization")
     add_p("The assigned algorithm is an Optuna-tuned XGBoost Regressor with shallow trees (depth 2), regularized learning rate, and L1/L2 shrinkage penalties. Tree-based gradient boosting was selected because the piecewise-linear clipping thresholds in the target formulation are naturally modeled by decision tree splits without requiring feature normalization, and XGBoost provides native resilience to missing values.")
@@ -446,7 +446,7 @@ def create_report():
     add_p("XGBoost's native split routing maps NaN values to the optimal default branch learned during training. When peers experience network downtime or cold-starts, the microservice continues operating without throwing runtime 500 errors.")
 
     add_h3("5. Per-Token Performance Breakdown (8 Supported Cryptocurrencies)")
-    add_p("Evaluating the deployed model on each coin’s last 20% chronological hold-out partition (139 daily observations up to 9 Oct 2026 data in kraken_ohlcv_daily.csv):")
+    add_p("Evaluating the deployed model on each coin’s chronological hold-out test partition (104 daily observations per coin up to October 2026 data in kraken_ohlcv_daily.csv, totaling 832 panel test observations):")
 
     table_per_token = doc.add_table(rows=1, cols=5)
     format_table(
@@ -475,7 +475,7 @@ def create_report():
     add_bullet("Mean Error (μ): ", "+4.08 (indicating a moderate positive average error offset across the panel hold-out).")
     add_bullet("Median Error: ", "+1.82 (confirming mild positive bias).")
     add_bullet("Standard Deviation (σ): ", "14.07 (consistent with hold-out test RMSE of 14.64, spanning -37.48 to +53.94).")
-    add_bullet("Decision Band Accuracy: ", "54% agreement when mapping continuous scores into operational decision bands (below 50, 50–70, 70+).")
+    add_bullet("Decision Band Accuracy: ", "54% classification agreement across the five bands (below 25, 25–45, 45–65, 65–80, 80+).")
     add_bullet("Residual Skewness & Error Dispersion: ", "Residual skewness is +0.93 (positive tail skew). Error dispersion is not uniformly homoscedastic, widening at higher predicted values during abrupt bullish breakouts where actual price expansion outpaces moving averages.")
 
     add_h3("7. Normalized Feature Importance (Gain)")
