@@ -39,8 +39,8 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 RAW_SNAPSHOT = PROJECT_ROOT / "data" / "raw" / "student_b" / "kraken_ohlcv_daily.csv"
 PROVIDED_DIR = PROJECT_ROOT / "data" / "raw" / "coinmarketcap"
 SOURCE_SWITCH = pd.Timestamp("2026-01-01")  # provided history ends 2025-12-31; API data takes over
-MODEL_PATH = PROJECT_ROOT / "models" / "student_b_lgbm_mri.joblib"
-METADATA_PATH = PROJECT_ROOT / "models" / "student_b_metadata.json"
+MODEL_PATH = PROJECT_ROOT / "models" / "student_b" / "student_b_lgbm_mri.joblib"
+METADATA_PATH = PROJECT_ROOT / "models" / "student_b" / "student_b_metadata.json"
 N_TRIALS = 100
 INTERVAL_COVERAGE = 0.80
 

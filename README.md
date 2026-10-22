@@ -215,9 +215,9 @@ Interactive Swagger documentation is accessible at `http://localhost:8000/docs` 
 | Student | Dhruv Sharma (25974991) |
 | Target | Market Risk Index (MRI) at t+7, regression on a 0-100 scale |
 | Algorithm | LightGBM Regressor (`lightgbm==4.6.0`), Optuna (`optuna==4.9.0`), 100 TPE trials |
-| Notebook | `notebooks/02_student_b_mri_experiment.ipynb` (follows the course experiment template) |
+| Notebook | `notebooks/36120_26SP_AT3_Group06_StudentB_25974991_experiment.ipynb` (follows the course experiment template) |
 | Code | `src/student_b/` (`data.py`, `features.py`, `modeling.py`, `train.py`), tests in `tests/test_student_b.py` |
-| Artefacts | `models/student_b_lgbm_mri.joblib`, `models/student_b_metadata.json` |
+| Artefacts | `models/student_b/student_b_lgbm_mri.joblib`, `models/student_b/student_b_metadata.json` |
 | API | [36120-26SP-AT3-Group06-StudentB-25974991-api](https://github.com/OPSdrag/36120-26SP-AT3-Group06-StudentB-25974991-api) |
 
 ### Reproduce
@@ -292,7 +292,7 @@ notebook documents every step and the reasoning behind the final model choice.
 
 ## Student D — Trading Opportunity Rating (24998534)
 
-Student D's reproducible work is in `src/student_d/`, the executed official-template notebook `notebooks/36120_26SP_AT3_Group06_StudentC_24998534_experiment.ipynb`, `tests/test_student_d.py`, `models/student_d_lgbm_tor.joblib`, `models/student_d_metadata.json`, and `reports/student_d/`. The five-class t+7 target follows the Canvas TOR formula exactly; the model inputs are Return20 (A), MA5/MA20 (B), Volatility20 (C), and RelativeVolume (D). Student D also owns SMA20(Volume). Gaps are calendarized before rolling windows, and all time splits embargo seven-day labels.
+Student D's reproducible work is in `src/student_d/`, the executed official-template notebook `notebooks/36120_26SP_AT3_Group06_StudentD_24998534_experiment.ipynb`, `tests/test_student_d.py`, `models/student_d/student_d_lgbm_tor.joblib`, `models/student_d/student_d_metadata.json`, and `reports/student_d/`. The five-class t+7 target follows the Canvas TOR formula exactly; the model inputs are Return20 (A), MA5/MA20 (B), Volatility20 (C), and RelativeVolume (D). Student D also owns SMA20(Volume). Gaps are calendarized before rolling windows, and all time splits embargo seven-day labels.
 
 To reproduce with Python 3.12: install `requirements.txt`, then run `python -m src.student_d.train --trials 20` from this repository root and `pytest -q tests/test_student_d.py`. The training script reads the committed course CoinMarketCap files and the committed Kraken daily snapshot; `scripts/build_student_d_notebook.py` fills a copy of the official template, and `scripts/execute_student_d_notebook.py` runs it using the registered `uts-at3-student-d` kernel. The API production service lives in the separate private Student D repository, not in this shared experiments app.
 

@@ -20,8 +20,8 @@ from .features import LABELS, MODEL_FEATURES, build_dataset
 from .modeling import chronological_splits, fit_model, metrics
 
 ROOT = Path(__file__).resolve().parents[2]
-MODEL = ROOT / "models/student_d_lgbm_tor.joblib"
-METADATA = ROOT / "models/student_d_metadata.json"
+MODEL = ROOT / "models/student_d/student_d_lgbm_tor.joblib"
+METADATA = ROOT / "models/student_d/student_d_metadata.json"
 REPORT = ROOT / "reports/student_d"
 FIGURES = ROOT / "reports/figures/student_d"
 KRAKEN = ROOT / "data/raw/student_b/kraken_ohlcv_daily.csv"  # committed source snapshot
