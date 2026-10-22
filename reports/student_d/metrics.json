@@ -1,0 +1,36 @@
+{
+  "validation": {
+    "rows": 4768,
+    "macro_f1": 0.4023758108252572,
+    "balanced_accuracy": 0.3892041653915639,
+    "log_loss": 1.0439750433178716,
+    "per_class_f1": {
+      "Strong Sell": 0.03333333333333333,
+      "Sell": 0.3903420523138833,
+      "Hold": 0.6698206189631382,
+      "Buy": 0.4327433628318584,
+      "Strong Buy": 0.4856396866840731
+    },
+    "majority_macro_f1": 0.12534562211981565,
+    "persistence_macro_f1": 0.4325724110853376
+  },
+  "test": {
+    "rows": 2144,
+    "macro_f1": 0.4846724594574184,
+    "balanced_accuracy": 0.4430224934740158,
+    "log_loss": 1.0136065006569939,
+    "per_class_f1": {
+      "Strong Sell": 0.48717948717948717,
+      "Sell": 0.39790575916230364,
+      "Hold": 0.6516754850088183,
+      "Buy": 0.5162311955661124,
+      "Strong Buy": 0.37037037037037035
+    },
+    "majority_macro_f1": 0.12344405030635279,
+    "persistence_macro_f1": 0.49090640396634083,
+    "student_a_outage_macro_f1": 0.2150443418326903,
+    "student_b_outage_macro_f1": 0.4911133032071026,
+    "student_c_outage_macro_f1": 0.4886035023904648,
+    "all_peers_outage_macro_f1": 0.16924560134972283
+  }
+}

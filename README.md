@@ -289,3 +289,11 @@ MAE difference −0.90 to −0.01). It ties with the structural carry-forward ba
 CI −0.17 to 0.39) and has lower RMSE. Losing Student A, Student C or both changes test MAE by at most 0.03.
 Most of the skill comes from the carry-window structure of the target; the learned correction is small. The
 notebook documents every step and the reasoning behind the final model choice.
+
+## Student D — Trading Opportunity Rating (24998534)
+
+Student D's reproducible work is in `src/student_d/`, the executed official-template notebook `notebooks/36120_26SP_AT3_Group06_24998534_experiment.ipynb`, `tests/test_student_d.py`, `models/student_d_lgbm_tor.joblib`, `models/student_d_metadata.json`, and `reports/student_d/`. The five-class t+7 target follows the Canvas TOR formula exactly; the model inputs are Return20 (A), MA5/MA20 (B), Volatility20 (C), and RelativeVolume (D). Student D also owns SMA20(Volume). Gaps are calendarized before rolling windows, and all time splits embargo seven-day labels.
+
+To reproduce with Python 3.12: install `requirements.txt`, then run `python -m src.student_d.train --trials 20` from this repository root and `pytest -q tests/test_student_d.py`. The training script reads the committed course CoinMarketCap files and the committed Kraken daily snapshot; `scripts/build_student_d_notebook.py` fills a copy of the official template, and `scripts/execute_student_d_notebook.py` runs it using the registered `uts-at3-student-d` kernel. The API production service lives in the separate private Student D repository, not in this shared experiments app.
+
+The held-out 2026 Kraken macro-F1 is 0.4847 on 2,144 rows, just below current-class persistence at 0.4909. With Student A's Return20 missing it falls to 0.2150; the API therefore reports a degraded forecast and does not use stale peer values. These results support an analyst-facing demonstration with clear limitations, **not** automated investment decisions or a claim of economic uplift. Full method and business discussion are in `reports/Student_D_TOR_Report.md`.

@@ -1,0 +1,123 @@
+{
+  "student": "Kang Fu",
+  "student_id": "24998534",
+  "group_id": "06",
+  "target": "Trading Opportunity Rating (TOR) at t+7",
+  "forecast_horizon": 7,
+  "algorithm": "LightGBM multiclass classifier",
+  "labels": [
+    "Strong Sell",
+    "Sell",
+    "Hold",
+    "Buy",
+    "Strong Buy"
+  ],
+  "model_features": [
+    "Return20",
+    "MA5",
+    "MA20",
+    "Volatility20",
+    "RelativeVolume"
+  ],
+  "owned_features": [
+    "SMA20Volume",
+    "RelativeVolume"
+  ],
+  "features": [
+    "Return20",
+    "MA5",
+    "MA20",
+    "Volatility20",
+    "RelativeVolume"
+  ],
+  "tor_formula": "OS=0.40*((Return20+0.20)/0.40)+0.30*(MA5/MA20)+0.20*(min(RelativeVolume,2)/2)-0.10*min(Volatility20/0.10,1)",
+  "best_params": {
+    "n_estimators": 120,
+    "learning_rate": 0.02613884789009371,
+    "num_leaves": 7,
+    "max_depth": 7,
+    "min_child_samples": 140,
+    "reg_lambda": 3.755186791887562
+  },
+  "optuna_trials": 20,
+  "optuna_best_cv_macro_f1": 0.45223733770081154,
+  "validation_metrics": {
+    "rows": 4768,
+    "macro_f1": 0.4023758108252572,
+    "balanced_accuracy": 0.3892041653915639,
+    "log_loss": 1.0439750433178716,
+    "per_class_f1": {
+      "Strong Sell": 0.03333333333333333,
+      "Sell": 0.3903420523138833,
+      "Hold": 0.6698206189631382,
+      "Buy": 0.4327433628318584,
+      "Strong Buy": 0.4856396866840731
+    },
+    "majority_macro_f1": 0.12534562211981565,
+    "persistence_macro_f1": 0.4325724110853376
+  },
+  "test_metrics": {
+    "rows": 2144,
+    "macro_f1": 0.4846724594574184,
+    "balanced_accuracy": 0.4430224934740158,
+    "log_loss": 1.0136065006569939,
+    "per_class_f1": {
+      "Strong Sell": 0.48717948717948717,
+      "Sell": 0.39790575916230364,
+      "Hold": 0.6516754850088183,
+      "Buy": 0.5162311955661124,
+      "Strong Buy": 0.37037037037037035
+    },
+    "majority_macro_f1": 0.12344405030635279,
+    "persistence_macro_f1": 0.49090640396634083,
+    "student_a_outage_macro_f1": 0.2150443418326903,
+    "student_b_outage_macro_f1": 0.4911133032071026,
+    "student_c_outage_macro_f1": 0.4886035023904648,
+    "all_peers_outage_macro_f1": 0.16924560134972283
+  },
+  "feature_importance_gain": {
+    "Return20": 834469,
+    "MA5": 12124,
+    "MA20": 11763,
+    "Volatility20": 198416,
+    "RelativeVolume": 184566
+  },
+  "feature_importance": {
+    "Return20": 0.672233509326227,
+    "MA5": 0.009766880575636934,
+    "MA20": 0.009476065342396672,
+    "Volatility20": 0.1598404302454287,
+    "RelativeVolume": 0.14868311451031066
+  },
+  "data_sources": {
+    "development": "course CoinMarketCap exports through 2025-12-31",
+    "held_out_test": "committed Kraken daily OHLCV snapshot, 2026 onward",
+    "deployment_training": "development and 2026 labelled Kraken rows"
+  },
+  "rows": {
+    "train": 23653,
+    "validation": 4768,
+    "test": 2144,
+    "final_training": 30685
+  },
+  "date_ranges": {
+    "train": {
+      "first": "2014-12-17",
+      "last": "2024-04-22"
+    },
+    "validation": {
+      "first": "2024-04-30",
+      "last": "2025-12-16"
+    },
+    "test": {
+      "first": "2026-01-08",
+      "last": "2026-10-02"
+    }
+  },
+  "created_at_utc": "2026-10-18T03:59:51.267316+00:00",
+  "limitations": [
+    "Classification is not an investment recommendation.",
+    "Peer outages are learned through missing-feature augmentation; confidence may be miscalibrated.",
+    "CoinMarketCap and Kraken volume definitions/exchange coverage differ."
+  ]
+}
