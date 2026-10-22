@@ -22,7 +22,6 @@ from sklearn.metrics import mean_squared_error
 from .data import audit_ohlcv, load_raw_data
 from .features import (
     ALL_CANDIDATE_FEATURES,
-    CARRY_FEATURES,
     CORE_MODEL_FEATURES,
     HORIZON,
     STUDENT_A_OWNED_FEATURES,
@@ -83,7 +82,7 @@ def run_optuna_study(
 def execute_pipeline(
     refresh: bool = False,
     n_trials: int = 40,
-    output_dir: str = "models",
+    output_dir: str = "models/student_a",
     processed_dir: str = "data/processed/student_a",
     reports_dir: str = "reports/student_a",
 ) -> dict[str, Any]:
@@ -199,22 +198,27 @@ def execute_pipeline(
 
     # 7. Evaluate on Out-Of-Sample Test Set
     test_metrics = []
-    # Test Baseline: Persistence
+    # Test Baseline 1: Naive Persistence
     test_metrics.append({
         "Model": "Naive Persistence (CurrentAPI)",
         **evaluate_regression(y_test, test_data["CurrentAPI"]),
     })
-    # Test Ridge
+    # Test Baseline 2: Structural Carry-Forward
+    test_metrics.append({
+        "Model": "Structural Carry-Forward (CarryAPI)",
+        **evaluate_regression(y_test, test_data["CarryAPI"]),
+    })
+    # Test Model 3: Ridge Regression
     test_metrics.append({
         "Model": "Ridge Regression (L2)",
         **evaluate_regression(y_test, ridge.predict(X_test.fillna(0))),
     })
-    # Test Default XGBoost
+    # Test Model 4: Default XGBoost
     test_metrics.append({
         "Model": "Default XGBoost",
         **evaluate_regression(y_test, default_xgb.predict(X_test)),
     })
-    # Test Tuned XGBoost
+    # Test Model 5: Tuned XGBoost
     test_preds = tuned_xgb.predict(X_test)
     test_metrics.append({
         "Model": "Optuna-Tuned XGBoost (Production)",
@@ -291,6 +295,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Student A training pipeline")
     parser.add_argument("--refresh", action="store_true", help="Download fresh candles from Kraken API")
     parser.add_argument("--trials", type=int, default=40, help="Number of Optuna tuning trials")
+    parser.add_argument("--output-dir", type=str, default="models/student_a", help="Output directory for model artefacts")
     args = parser.parse_args()
 
-    execute_pipeline(refresh=args.refresh, n_trials=args.trials)
+    execute_pipeline(refresh=args.refresh, n_trials=args.trials, output_dir=args.output_dir)
+
