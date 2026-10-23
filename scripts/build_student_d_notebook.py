@@ -9,7 +9,7 @@ import nbformat
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATE = ROOT.parent / "36120_26SP_AT3_group_id_student_id_experiment.ipynb"
-OUT = ROOT / "notebooks/36120_26SP_AT3_Group06_24998534_experiment.ipynb"
+OUT = ROOT / "notebooks/36120_26SP_AT3_Group06_StudentD_24998534_experiment.ipynb"
 
 CODE = {
     5: 'student_name = "Kang Fu"\nstudent_id = "24998534"\ngroup_id = "06"',
