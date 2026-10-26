@@ -1,0 +1,9 @@
+{
+  "test_ece_10_bins": 0.04742810256476721,
+  "validation_ece_10_bins": 0.04694927245779483,
+  "test_mean_confidence": 0.37193158854781694,
+  "test_accuracy": 0.4193097014925373,
+  "calibrated": false,
+  "method": "Raw predicted-class probability; fixed-width top-label reliability bins. No post-hoc calibration or threshold changes.",
+  "limitation": "Overlapping targets and co-moving tokens make row-level IID confidence intervals inappropriate; bin counts are descriptive."
+}

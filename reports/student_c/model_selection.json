@@ -1,0 +1,37 @@
+{
+  "selected": "XGBoost Optuna",
+  "criterion": "highest validation macro_f1 among prescribed XGBoost candidates; ties prefer default",
+  "selected_params": {
+    "n_estimators": 350,
+    "max_depth": 2,
+    "learning_rate": 0.021983555794639977,
+    "min_child_weight": 4.511930698826521,
+    "subsample": 0.8843065646930582,
+    "colsample_bytree": 0.9397176176773707,
+    "reg_alpha": 0.013609009796586833,
+    "reg_lambda": 18.60340708038033
+  },
+  "optuna_best_params": {
+    "n_estimators": 350,
+    "max_depth": 2,
+    "learning_rate": 0.021983555794639977,
+    "min_child_weight": 4.511930698826521,
+    "subsample": 0.8843065646930582,
+    "colsample_bytree": 0.9397176176773707,
+    "reg_alpha": 0.013609009796586833,
+    "reg_lambda": 18.60340708038033
+  },
+  "best_cv_macro_f1": 0.35660952198932944,
+  "n_trials": 30,
+  "seed": 42,
+  "search_space": {
+    "n_estimators": "int 100..500, step 50; ensemble capacity",
+    "max_depth": "int 2..6; restrict regime-specific overfitting",
+    "learning_rate": "float 0.01..0.20, log; boosting shrinkage",
+    "min_child_weight": "float 1..20, log; minimum leaf Hessian mass",
+    "subsample": "float 0.6..1.0; stochastic row sampling",
+    "colsample_bytree": "float 0.7..1.0; retain at least two of three predictors per tree",
+    "reg_alpha": "float 1e-4..10, log; L1 regularization",
+    "reg_lambda": "float 1e-3..20, log; L2 regularization"
+  }
+}

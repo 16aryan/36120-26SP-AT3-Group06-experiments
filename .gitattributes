@@ -1,0 +1,9 @@
+# Preserve frozen Student C artifact/evidence bytes across Windows/Linux checkouts.
+# -text disables newline conversion; Git still provides ordinary text diffs.
+# Retain normal whitespace checks while recognizing preserved CRLF line endings.
+data/processed/student_c/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+models/student_c/*.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+models/student_c_metadata.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+models/student_c_xgboost_tc.json -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+notebooks/36120_26SP_AT3_Group06_26150110_experiment.ipynb -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+reports/student_c/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

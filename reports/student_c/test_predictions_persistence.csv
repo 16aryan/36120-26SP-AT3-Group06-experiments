@@ -1,0 +1,2145 @@
+date,token,target_date,CurrentTC,target_class_id,predicted_class_id,predicted_label,confidence,probability_0,probability_1,probability_2,probability_3,probability_4
+2026-01-08,BTC,2026-01-15,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-08,DOGE,2026-01-15,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-08,ETH,2026-01-15,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-08,SOL,2026-01-15,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-08,TRX,2026-01-15,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-08,XLM,2026-01-15,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-08,XMR,2026-01-15,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-08,XRP,2026-01-15,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-09,BTC,2026-01-16,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-09,DOGE,2026-01-16,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-09,ETH,2026-01-16,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-09,SOL,2026-01-16,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-09,TRX,2026-01-16,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-09,XLM,2026-01-16,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-09,XMR,2026-01-16,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-09,XRP,2026-01-16,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-10,BTC,2026-01-17,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-10,DOGE,2026-01-17,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-10,ETH,2026-01-17,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-10,SOL,2026-01-17,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-10,TRX,2026-01-17,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-10,XLM,2026-01-17,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-10,XMR,2026-01-17,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-10,XRP,2026-01-17,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-11,BTC,2026-01-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-11,DOGE,2026-01-18,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-11,ETH,2026-01-18,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-11,SOL,2026-01-18,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-11,TRX,2026-01-18,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-11,XLM,2026-01-18,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-11,XMR,2026-01-18,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-11,XRP,2026-01-18,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-12,BTC,2026-01-19,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-12,DOGE,2026-01-19,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-12,ETH,2026-01-19,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-12,SOL,2026-01-19,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-12,TRX,2026-01-19,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-12,XLM,2026-01-19,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-12,XMR,2026-01-19,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-12,XRP,2026-01-19,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-13,BTC,2026-01-20,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-13,DOGE,2026-01-20,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-13,ETH,2026-01-20,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-13,SOL,2026-01-20,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-13,TRX,2026-01-20,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-13,XLM,2026-01-20,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-13,XMR,2026-01-20,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-13,XRP,2026-01-20,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-14,BTC,2026-01-21,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-14,DOGE,2026-01-21,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-14,ETH,2026-01-21,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-14,SOL,2026-01-21,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-14,TRX,2026-01-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-14,XLM,2026-01-21,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-14,XMR,2026-01-21,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-14,XRP,2026-01-21,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-15,BTC,2026-01-22,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-15,DOGE,2026-01-22,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-15,ETH,2026-01-22,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-15,SOL,2026-01-22,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-15,TRX,2026-01-22,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-15,XLM,2026-01-22,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-15,XMR,2026-01-22,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-15,XRP,2026-01-22,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-16,BTC,2026-01-23,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-16,DOGE,2026-01-23,Uptrend,0,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-16,ETH,2026-01-23,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-16,SOL,2026-01-23,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-16,TRX,2026-01-23,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-16,XLM,2026-01-23,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-16,XMR,2026-01-23,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-16,XRP,2026-01-23,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-17,BTC,2026-01-24,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-17,DOGE,2026-01-24,Uptrend,0,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-17,ETH,2026-01-24,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-17,SOL,2026-01-24,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-17,TRX,2026-01-24,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-17,XLM,2026-01-24,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-17,XMR,2026-01-24,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-17,XRP,2026-01-24,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-18,BTC,2026-01-25,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-18,DOGE,2026-01-25,Sideways,0,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-18,ETH,2026-01-25,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-18,SOL,2026-01-25,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-18,TRX,2026-01-25,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-18,XLM,2026-01-25,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-18,XMR,2026-01-25,Strong Uptrend,1,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-18,XRP,2026-01-25,Uptrend,0,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-19,BTC,2026-01-26,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-19,DOGE,2026-01-26,Sideways,0,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-19,ETH,2026-01-26,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-19,SOL,2026-01-26,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-19,TRX,2026-01-26,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-19,XLM,2026-01-26,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-19,XMR,2026-01-26,Strong Uptrend,1,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-19,XRP,2026-01-26,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-20,BTC,2026-01-27,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-20,DOGE,2026-01-27,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-20,ETH,2026-01-27,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-20,SOL,2026-01-27,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-20,TRX,2026-01-27,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-20,XLM,2026-01-27,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-20,XMR,2026-01-27,Strong Uptrend,1,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-20,XRP,2026-01-27,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-21,BTC,2026-01-28,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-21,DOGE,2026-01-28,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-21,ETH,2026-01-28,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-21,SOL,2026-01-28,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-21,TRX,2026-01-28,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-21,XLM,2026-01-28,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-21,XMR,2026-01-28,Strong Uptrend,1,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-01-21,XRP,2026-01-28,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-22,BTC,2026-01-29,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-22,DOGE,2026-01-29,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-22,ETH,2026-01-29,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-22,SOL,2026-01-29,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-22,TRX,2026-01-29,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-22,XLM,2026-01-29,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-22,XMR,2026-01-29,Uptrend,0,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-22,XRP,2026-01-29,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-23,BTC,2026-01-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-23,DOGE,2026-01-30,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-01-23,ETH,2026-01-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-23,SOL,2026-01-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-23,TRX,2026-01-30,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-23,XLM,2026-01-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-23,XMR,2026-01-30,Uptrend,0,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-01-23,XRP,2026-01-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-24,BTC,2026-01-31,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-24,DOGE,2026-01-31,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-01-24,ETH,2026-01-31,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-24,SOL,2026-01-31,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-24,TRX,2026-01-31,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-24,XLM,2026-01-31,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-24,XMR,2026-01-31,Sideways,0,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-24,XRP,2026-01-31,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-25,BTC,2026-02-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-25,DOGE,2026-02-01,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-01-25,ETH,2026-02-01,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-25,SOL,2026-02-01,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-25,TRX,2026-02-01,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-25,XLM,2026-02-01,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-25,XMR,2026-02-01,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-25,XRP,2026-02-01,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-01-26,BTC,2026-02-02,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-26,DOGE,2026-02-02,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-01-26,ETH,2026-02-02,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-26,SOL,2026-02-02,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-26,TRX,2026-02-02,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-26,XLM,2026-02-02,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-26,XMR,2026-02-02,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-26,XRP,2026-02-02,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-27,BTC,2026-02-03,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-27,DOGE,2026-02-03,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-27,ETH,2026-02-03,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-27,SOL,2026-02-03,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-27,TRX,2026-02-03,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-27,XLM,2026-02-03,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-27,XMR,2026-02-03,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-27,XRP,2026-02-03,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-28,BTC,2026-02-04,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-28,DOGE,2026-02-04,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-28,ETH,2026-02-04,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-28,SOL,2026-02-04,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-28,TRX,2026-02-04,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-01-28,XLM,2026-02-04,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-28,XMR,2026-02-04,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-28,XRP,2026-02-04,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-29,BTC,2026-02-05,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-29,DOGE,2026-02-05,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-29,ETH,2026-02-05,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-29,SOL,2026-02-05,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-29,TRX,2026-02-05,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-29,XLM,2026-02-05,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-29,XMR,2026-02-05,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-01-29,XRP,2026-02-05,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-30,BTC,2026-02-06,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-30,DOGE,2026-02-06,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-30,ETH,2026-02-06,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-30,SOL,2026-02-06,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-30,TRX,2026-02-06,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-30,XLM,2026-02-06,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-30,XMR,2026-02-06,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-01-30,XRP,2026-02-06,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-31,BTC,2026-02-07,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-31,DOGE,2026-02-07,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-01-31,ETH,2026-02-07,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-01-31,SOL,2026-02-07,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-01-31,TRX,2026-02-07,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-01-31,XLM,2026-02-07,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-01-31,XMR,2026-02-07,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-01-31,XRP,2026-02-07,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-01,BTC,2026-02-08,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-01,DOGE,2026-02-08,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-01,ETH,2026-02-08,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-01,SOL,2026-02-08,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-01,TRX,2026-02-08,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-01,XLM,2026-02-08,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-01,XMR,2026-02-08,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-01,XRP,2026-02-08,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-02,BTC,2026-02-09,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-02,DOGE,2026-02-09,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-02,ETH,2026-02-09,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-02,SOL,2026-02-09,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-02,TRX,2026-02-09,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-02,XLM,2026-02-09,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-02,XMR,2026-02-09,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-02,XRP,2026-02-09,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-03,BTC,2026-02-10,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-03,DOGE,2026-02-10,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-03,ETH,2026-02-10,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-03,SOL,2026-02-10,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-03,TRX,2026-02-10,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-03,XLM,2026-02-10,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-03,XMR,2026-02-10,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-03,XRP,2026-02-10,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-04,BTC,2026-02-11,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-04,DOGE,2026-02-11,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-04,ETH,2026-02-11,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-04,SOL,2026-02-11,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-04,TRX,2026-02-11,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-04,XLM,2026-02-11,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-04,XMR,2026-02-11,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-04,XRP,2026-02-11,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-05,BTC,2026-02-12,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-05,DOGE,2026-02-12,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-05,ETH,2026-02-12,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-05,SOL,2026-02-12,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-05,TRX,2026-02-12,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-05,XLM,2026-02-12,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-05,XMR,2026-02-12,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-05,XRP,2026-02-12,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-06,BTC,2026-02-13,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-06,DOGE,2026-02-13,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-06,ETH,2026-02-13,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-06,SOL,2026-02-13,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-06,TRX,2026-02-13,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-06,XLM,2026-02-13,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-06,XMR,2026-02-13,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-06,XRP,2026-02-13,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-07,BTC,2026-02-14,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-07,DOGE,2026-02-14,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-07,ETH,2026-02-14,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-07,SOL,2026-02-14,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-07,TRX,2026-02-14,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-07,XLM,2026-02-14,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-07,XMR,2026-02-14,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-07,XRP,2026-02-14,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-08,BTC,2026-02-15,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-08,DOGE,2026-02-15,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-08,ETH,2026-02-15,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-08,SOL,2026-02-15,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-08,TRX,2026-02-15,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-08,XLM,2026-02-15,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-08,XMR,2026-02-15,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-08,XRP,2026-02-15,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-09,BTC,2026-02-16,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-09,DOGE,2026-02-16,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-09,ETH,2026-02-16,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-09,SOL,2026-02-16,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-09,TRX,2026-02-16,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-09,XLM,2026-02-16,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-09,XMR,2026-02-16,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-09,XRP,2026-02-16,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-10,BTC,2026-02-17,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-10,DOGE,2026-02-17,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-10,ETH,2026-02-17,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-10,SOL,2026-02-17,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-10,TRX,2026-02-17,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-10,XLM,2026-02-17,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-10,XMR,2026-02-17,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-10,XRP,2026-02-17,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-11,BTC,2026-02-18,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-11,DOGE,2026-02-18,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-11,ETH,2026-02-18,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-11,SOL,2026-02-18,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-11,TRX,2026-02-18,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-11,XLM,2026-02-18,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-11,XMR,2026-02-18,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-11,XRP,2026-02-18,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-12,BTC,2026-02-19,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-12,DOGE,2026-02-19,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-12,ETH,2026-02-19,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-12,SOL,2026-02-19,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-12,TRX,2026-02-19,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-12,XLM,2026-02-19,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-12,XMR,2026-02-19,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-12,XRP,2026-02-19,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-13,BTC,2026-02-20,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-13,DOGE,2026-02-20,Strong Downtrend,2,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-13,ETH,2026-02-20,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-13,SOL,2026-02-20,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-13,TRX,2026-02-20,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-13,XLM,2026-02-20,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-13,XMR,2026-02-20,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-13,XRP,2026-02-20,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-14,BTC,2026-02-21,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-14,DOGE,2026-02-21,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-14,ETH,2026-02-21,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-14,SOL,2026-02-21,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-14,TRX,2026-02-21,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-14,XLM,2026-02-21,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-14,XMR,2026-02-21,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-14,XRP,2026-02-21,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-15,BTC,2026-02-22,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-15,DOGE,2026-02-22,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-15,ETH,2026-02-22,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-15,SOL,2026-02-22,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-15,TRX,2026-02-22,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-15,XLM,2026-02-22,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-15,XMR,2026-02-22,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-15,XRP,2026-02-22,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-16,BTC,2026-02-23,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-16,DOGE,2026-02-23,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-16,ETH,2026-02-23,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-16,SOL,2026-02-23,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-16,TRX,2026-02-23,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-16,XLM,2026-02-23,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-16,XMR,2026-02-23,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-16,XRP,2026-02-23,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-17,BTC,2026-02-24,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-17,DOGE,2026-02-24,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-17,ETH,2026-02-24,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-17,SOL,2026-02-24,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-17,TRX,2026-02-24,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-17,XLM,2026-02-24,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-17,XMR,2026-02-24,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-17,XRP,2026-02-24,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-18,BTC,2026-02-25,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-18,DOGE,2026-02-25,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-18,ETH,2026-02-25,Strong Downtrend,2,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-18,SOL,2026-02-25,Strong Downtrend,3,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-18,TRX,2026-02-25,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-18,XLM,2026-02-25,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-18,XMR,2026-02-25,Strong Downtrend,3,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-18,XRP,2026-02-25,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-19,BTC,2026-02-26,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-19,DOGE,2026-02-26,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-19,ETH,2026-02-26,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-19,SOL,2026-02-26,Strong Downtrend,2,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-19,TRX,2026-02-26,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-19,XLM,2026-02-26,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-19,XMR,2026-02-26,Strong Downtrend,2,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-19,XRP,2026-02-26,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-20,BTC,2026-02-27,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-20,DOGE,2026-02-27,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-20,ETH,2026-02-27,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-20,SOL,2026-02-27,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-20,TRX,2026-02-27,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-20,XLM,2026-02-27,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-20,XMR,2026-02-27,Strong Downtrend,2,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-02-20,XRP,2026-02-27,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-21,BTC,2026-02-28,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-21,DOGE,2026-02-28,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-21,ETH,2026-02-28,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-21,SOL,2026-02-28,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-21,TRX,2026-02-28,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-21,XLM,2026-02-28,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-21,XMR,2026-02-28,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-21,XRP,2026-02-28,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-22,BTC,2026-03-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-22,DOGE,2026-03-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-22,ETH,2026-03-01,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-22,SOL,2026-03-01,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-22,TRX,2026-03-01,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-22,XLM,2026-03-01,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-22,XMR,2026-03-01,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-22,XRP,2026-03-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-23,BTC,2026-03-02,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-23,DOGE,2026-03-02,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-23,ETH,2026-03-02,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-23,SOL,2026-03-02,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-23,TRX,2026-03-02,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-23,XLM,2026-03-02,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-23,XMR,2026-03-02,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-23,XRP,2026-03-02,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-24,BTC,2026-03-03,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-24,DOGE,2026-03-03,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-24,ETH,2026-03-03,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-24,SOL,2026-03-03,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-24,TRX,2026-03-03,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-24,XLM,2026-03-03,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-24,XMR,2026-03-03,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-24,XRP,2026-03-03,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-25,BTC,2026-03-04,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-25,DOGE,2026-03-04,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-02-25,ETH,2026-03-04,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-25,SOL,2026-03-04,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-02-25,TRX,2026-03-04,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-02-25,XLM,2026-03-04,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-25,XMR,2026-03-04,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-02-25,XRP,2026-03-04,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-02-26,BTC,2026-03-05,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-26,DOGE,2026-03-05,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-26,ETH,2026-03-05,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-26,SOL,2026-03-05,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-26,TRX,2026-03-05,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-02-26,XLM,2026-03-05,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-26,XMR,2026-03-05,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-26,XRP,2026-03-05,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-27,BTC,2026-03-06,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-27,DOGE,2026-03-06,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-27,ETH,2026-03-06,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-27,SOL,2026-03-06,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-27,TRX,2026-03-06,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-27,XLM,2026-03-06,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-27,XMR,2026-03-06,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-27,XRP,2026-03-06,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-28,BTC,2026-03-07,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-28,DOGE,2026-03-07,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-28,ETH,2026-03-07,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-02-28,SOL,2026-03-07,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-28,TRX,2026-03-07,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-28,XLM,2026-03-07,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-28,XMR,2026-03-07,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-02-28,XRP,2026-03-07,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-01,BTC,2026-03-08,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-01,DOGE,2026-03-08,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-01,ETH,2026-03-08,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-01,SOL,2026-03-08,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-01,TRX,2026-03-08,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-01,XLM,2026-03-08,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-01,XMR,2026-03-08,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-01,XRP,2026-03-08,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-02,BTC,2026-03-09,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-02,DOGE,2026-03-09,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-02,ETH,2026-03-09,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-02,SOL,2026-03-09,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-02,TRX,2026-03-09,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-02,XLM,2026-03-09,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-02,XMR,2026-03-09,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-02,XRP,2026-03-09,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-03,BTC,2026-03-10,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-03,DOGE,2026-03-10,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-03,ETH,2026-03-10,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-03,SOL,2026-03-10,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-03,TRX,2026-03-10,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-03,XLM,2026-03-10,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-03,XMR,2026-03-10,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-03,XRP,2026-03-10,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-04,BTC,2026-03-11,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-04,DOGE,2026-03-11,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-04,ETH,2026-03-11,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-04,SOL,2026-03-11,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-04,TRX,2026-03-11,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-04,XLM,2026-03-11,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-04,XMR,2026-03-11,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-04,XRP,2026-03-11,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-05,BTC,2026-03-12,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-05,DOGE,2026-03-12,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-05,ETH,2026-03-12,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-05,SOL,2026-03-12,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-05,TRX,2026-03-12,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-05,XLM,2026-03-12,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-05,XMR,2026-03-12,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-05,XRP,2026-03-12,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-06,BTC,2026-03-13,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-06,DOGE,2026-03-13,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-06,ETH,2026-03-13,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-06,SOL,2026-03-13,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-06,TRX,2026-03-13,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-06,XLM,2026-03-13,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-06,XMR,2026-03-13,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-06,XRP,2026-03-13,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-07,BTC,2026-03-14,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-07,DOGE,2026-03-14,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-07,ETH,2026-03-14,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-07,SOL,2026-03-14,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-07,TRX,2026-03-14,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-07,XLM,2026-03-14,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-07,XMR,2026-03-14,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-07,XRP,2026-03-14,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-08,BTC,2026-03-15,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-08,DOGE,2026-03-15,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-08,ETH,2026-03-15,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-08,SOL,2026-03-15,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-08,TRX,2026-03-15,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-08,XLM,2026-03-15,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-08,XMR,2026-03-15,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-08,XRP,2026-03-15,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-09,BTC,2026-03-16,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-09,DOGE,2026-03-16,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-09,ETH,2026-03-16,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-09,SOL,2026-03-16,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-09,TRX,2026-03-16,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-09,XLM,2026-03-16,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-09,XMR,2026-03-16,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-09,XRP,2026-03-16,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-10,BTC,2026-03-17,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-10,DOGE,2026-03-17,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-10,ETH,2026-03-17,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-10,SOL,2026-03-17,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-10,TRX,2026-03-17,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-10,XLM,2026-03-17,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-10,XMR,2026-03-17,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-10,XRP,2026-03-17,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-11,BTC,2026-03-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-11,DOGE,2026-03-18,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-11,ETH,2026-03-18,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-11,SOL,2026-03-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-11,TRX,2026-03-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-11,XLM,2026-03-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-11,XMR,2026-03-18,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-11,XRP,2026-03-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-12,BTC,2026-03-19,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-12,DOGE,2026-03-19,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-12,ETH,2026-03-19,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-12,SOL,2026-03-19,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-12,TRX,2026-03-19,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-12,XLM,2026-03-19,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-12,XMR,2026-03-19,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-12,XRP,2026-03-19,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-13,BTC,2026-03-20,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-13,DOGE,2026-03-20,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-13,ETH,2026-03-20,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-13,SOL,2026-03-20,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-13,TRX,2026-03-20,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-13,XLM,2026-03-20,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-13,XMR,2026-03-20,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-13,XRP,2026-03-20,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-14,BTC,2026-03-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-14,DOGE,2026-03-21,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-14,ETH,2026-03-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-14,SOL,2026-03-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-14,TRX,2026-03-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-14,XLM,2026-03-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-14,XMR,2026-03-21,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-14,XRP,2026-03-21,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-15,BTC,2026-03-22,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-15,DOGE,2026-03-22,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-15,ETH,2026-03-22,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-15,SOL,2026-03-22,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-15,TRX,2026-03-22,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-15,XLM,2026-03-22,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-15,XMR,2026-03-22,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-15,XRP,2026-03-22,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-16,BTC,2026-03-23,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-16,DOGE,2026-03-23,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-16,ETH,2026-03-23,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-03-16,SOL,2026-03-23,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-16,TRX,2026-03-23,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-16,XLM,2026-03-23,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-16,XMR,2026-03-23,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-16,XRP,2026-03-23,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-17,BTC,2026-03-24,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-17,DOGE,2026-03-24,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-17,ETH,2026-03-24,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-17,SOL,2026-03-24,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-17,TRX,2026-03-24,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-17,XLM,2026-03-24,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-17,XMR,2026-03-24,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-17,XRP,2026-03-24,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-18,BTC,2026-03-25,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-18,DOGE,2026-03-25,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-18,ETH,2026-03-25,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-18,SOL,2026-03-25,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-18,TRX,2026-03-25,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-18,XLM,2026-03-25,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-18,XMR,2026-03-25,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-18,XRP,2026-03-25,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-19,BTC,2026-03-26,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-19,DOGE,2026-03-26,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-19,ETH,2026-03-26,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-19,SOL,2026-03-26,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-19,TRX,2026-03-26,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-19,XLM,2026-03-26,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-19,XMR,2026-03-26,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-19,XRP,2026-03-26,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-20,BTC,2026-03-27,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-20,DOGE,2026-03-27,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-20,ETH,2026-03-27,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-20,SOL,2026-03-27,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-20,TRX,2026-03-27,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-20,XLM,2026-03-27,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-20,XMR,2026-03-27,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-20,XRP,2026-03-27,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-21,BTC,2026-03-28,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-21,DOGE,2026-03-28,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-21,ETH,2026-03-28,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-21,SOL,2026-03-28,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-21,TRX,2026-03-28,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-21,XLM,2026-03-28,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-21,XMR,2026-03-28,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-21,XRP,2026-03-28,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-22,BTC,2026-03-29,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-22,DOGE,2026-03-29,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-22,ETH,2026-03-29,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-22,SOL,2026-03-29,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-22,TRX,2026-03-29,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-22,XLM,2026-03-29,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-22,XMR,2026-03-29,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-22,XRP,2026-03-29,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-23,BTC,2026-03-30,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-23,DOGE,2026-03-30,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-23,ETH,2026-03-30,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-23,SOL,2026-03-30,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-23,TRX,2026-03-30,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-23,XLM,2026-03-30,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-23,XMR,2026-03-30,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-23,XRP,2026-03-30,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-24,BTC,2026-03-31,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-24,DOGE,2026-03-31,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-24,ETH,2026-03-31,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-24,SOL,2026-03-31,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-24,TRX,2026-03-31,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-24,XLM,2026-03-31,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-24,XMR,2026-03-31,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-24,XRP,2026-03-31,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-25,BTC,2026-04-01,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-25,DOGE,2026-04-01,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-25,ETH,2026-04-01,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-25,SOL,2026-04-01,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-25,TRX,2026-04-01,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-25,XLM,2026-04-01,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-25,XMR,2026-04-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-25,XRP,2026-04-01,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-26,BTC,2026-04-02,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-26,DOGE,2026-04-02,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-26,ETH,2026-04-02,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-26,SOL,2026-04-02,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-26,TRX,2026-04-02,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-26,XLM,2026-04-02,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-26,XMR,2026-04-02,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-26,XRP,2026-04-02,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-27,BTC,2026-04-03,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-27,DOGE,2026-04-03,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-27,ETH,2026-04-03,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-27,SOL,2026-04-03,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-27,TRX,2026-04-03,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-27,XLM,2026-04-03,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-27,XMR,2026-04-03,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-27,XRP,2026-04-03,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-28,BTC,2026-04-04,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-28,DOGE,2026-04-04,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-28,ETH,2026-04-04,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-28,SOL,2026-04-04,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-28,TRX,2026-04-04,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-28,XLM,2026-04-04,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-28,XMR,2026-04-04,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-28,XRP,2026-04-04,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-29,BTC,2026-04-05,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-29,DOGE,2026-04-05,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-29,ETH,2026-04-05,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-29,SOL,2026-04-05,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-29,TRX,2026-04-05,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-29,XLM,2026-04-05,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-29,XMR,2026-04-05,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-29,XRP,2026-04-05,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-30,BTC,2026-04-06,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-30,DOGE,2026-04-06,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-30,ETH,2026-04-06,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-30,SOL,2026-04-06,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-30,TRX,2026-04-06,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-30,XLM,2026-04-06,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-30,XMR,2026-04-06,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-30,XRP,2026-04-06,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-31,BTC,2026-04-07,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-31,DOGE,2026-04-07,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-31,ETH,2026-04-07,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-31,SOL,2026-04-07,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-31,TRX,2026-04-07,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-03-31,XLM,2026-04-07,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-03-31,XMR,2026-04-07,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-03-31,XRP,2026-04-07,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-01,BTC,2026-04-08,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-01,DOGE,2026-04-08,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-01,ETH,2026-04-08,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-01,SOL,2026-04-08,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-01,TRX,2026-04-08,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-01,XLM,2026-04-08,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-01,XMR,2026-04-08,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-01,XRP,2026-04-08,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-02,BTC,2026-04-09,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-02,DOGE,2026-04-09,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-02,ETH,2026-04-09,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-02,SOL,2026-04-09,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-02,TRX,2026-04-09,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-02,XLM,2026-04-09,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-02,XMR,2026-04-09,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-02,XRP,2026-04-09,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-03,BTC,2026-04-10,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-03,DOGE,2026-04-10,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-03,ETH,2026-04-10,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-03,SOL,2026-04-10,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-03,TRX,2026-04-10,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-03,XLM,2026-04-10,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-03,XMR,2026-04-10,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-03,XRP,2026-04-10,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-04,BTC,2026-04-11,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-04,DOGE,2026-04-11,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-04,ETH,2026-04-11,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-04,SOL,2026-04-11,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-04,TRX,2026-04-11,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-04,XLM,2026-04-11,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-04,XMR,2026-04-11,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-04,XRP,2026-04-11,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-05,BTC,2026-04-12,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-05,DOGE,2026-04-12,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-05,ETH,2026-04-12,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-05,SOL,2026-04-12,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-05,TRX,2026-04-12,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-05,XLM,2026-04-12,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-05,XMR,2026-04-12,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-05,XRP,2026-04-12,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-06,BTC,2026-04-13,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-06,DOGE,2026-04-13,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-06,ETH,2026-04-13,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-06,SOL,2026-04-13,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-06,TRX,2026-04-13,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-06,XLM,2026-04-13,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-06,XMR,2026-04-13,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-06,XRP,2026-04-13,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-07,BTC,2026-04-14,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-07,DOGE,2026-04-14,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-07,ETH,2026-04-14,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-07,SOL,2026-04-14,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-07,TRX,2026-04-14,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-07,XLM,2026-04-14,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-07,XMR,2026-04-14,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-07,XRP,2026-04-14,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-08,BTC,2026-04-15,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-08,DOGE,2026-04-15,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-08,ETH,2026-04-15,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-08,SOL,2026-04-15,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-08,TRX,2026-04-15,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-08,XLM,2026-04-15,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-08,XMR,2026-04-15,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-08,XRP,2026-04-15,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-09,BTC,2026-04-16,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-09,DOGE,2026-04-16,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-09,ETH,2026-04-16,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-09,SOL,2026-04-16,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-09,TRX,2026-04-16,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-09,XLM,2026-04-16,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-09,XMR,2026-04-16,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-09,XRP,2026-04-16,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-10,BTC,2026-04-17,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-10,DOGE,2026-04-17,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-10,ETH,2026-04-17,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-10,SOL,2026-04-17,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-10,TRX,2026-04-17,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-10,XLM,2026-04-17,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-10,XMR,2026-04-17,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-10,XRP,2026-04-17,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-11,BTC,2026-04-18,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-11,DOGE,2026-04-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-11,ETH,2026-04-18,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-11,SOL,2026-04-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-11,TRX,2026-04-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-11,XLM,2026-04-18,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-11,XMR,2026-04-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-11,XRP,2026-04-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-12,BTC,2026-04-19,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-12,DOGE,2026-04-19,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-12,ETH,2026-04-19,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-12,SOL,2026-04-19,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-12,TRX,2026-04-19,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-12,XLM,2026-04-19,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-12,XMR,2026-04-19,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-12,XRP,2026-04-19,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-13,BTC,2026-04-20,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-13,DOGE,2026-04-20,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-13,ETH,2026-04-20,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-13,SOL,2026-04-20,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-13,TRX,2026-04-20,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-13,XLM,2026-04-20,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-13,XMR,2026-04-20,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-13,XRP,2026-04-20,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-14,BTC,2026-04-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-14,DOGE,2026-04-21,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-14,ETH,2026-04-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-14,SOL,2026-04-21,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-14,TRX,2026-04-21,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-14,XLM,2026-04-21,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-14,XMR,2026-04-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-14,XRP,2026-04-21,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-15,BTC,2026-04-22,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-15,DOGE,2026-04-22,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-15,ETH,2026-04-22,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-15,SOL,2026-04-22,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-15,TRX,2026-04-22,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-15,XLM,2026-04-22,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-04-15,XMR,2026-04-22,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-15,XRP,2026-04-22,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-16,BTC,2026-04-23,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-16,DOGE,2026-04-23,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-16,ETH,2026-04-23,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-04-16,SOL,2026-04-23,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-16,TRX,2026-04-23,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-16,XLM,2026-04-23,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-16,XMR,2026-04-23,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-16,XRP,2026-04-23,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-17,BTC,2026-04-24,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-17,DOGE,2026-04-24,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-17,ETH,2026-04-24,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-04-17,SOL,2026-04-24,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-17,TRX,2026-04-24,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-17,XLM,2026-04-24,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-17,XMR,2026-04-24,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-17,XRP,2026-04-24,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-18,BTC,2026-04-25,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-18,DOGE,2026-04-25,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-18,ETH,2026-04-25,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-04-18,SOL,2026-04-25,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-18,TRX,2026-04-25,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-18,XLM,2026-04-25,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-18,XMR,2026-04-25,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-18,XRP,2026-04-25,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-19,BTC,2026-04-26,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-19,DOGE,2026-04-26,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-19,ETH,2026-04-26,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-19,SOL,2026-04-26,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-19,TRX,2026-04-26,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-19,XLM,2026-04-26,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-19,XMR,2026-04-26,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-19,XRP,2026-04-26,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-20,BTC,2026-04-27,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-20,DOGE,2026-04-27,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-20,ETH,2026-04-27,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-20,SOL,2026-04-27,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-20,TRX,2026-04-27,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-20,XLM,2026-04-27,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-20,XMR,2026-04-27,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-20,XRP,2026-04-27,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-21,BTC,2026-04-28,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-21,DOGE,2026-04-28,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-21,ETH,2026-04-28,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-21,SOL,2026-04-28,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-21,TRX,2026-04-28,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-21,XLM,2026-04-28,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-21,XMR,2026-04-28,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-21,XRP,2026-04-28,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-22,BTC,2026-04-29,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-22,DOGE,2026-04-29,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-22,ETH,2026-04-29,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-22,SOL,2026-04-29,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-22,TRX,2026-04-29,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-22,XLM,2026-04-29,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-22,XMR,2026-04-29,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-22,XRP,2026-04-29,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-23,BTC,2026-04-30,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-23,DOGE,2026-04-30,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-23,ETH,2026-04-30,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-23,SOL,2026-04-30,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-23,TRX,2026-04-30,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-23,XLM,2026-04-30,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-23,XMR,2026-04-30,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-23,XRP,2026-04-30,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-24,BTC,2026-05-01,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-24,DOGE,2026-05-01,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-24,ETH,2026-05-01,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-24,SOL,2026-05-01,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-24,TRX,2026-05-01,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-24,XLM,2026-05-01,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-24,XMR,2026-05-01,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-24,XRP,2026-05-01,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-25,BTC,2026-05-02,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-25,DOGE,2026-05-02,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-25,ETH,2026-05-02,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-25,SOL,2026-05-02,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-25,TRX,2026-05-02,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-25,XLM,2026-05-02,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-25,XMR,2026-05-02,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-25,XRP,2026-05-02,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-26,BTC,2026-05-03,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-26,DOGE,2026-05-03,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-26,ETH,2026-05-03,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-26,SOL,2026-05-03,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-26,TRX,2026-05-03,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-26,XLM,2026-05-03,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-26,XMR,2026-05-03,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-04-26,XRP,2026-05-03,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-27,BTC,2026-05-04,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-27,DOGE,2026-05-04,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-27,ETH,2026-05-04,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-27,SOL,2026-05-04,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-27,TRX,2026-05-04,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-27,XLM,2026-05-04,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-27,XMR,2026-05-04,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-27,XRP,2026-05-04,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-28,BTC,2026-05-05,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-28,DOGE,2026-05-05,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-28,ETH,2026-05-05,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-28,SOL,2026-05-05,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-28,TRX,2026-05-05,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-28,XLM,2026-05-05,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-28,XMR,2026-05-05,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-28,XRP,2026-05-05,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-29,BTC,2026-05-06,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-29,DOGE,2026-05-06,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-29,ETH,2026-05-06,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-29,SOL,2026-05-06,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-29,TRX,2026-05-06,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-29,XLM,2026-05-06,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-29,XMR,2026-05-06,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-29,XRP,2026-05-06,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-30,BTC,2026-05-07,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-30,DOGE,2026-05-07,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-30,ETH,2026-05-07,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-30,SOL,2026-05-07,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-30,TRX,2026-05-07,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-30,XLM,2026-05-07,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-04-30,XMR,2026-05-07,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-04-30,XRP,2026-05-07,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-01,BTC,2026-05-08,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-01,DOGE,2026-05-08,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-01,ETH,2026-05-08,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-01,SOL,2026-05-08,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-01,TRX,2026-05-08,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-01,XLM,2026-05-08,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-01,XMR,2026-05-08,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-01,XRP,2026-05-08,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-02,BTC,2026-05-09,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-02,DOGE,2026-05-09,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-05-02,ETH,2026-05-09,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-02,SOL,2026-05-09,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-02,TRX,2026-05-09,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-02,XLM,2026-05-09,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-02,XMR,2026-05-09,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-02,XRP,2026-05-09,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-03,BTC,2026-05-10,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-03,DOGE,2026-05-10,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-03,ETH,2026-05-10,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-03,SOL,2026-05-10,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-03,TRX,2026-05-10,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-03,XLM,2026-05-10,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-03,XMR,2026-05-10,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-03,XRP,2026-05-10,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-04,BTC,2026-05-11,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-04,DOGE,2026-05-11,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-05-04,ETH,2026-05-11,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-04,SOL,2026-05-11,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-04,TRX,2026-05-11,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-04,XLM,2026-05-11,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-04,XMR,2026-05-11,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-04,XRP,2026-05-11,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-05,BTC,2026-05-12,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-05,DOGE,2026-05-12,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-05-05,ETH,2026-05-12,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-05,SOL,2026-05-12,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-05,TRX,2026-05-12,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-05,XLM,2026-05-12,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-05,XMR,2026-05-12,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-05,XRP,2026-05-12,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-06,BTC,2026-05-13,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-06,DOGE,2026-05-13,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-05-06,ETH,2026-05-13,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-06,SOL,2026-05-13,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-06,TRX,2026-05-13,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-06,XLM,2026-05-13,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-06,XMR,2026-05-13,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-05-06,XRP,2026-05-13,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-07,BTC,2026-05-14,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-07,DOGE,2026-05-14,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-07,ETH,2026-05-14,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-07,SOL,2026-05-14,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-07,TRX,2026-05-14,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-07,XLM,2026-05-14,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-07,XMR,2026-05-14,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-07,XRP,2026-05-14,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-08,BTC,2026-05-15,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-08,DOGE,2026-05-15,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-05-08,ETH,2026-05-15,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-08,SOL,2026-05-15,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-08,TRX,2026-05-15,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-08,XLM,2026-05-15,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-08,XMR,2026-05-15,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-08,XRP,2026-05-15,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-09,BTC,2026-05-16,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-09,DOGE,2026-05-16,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-09,ETH,2026-05-16,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-09,SOL,2026-05-16,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-09,TRX,2026-05-16,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-09,XLM,2026-05-16,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-09,XMR,2026-05-16,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-09,XRP,2026-05-16,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-10,BTC,2026-05-17,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-10,DOGE,2026-05-17,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-10,ETH,2026-05-17,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-10,SOL,2026-05-17,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-10,TRX,2026-05-17,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-10,XLM,2026-05-17,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-10,XMR,2026-05-17,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-10,XRP,2026-05-17,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-11,BTC,2026-05-18,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-11,DOGE,2026-05-18,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-11,ETH,2026-05-18,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-11,SOL,2026-05-18,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-11,TRX,2026-05-18,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-11,XLM,2026-05-18,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-11,XMR,2026-05-18,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-11,XRP,2026-05-18,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-12,BTC,2026-05-19,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-12,DOGE,2026-05-19,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-12,ETH,2026-05-19,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-12,SOL,2026-05-19,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-12,TRX,2026-05-19,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-12,XLM,2026-05-19,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-12,XMR,2026-05-19,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-12,XRP,2026-05-19,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-13,BTC,2026-05-20,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-13,DOGE,2026-05-20,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-13,ETH,2026-05-20,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-13,SOL,2026-05-20,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-13,TRX,2026-05-20,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-13,XLM,2026-05-20,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-13,XMR,2026-05-20,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-13,XRP,2026-05-20,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-14,BTC,2026-05-21,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-14,DOGE,2026-05-21,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-14,ETH,2026-05-21,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-14,SOL,2026-05-21,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-14,TRX,2026-05-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-14,XLM,2026-05-21,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-14,XMR,2026-05-21,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-14,XRP,2026-05-21,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-15,BTC,2026-05-22,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-15,DOGE,2026-05-22,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-15,ETH,2026-05-22,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-15,SOL,2026-05-22,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-15,TRX,2026-05-22,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-15,XLM,2026-05-22,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-15,XMR,2026-05-22,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-15,XRP,2026-05-22,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-16,BTC,2026-05-23,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-16,DOGE,2026-05-23,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-16,ETH,2026-05-23,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-16,SOL,2026-05-23,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-16,TRX,2026-05-23,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-16,XLM,2026-05-23,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-16,XMR,2026-05-23,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-16,XRP,2026-05-23,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-17,BTC,2026-05-24,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-17,DOGE,2026-05-24,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-17,ETH,2026-05-24,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-17,SOL,2026-05-24,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-17,TRX,2026-05-24,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-17,XLM,2026-05-24,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-17,XMR,2026-05-24,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-17,XRP,2026-05-24,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-18,BTC,2026-05-25,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-18,DOGE,2026-05-25,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-18,ETH,2026-05-25,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-18,SOL,2026-05-25,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-18,TRX,2026-05-25,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-18,XLM,2026-05-25,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-18,XMR,2026-05-25,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-18,XRP,2026-05-25,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-19,BTC,2026-05-26,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-19,DOGE,2026-05-26,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-19,ETH,2026-05-26,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-19,SOL,2026-05-26,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-19,TRX,2026-05-26,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-19,XLM,2026-05-26,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-19,XMR,2026-05-26,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-19,XRP,2026-05-26,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-20,BTC,2026-05-27,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-20,DOGE,2026-05-27,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-20,ETH,2026-05-27,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-20,SOL,2026-05-27,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-20,TRX,2026-05-27,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-20,XLM,2026-05-27,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-20,XMR,2026-05-27,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-20,XRP,2026-05-27,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-21,BTC,2026-05-28,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-21,DOGE,2026-05-28,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-21,ETH,2026-05-28,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-21,SOL,2026-05-28,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-21,TRX,2026-05-28,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-21,XLM,2026-05-28,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-21,XMR,2026-05-28,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-21,XRP,2026-05-28,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-22,BTC,2026-05-29,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-22,DOGE,2026-05-29,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-22,ETH,2026-05-29,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-22,SOL,2026-05-29,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-22,TRX,2026-05-29,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-22,XLM,2026-05-29,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-22,XMR,2026-05-29,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-22,XRP,2026-05-29,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-23,BTC,2026-05-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-23,DOGE,2026-05-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-23,ETH,2026-05-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-23,SOL,2026-05-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-23,TRX,2026-05-30,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-23,XLM,2026-05-30,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-23,XMR,2026-05-30,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-23,XRP,2026-05-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-24,BTC,2026-05-31,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-24,DOGE,2026-05-31,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-24,ETH,2026-05-31,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-24,SOL,2026-05-31,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-24,TRX,2026-05-31,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-24,XLM,2026-05-31,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-24,XMR,2026-05-31,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-24,XRP,2026-05-31,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-25,BTC,2026-06-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-25,DOGE,2026-06-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-25,ETH,2026-06-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-25,SOL,2026-06-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-25,TRX,2026-06-01,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-25,XLM,2026-06-01,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-25,XMR,2026-06-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-25,XRP,2026-06-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-26,BTC,2026-06-02,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-26,DOGE,2026-06-02,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-26,ETH,2026-06-02,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-26,SOL,2026-06-02,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-26,TRX,2026-06-02,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-26,XLM,2026-06-02,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-26,XMR,2026-06-02,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-26,XRP,2026-06-02,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-27,BTC,2026-06-03,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-27,DOGE,2026-06-03,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-27,ETH,2026-06-03,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-27,SOL,2026-06-03,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-27,TRX,2026-06-03,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-05-27,XLM,2026-06-03,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-27,XMR,2026-06-03,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-27,XRP,2026-06-03,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-28,BTC,2026-06-04,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-28,DOGE,2026-06-04,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-28,ETH,2026-06-04,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-28,SOL,2026-06-04,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-28,TRX,2026-06-04,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-28,XLM,2026-06-04,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-05-28,XMR,2026-06-04,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-28,XRP,2026-06-04,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-29,BTC,2026-06-05,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-29,DOGE,2026-06-05,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-29,ETH,2026-06-05,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-29,SOL,2026-06-05,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-29,TRX,2026-06-05,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-29,XLM,2026-06-05,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-05-29,XMR,2026-06-05,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-29,XRP,2026-06-05,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-30,BTC,2026-06-06,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-30,DOGE,2026-06-06,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-30,ETH,2026-06-06,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-30,SOL,2026-06-06,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-30,TRX,2026-06-06,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-30,XLM,2026-06-06,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-05-30,XMR,2026-06-06,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-30,XRP,2026-06-06,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-31,BTC,2026-06-07,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-31,DOGE,2026-06-07,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-31,ETH,2026-06-07,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-31,SOL,2026-06-07,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-31,TRX,2026-06-07,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-05-31,XLM,2026-06-07,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-05-31,XMR,2026-06-07,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-05-31,XRP,2026-06-07,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-01,BTC,2026-06-08,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-01,DOGE,2026-06-08,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-01,ETH,2026-06-08,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-01,SOL,2026-06-08,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-01,TRX,2026-06-08,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-01,XLM,2026-06-08,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-06-01,XMR,2026-06-08,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-01,XRP,2026-06-08,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-02,BTC,2026-06-09,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-02,DOGE,2026-06-09,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-02,ETH,2026-06-09,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-02,SOL,2026-06-09,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-02,TRX,2026-06-09,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-02,XLM,2026-06-09,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-06-02,XMR,2026-06-09,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-02,XRP,2026-06-09,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-03,BTC,2026-06-10,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-03,DOGE,2026-06-10,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-03,ETH,2026-06-10,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-03,SOL,2026-06-10,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-03,TRX,2026-06-10,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-03,XLM,2026-06-10,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-06-03,XMR,2026-06-10,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-03,XRP,2026-06-10,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-04,BTC,2026-06-11,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-04,DOGE,2026-06-11,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-04,ETH,2026-06-11,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-04,SOL,2026-06-11,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-04,TRX,2026-06-11,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-04,XLM,2026-06-11,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-06-04,XMR,2026-06-11,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-04,XRP,2026-06-11,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-05,BTC,2026-06-12,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-05,DOGE,2026-06-12,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-05,ETH,2026-06-12,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-05,SOL,2026-06-12,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-05,TRX,2026-06-12,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-05,XLM,2026-06-12,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-06-05,XMR,2026-06-12,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-05,XRP,2026-06-12,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-06,BTC,2026-06-13,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-06,DOGE,2026-06-13,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-06,ETH,2026-06-13,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-06,SOL,2026-06-13,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-06,TRX,2026-06-13,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-06,XLM,2026-06-13,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-06-06,XMR,2026-06-13,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-06,XRP,2026-06-13,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-07,BTC,2026-06-14,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-07,DOGE,2026-06-14,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-07,ETH,2026-06-14,Strong Downtrend,0,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-07,SOL,2026-06-14,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-07,TRX,2026-06-14,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-07,XLM,2026-06-14,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-06-07,XMR,2026-06-14,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-07,XRP,2026-06-14,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-08,BTC,2026-06-15,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-08,DOGE,2026-06-15,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-08,ETH,2026-06-15,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-08,SOL,2026-06-15,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-08,TRX,2026-06-15,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-08,XLM,2026-06-15,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-06-08,XMR,2026-06-15,Strong Downtrend,2,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-08,XRP,2026-06-15,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-09,BTC,2026-06-16,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-09,DOGE,2026-06-16,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-09,ETH,2026-06-16,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-09,SOL,2026-06-16,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-09,TRX,2026-06-16,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-09,XLM,2026-06-16,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-06-09,XMR,2026-06-16,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-09,XRP,2026-06-16,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-10,BTC,2026-06-17,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-10,DOGE,2026-06-17,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-10,ETH,2026-06-17,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-10,SOL,2026-06-17,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-10,TRX,2026-06-17,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-10,XLM,2026-06-17,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-06-10,XMR,2026-06-17,Strong Downtrend,2,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-10,XRP,2026-06-17,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-11,BTC,2026-06-18,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-11,DOGE,2026-06-18,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-11,ETH,2026-06-18,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-11,SOL,2026-06-18,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-11,TRX,2026-06-18,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-11,XLM,2026-06-18,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-06-11,XMR,2026-06-18,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-11,XRP,2026-06-18,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-12,BTC,2026-06-19,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-12,DOGE,2026-06-19,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-12,ETH,2026-06-19,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-12,SOL,2026-06-19,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-12,TRX,2026-06-19,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-12,XLM,2026-06-19,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-06-12,XMR,2026-06-19,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-12,XRP,2026-06-19,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-13,BTC,2026-06-20,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-13,DOGE,2026-06-20,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-13,ETH,2026-06-20,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-13,SOL,2026-06-20,Strong Downtrend,2,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-13,TRX,2026-06-20,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-13,XLM,2026-06-20,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-06-13,XMR,2026-06-20,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-13,XRP,2026-06-20,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-14,BTC,2026-06-21,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-14,DOGE,2026-06-21,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-14,ETH,2026-06-21,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-14,SOL,2026-06-21,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-14,TRX,2026-06-21,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-14,XLM,2026-06-21,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-06-14,XMR,2026-06-21,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-14,XRP,2026-06-21,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-15,BTC,2026-06-22,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-15,DOGE,2026-06-22,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-15,ETH,2026-06-22,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-15,SOL,2026-06-22,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-15,TRX,2026-06-22,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-15,XLM,2026-06-22,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-06-15,XMR,2026-06-22,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-15,XRP,2026-06-22,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-16,BTC,2026-06-23,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-16,DOGE,2026-06-23,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-16,ETH,2026-06-23,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-16,SOL,2026-06-23,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-16,TRX,2026-06-23,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-16,XLM,2026-06-23,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-06-16,XMR,2026-06-23,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-16,XRP,2026-06-23,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-17,BTC,2026-06-24,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-17,DOGE,2026-06-24,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-17,ETH,2026-06-24,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-17,SOL,2026-06-24,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-17,TRX,2026-06-24,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-17,XLM,2026-06-24,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-17,XMR,2026-06-24,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-17,XRP,2026-06-24,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-18,BTC,2026-06-25,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-18,DOGE,2026-06-25,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-18,ETH,2026-06-25,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-18,SOL,2026-06-25,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-18,TRX,2026-06-25,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-18,XLM,2026-06-25,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-18,XMR,2026-06-25,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-18,XRP,2026-06-25,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-19,BTC,2026-06-26,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-19,DOGE,2026-06-26,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-19,ETH,2026-06-26,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-19,SOL,2026-06-26,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-19,TRX,2026-06-26,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-19,XLM,2026-06-26,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-06-19,XMR,2026-06-26,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-19,XRP,2026-06-26,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-20,BTC,2026-06-27,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-20,DOGE,2026-06-27,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-20,ETH,2026-06-27,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-20,SOL,2026-06-27,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-20,TRX,2026-06-27,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-20,XLM,2026-06-27,Sideways,0,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-20,XMR,2026-06-27,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-20,XRP,2026-06-27,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-21,BTC,2026-06-28,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-21,DOGE,2026-06-28,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-21,ETH,2026-06-28,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-21,SOL,2026-06-28,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-21,TRX,2026-06-28,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-21,XLM,2026-06-28,Sideways,0,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-21,XMR,2026-06-28,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-21,XRP,2026-06-28,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-22,BTC,2026-06-29,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-22,DOGE,2026-06-29,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-22,ETH,2026-06-29,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-22,SOL,2026-06-29,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-22,TRX,2026-06-29,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-22,XLM,2026-06-29,Sideways,0,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-22,XMR,2026-06-29,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-22,XRP,2026-06-29,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-23,BTC,2026-06-30,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-23,DOGE,2026-06-30,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-23,ETH,2026-06-30,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-23,SOL,2026-06-30,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-23,TRX,2026-06-30,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-23,XLM,2026-06-30,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-23,XMR,2026-06-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-23,XRP,2026-06-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-24,BTC,2026-07-01,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-24,DOGE,2026-07-01,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-24,ETH,2026-07-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-24,SOL,2026-07-01,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-24,TRX,2026-07-01,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-24,XLM,2026-07-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-24,XMR,2026-07-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-24,XRP,2026-07-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-25,BTC,2026-07-02,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-25,DOGE,2026-07-02,Downtrend,0,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-25,ETH,2026-07-02,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-25,SOL,2026-07-02,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-06-25,TRX,2026-07-02,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-25,XLM,2026-07-02,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-25,XMR,2026-07-02,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-25,XRP,2026-07-02,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-26,BTC,2026-07-03,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-26,DOGE,2026-07-03,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-26,ETH,2026-07-03,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-26,SOL,2026-07-03,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-06-26,TRX,2026-07-03,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-26,XLM,2026-07-03,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-26,XMR,2026-07-03,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-26,XRP,2026-07-03,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-27,BTC,2026-07-04,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-27,DOGE,2026-07-04,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-27,ETH,2026-07-04,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-27,SOL,2026-07-04,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-27,TRX,2026-07-04,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-27,XLM,2026-07-04,Strong Downtrend,3,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-27,XMR,2026-07-04,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-27,XRP,2026-07-04,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-28,BTC,2026-07-05,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-28,DOGE,2026-07-05,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-28,ETH,2026-07-05,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-28,SOL,2026-07-05,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-28,TRX,2026-07-05,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-28,XLM,2026-07-05,Strong Downtrend,2,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-28,XMR,2026-07-05,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-28,XRP,2026-07-05,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-29,BTC,2026-07-06,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-29,DOGE,2026-07-06,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-29,ETH,2026-07-06,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-29,SOL,2026-07-06,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-06-29,TRX,2026-07-06,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-29,XLM,2026-07-06,Strong Downtrend,2,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-29,XMR,2026-07-06,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-29,XRP,2026-07-06,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-30,BTC,2026-07-07,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-30,DOGE,2026-07-07,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-06-30,ETH,2026-07-07,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-30,SOL,2026-07-07,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-06-30,TRX,2026-07-07,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-06-30,XLM,2026-07-07,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-30,XMR,2026-07-07,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-06-30,XRP,2026-07-07,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-01,BTC,2026-07-08,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-01,DOGE,2026-07-08,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-07-01,ETH,2026-07-08,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-01,SOL,2026-07-08,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-01,TRX,2026-07-08,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-01,XLM,2026-07-08,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-01,XMR,2026-07-08,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-01,XRP,2026-07-08,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-02,BTC,2026-07-09,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-02,DOGE,2026-07-09,Strong Downtrend,1,0,Strong Downtrend,1.0,1.0,0.0,0.0,0.0,0.0
+2026-07-02,ETH,2026-07-09,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-02,SOL,2026-07-09,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-02,TRX,2026-07-09,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-02,XLM,2026-07-09,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-02,XMR,2026-07-09,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-02,XRP,2026-07-09,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-03,BTC,2026-07-10,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-03,DOGE,2026-07-10,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-03,ETH,2026-07-10,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-03,SOL,2026-07-10,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-07-03,TRX,2026-07-10,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-03,XLM,2026-07-10,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-03,XMR,2026-07-10,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-03,XRP,2026-07-10,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-04,BTC,2026-07-11,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-04,DOGE,2026-07-11,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-04,ETH,2026-07-11,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-04,SOL,2026-07-11,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-04,TRX,2026-07-11,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-04,XLM,2026-07-11,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-04,XMR,2026-07-11,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-04,XRP,2026-07-11,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-05,BTC,2026-07-12,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-05,DOGE,2026-07-12,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-05,ETH,2026-07-12,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-05,SOL,2026-07-12,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-05,TRX,2026-07-12,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-05,XLM,2026-07-12,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-05,XMR,2026-07-12,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-05,XRP,2026-07-12,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-06,BTC,2026-07-13,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-06,DOGE,2026-07-13,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-06,ETH,2026-07-13,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-06,SOL,2026-07-13,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-07-06,TRX,2026-07-13,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-06,XLM,2026-07-13,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-06,XMR,2026-07-13,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-06,XRP,2026-07-13,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-07,BTC,2026-07-14,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-07,DOGE,2026-07-14,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-07,ETH,2026-07-14,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-07,SOL,2026-07-14,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-07-07,TRX,2026-07-14,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-07,XLM,2026-07-14,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-07,XMR,2026-07-14,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-07,XRP,2026-07-14,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-08,BTC,2026-07-15,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-08,DOGE,2026-07-15,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-08,ETH,2026-07-15,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-08,SOL,2026-07-15,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-08,TRX,2026-07-15,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-08,XLM,2026-07-15,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-08,XMR,2026-07-15,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-08,XRP,2026-07-15,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-09,BTC,2026-07-16,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-09,DOGE,2026-07-16,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-09,ETH,2026-07-16,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-09,SOL,2026-07-16,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-09,TRX,2026-07-16,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-09,XLM,2026-07-16,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-09,XMR,2026-07-16,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-09,XRP,2026-07-16,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-10,BTC,2026-07-17,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-10,DOGE,2026-07-17,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-10,ETH,2026-07-17,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-10,SOL,2026-07-17,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-10,TRX,2026-07-17,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-10,XLM,2026-07-17,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-10,XMR,2026-07-17,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-10,XRP,2026-07-17,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-11,BTC,2026-07-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-11,DOGE,2026-07-18,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-11,ETH,2026-07-18,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-11,SOL,2026-07-18,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-11,TRX,2026-07-18,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-11,XLM,2026-07-18,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-11,XMR,2026-07-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-11,XRP,2026-07-18,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-12,BTC,2026-07-19,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-12,DOGE,2026-07-19,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-12,ETH,2026-07-19,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-12,SOL,2026-07-19,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-12,TRX,2026-07-19,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-12,XLM,2026-07-19,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-12,XMR,2026-07-19,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-12,XRP,2026-07-19,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-13,BTC,2026-07-20,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-13,DOGE,2026-07-20,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-13,ETH,2026-07-20,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-13,SOL,2026-07-20,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-13,TRX,2026-07-20,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-13,XLM,2026-07-20,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-13,XMR,2026-07-20,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-13,XRP,2026-07-20,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-14,BTC,2026-07-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-14,DOGE,2026-07-21,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-14,ETH,2026-07-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-14,SOL,2026-07-21,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-14,TRX,2026-07-21,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-14,XLM,2026-07-21,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-14,XMR,2026-07-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-14,XRP,2026-07-21,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-15,BTC,2026-07-22,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-15,DOGE,2026-07-22,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-15,ETH,2026-07-22,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-07-15,SOL,2026-07-22,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-15,TRX,2026-07-22,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-15,XLM,2026-07-22,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-15,XMR,2026-07-22,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-15,XRP,2026-07-22,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-16,BTC,2026-07-23,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-16,DOGE,2026-07-23,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-16,ETH,2026-07-23,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-16,SOL,2026-07-23,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-16,TRX,2026-07-23,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-16,XLM,2026-07-23,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-16,XMR,2026-07-23,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-16,XRP,2026-07-23,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-17,BTC,2026-07-24,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-17,DOGE,2026-07-24,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-17,ETH,2026-07-24,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-17,SOL,2026-07-24,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-17,TRX,2026-07-24,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-17,XLM,2026-07-24,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-17,XMR,2026-07-24,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-17,XRP,2026-07-24,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-18,BTC,2026-07-25,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-18,DOGE,2026-07-25,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-18,ETH,2026-07-25,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-18,SOL,2026-07-25,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-18,TRX,2026-07-25,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-18,XLM,2026-07-25,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-18,XMR,2026-07-25,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-18,XRP,2026-07-25,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-19,BTC,2026-07-26,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-19,DOGE,2026-07-26,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-19,ETH,2026-07-26,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-19,SOL,2026-07-26,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-19,TRX,2026-07-26,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-19,XLM,2026-07-26,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-19,XMR,2026-07-26,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-19,XRP,2026-07-26,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-20,BTC,2026-07-27,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-20,DOGE,2026-07-27,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-20,ETH,2026-07-27,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-20,SOL,2026-07-27,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-20,TRX,2026-07-27,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-20,XLM,2026-07-27,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-20,XMR,2026-07-27,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-20,XRP,2026-07-27,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-21,BTC,2026-07-28,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-21,DOGE,2026-07-28,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-21,ETH,2026-07-28,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-21,SOL,2026-07-28,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-21,TRX,2026-07-28,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-21,XLM,2026-07-28,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-21,XMR,2026-07-28,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-21,XRP,2026-07-28,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-22,BTC,2026-07-29,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-22,DOGE,2026-07-29,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-22,ETH,2026-07-29,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-22,SOL,2026-07-29,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-22,TRX,2026-07-29,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-22,XLM,2026-07-29,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-22,XMR,2026-07-29,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-22,XRP,2026-07-29,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-23,BTC,2026-07-30,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-23,DOGE,2026-07-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-23,ETH,2026-07-30,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-23,SOL,2026-07-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-23,TRX,2026-07-30,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-23,XLM,2026-07-30,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-23,XMR,2026-07-30,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-23,XRP,2026-07-30,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-24,BTC,2026-07-31,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-24,DOGE,2026-07-31,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-24,ETH,2026-07-31,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-24,SOL,2026-07-31,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-24,TRX,2026-07-31,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-24,XLM,2026-07-31,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-24,XMR,2026-07-31,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-24,XRP,2026-07-31,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-25,BTC,2026-08-01,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-25,DOGE,2026-08-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-25,ETH,2026-08-01,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-25,SOL,2026-08-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-25,TRX,2026-08-01,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-25,XLM,2026-08-01,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-25,XMR,2026-08-01,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-25,XRP,2026-08-01,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-26,BTC,2026-08-02,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-26,DOGE,2026-08-02,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-26,ETH,2026-08-02,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-26,SOL,2026-08-02,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-26,TRX,2026-08-02,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-26,XLM,2026-08-02,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-26,XMR,2026-08-02,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-26,XRP,2026-08-02,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-27,BTC,2026-08-03,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-27,DOGE,2026-08-03,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-27,ETH,2026-08-03,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-27,SOL,2026-08-03,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-27,TRX,2026-08-03,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-27,XLM,2026-08-03,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-27,XMR,2026-08-03,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-27,XRP,2026-08-03,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-28,BTC,2026-08-04,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-28,DOGE,2026-08-04,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-28,ETH,2026-08-04,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-28,SOL,2026-08-04,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-28,TRX,2026-08-04,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-28,XLM,2026-08-04,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-28,XMR,2026-08-04,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-28,XRP,2026-08-04,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-29,BTC,2026-08-05,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-29,DOGE,2026-08-05,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-29,ETH,2026-08-05,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-29,SOL,2026-08-05,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-29,TRX,2026-08-05,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-29,XLM,2026-08-05,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-29,XMR,2026-08-05,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-29,XRP,2026-08-05,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-30,BTC,2026-08-06,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-30,DOGE,2026-08-06,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-30,ETH,2026-08-06,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-30,SOL,2026-08-06,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-30,TRX,2026-08-06,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-30,XLM,2026-08-06,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-30,XMR,2026-08-06,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-30,XRP,2026-08-06,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-31,BTC,2026-08-07,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-31,DOGE,2026-08-07,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-31,ETH,2026-08-07,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-31,SOL,2026-08-07,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-31,TRX,2026-08-07,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-07-31,XLM,2026-08-07,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-07-31,XMR,2026-08-07,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-07-31,XRP,2026-08-07,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-01,BTC,2026-08-08,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-01,DOGE,2026-08-08,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-01,ETH,2026-08-08,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-01,SOL,2026-08-08,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-01,TRX,2026-08-08,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-01,XLM,2026-08-08,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-01,XMR,2026-08-08,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-01,XRP,2026-08-08,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-02,BTC,2026-08-09,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-02,DOGE,2026-08-09,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-02,ETH,2026-08-09,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-02,SOL,2026-08-09,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-02,TRX,2026-08-09,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-02,XLM,2026-08-09,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-02,XMR,2026-08-09,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-02,XRP,2026-08-09,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-03,BTC,2026-08-10,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-03,DOGE,2026-08-10,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-03,ETH,2026-08-10,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-03,SOL,2026-08-10,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-03,TRX,2026-08-10,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-03,XLM,2026-08-10,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-03,XMR,2026-08-10,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-03,XRP,2026-08-10,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-04,BTC,2026-08-11,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-04,DOGE,2026-08-11,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-04,ETH,2026-08-11,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-04,SOL,2026-08-11,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-04,TRX,2026-08-11,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-04,XLM,2026-08-11,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-04,XMR,2026-08-11,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-04,XRP,2026-08-11,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-05,BTC,2026-08-12,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-05,DOGE,2026-08-12,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-05,ETH,2026-08-12,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-05,SOL,2026-08-12,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-05,TRX,2026-08-12,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-05,XLM,2026-08-12,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-05,XMR,2026-08-12,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-05,XRP,2026-08-12,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-06,BTC,2026-08-13,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-06,DOGE,2026-08-13,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-06,ETH,2026-08-13,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-06,SOL,2026-08-13,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-06,TRX,2026-08-13,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-06,XLM,2026-08-13,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-06,XMR,2026-08-13,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-06,XRP,2026-08-13,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-07,BTC,2026-08-14,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-07,DOGE,2026-08-14,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-07,ETH,2026-08-14,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-07,SOL,2026-08-14,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-07,TRX,2026-08-14,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-07,XLM,2026-08-14,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-07,XMR,2026-08-14,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-07,XRP,2026-08-14,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-08,BTC,2026-08-15,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-08,DOGE,2026-08-15,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-08,ETH,2026-08-15,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-08,SOL,2026-08-15,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-08,TRX,2026-08-15,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-08,XLM,2026-08-15,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-08,XMR,2026-08-15,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-08,XRP,2026-08-15,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-09,BTC,2026-08-16,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-09,DOGE,2026-08-16,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-09,ETH,2026-08-16,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-09,SOL,2026-08-16,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-09,TRX,2026-08-16,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-09,XLM,2026-08-16,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-09,XMR,2026-08-16,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-09,XRP,2026-08-16,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-10,BTC,2026-08-17,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-10,DOGE,2026-08-17,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-10,ETH,2026-08-17,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-10,SOL,2026-08-17,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-10,TRX,2026-08-17,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-10,XLM,2026-08-17,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-10,XMR,2026-08-17,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-10,XRP,2026-08-17,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-11,BTC,2026-08-18,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-11,DOGE,2026-08-18,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-11,ETH,2026-08-18,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-11,SOL,2026-08-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-11,TRX,2026-08-18,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-11,XLM,2026-08-18,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-11,XMR,2026-08-18,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-11,XRP,2026-08-18,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-12,BTC,2026-08-19,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-12,DOGE,2026-08-19,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-12,ETH,2026-08-19,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-12,SOL,2026-08-19,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-12,TRX,2026-08-19,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-12,XLM,2026-08-19,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-12,XMR,2026-08-19,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-12,XRP,2026-08-19,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-13,BTC,2026-08-20,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-13,DOGE,2026-08-20,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-13,ETH,2026-08-20,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-13,SOL,2026-08-20,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-13,TRX,2026-08-20,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-13,XLM,2026-08-20,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-13,XMR,2026-08-20,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-13,XRP,2026-08-20,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-14,BTC,2026-08-21,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-14,DOGE,2026-08-21,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-14,ETH,2026-08-21,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-14,SOL,2026-08-21,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-14,TRX,2026-08-21,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-14,XLM,2026-08-21,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-14,XMR,2026-08-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-14,XRP,2026-08-21,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-15,BTC,2026-08-22,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-15,DOGE,2026-08-22,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-15,ETH,2026-08-22,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-15,SOL,2026-08-22,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-15,TRX,2026-08-22,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-15,XLM,2026-08-22,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-15,XMR,2026-08-22,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-15,XRP,2026-08-22,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-16,BTC,2026-08-23,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-16,DOGE,2026-08-23,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-16,ETH,2026-08-23,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-16,SOL,2026-08-23,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-16,TRX,2026-08-23,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-16,XLM,2026-08-23,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-16,XMR,2026-08-23,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-16,XRP,2026-08-23,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-17,BTC,2026-08-24,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-17,DOGE,2026-08-24,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-17,ETH,2026-08-24,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-17,SOL,2026-08-24,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-17,TRX,2026-08-24,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-17,XLM,2026-08-24,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-17,XMR,2026-08-24,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-17,XRP,2026-08-24,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-18,BTC,2026-08-25,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-18,DOGE,2026-08-25,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-18,ETH,2026-08-25,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-18,SOL,2026-08-25,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-18,TRX,2026-08-25,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-18,XLM,2026-08-25,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-18,XMR,2026-08-25,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-18,XRP,2026-08-25,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-08-19,BTC,2026-08-26,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-19,DOGE,2026-08-26,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-19,ETH,2026-08-26,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-19,SOL,2026-08-26,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-19,TRX,2026-08-26,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-19,XLM,2026-08-26,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-19,XMR,2026-08-26,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-19,XRP,2026-08-26,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-20,BTC,2026-08-27,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-20,DOGE,2026-08-27,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-20,ETH,2026-08-27,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-20,SOL,2026-08-27,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-20,TRX,2026-08-27,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-20,XLM,2026-08-27,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-20,XMR,2026-08-27,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-20,XRP,2026-08-27,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-21,BTC,2026-08-28,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-21,DOGE,2026-08-28,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-21,ETH,2026-08-28,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-21,SOL,2026-08-28,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-21,TRX,2026-08-28,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-21,XLM,2026-08-28,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-21,XMR,2026-08-28,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-21,XRP,2026-08-28,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-22,BTC,2026-08-29,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-22,DOGE,2026-08-29,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-22,ETH,2026-08-29,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-22,SOL,2026-08-29,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-22,TRX,2026-08-29,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-22,XLM,2026-08-29,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-22,XMR,2026-08-29,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-22,XRP,2026-08-29,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-23,BTC,2026-08-30,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-23,DOGE,2026-08-30,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-23,ETH,2026-08-30,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-23,SOL,2026-08-30,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-23,TRX,2026-08-30,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-23,XLM,2026-08-30,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-23,XMR,2026-08-30,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-23,XRP,2026-08-30,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-24,BTC,2026-08-31,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-24,DOGE,2026-08-31,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-24,ETH,2026-08-31,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-24,SOL,2026-08-31,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-24,TRX,2026-08-31,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-24,XLM,2026-08-31,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-24,XMR,2026-08-31,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-24,XRP,2026-08-31,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-25,BTC,2026-09-01,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-25,DOGE,2026-09-01,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-25,ETH,2026-09-01,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-25,SOL,2026-09-01,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-25,TRX,2026-09-01,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-25,XLM,2026-09-01,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-25,XMR,2026-09-01,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-25,XRP,2026-09-01,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-26,BTC,2026-09-02,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-26,DOGE,2026-09-02,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-26,ETH,2026-09-02,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-26,SOL,2026-09-02,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-26,TRX,2026-09-02,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-26,XLM,2026-09-02,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-26,XMR,2026-09-02,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-26,XRP,2026-09-02,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-27,BTC,2026-09-03,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-27,DOGE,2026-09-03,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-27,ETH,2026-09-03,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-27,SOL,2026-09-03,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-27,TRX,2026-09-03,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-27,XLM,2026-09-03,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-27,XMR,2026-09-03,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-27,XRP,2026-09-03,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-28,BTC,2026-09-04,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-28,DOGE,2026-09-04,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-28,ETH,2026-09-04,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-28,SOL,2026-09-04,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-28,TRX,2026-09-04,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-28,XLM,2026-09-04,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-28,XMR,2026-09-04,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-28,XRP,2026-09-04,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-29,BTC,2026-09-05,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-29,DOGE,2026-09-05,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-29,ETH,2026-09-05,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-29,SOL,2026-09-05,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-29,TRX,2026-09-05,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-29,XLM,2026-09-05,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-29,XMR,2026-09-05,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-29,XRP,2026-09-05,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-30,BTC,2026-09-06,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-30,DOGE,2026-09-06,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-30,ETH,2026-09-06,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-30,SOL,2026-09-06,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-30,TRX,2026-09-06,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-30,XLM,2026-09-06,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-30,XMR,2026-09-06,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-30,XRP,2026-09-06,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-31,BTC,2026-09-07,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-31,DOGE,2026-09-07,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-31,ETH,2026-09-07,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-31,SOL,2026-09-07,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-31,TRX,2026-09-07,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-08-31,XLM,2026-09-07,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-08-31,XMR,2026-09-07,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-08-31,XRP,2026-09-07,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-01,BTC,2026-09-08,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-01,DOGE,2026-09-08,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-01,ETH,2026-09-08,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-01,SOL,2026-09-08,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-01,TRX,2026-09-08,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-01,XLM,2026-09-08,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-01,XMR,2026-09-08,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-01,XRP,2026-09-08,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-02,BTC,2026-09-09,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-02,DOGE,2026-09-09,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-02,ETH,2026-09-09,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-02,SOL,2026-09-09,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-02,TRX,2026-09-09,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-02,XLM,2026-09-09,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-02,XMR,2026-09-09,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-02,XRP,2026-09-09,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-03,BTC,2026-09-10,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-03,DOGE,2026-09-10,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-03,ETH,2026-09-10,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-03,SOL,2026-09-10,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-03,TRX,2026-09-10,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-03,XLM,2026-09-10,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-03,XMR,2026-09-10,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-03,XRP,2026-09-10,Strong Uptrend,1,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-04,BTC,2026-09-11,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-04,DOGE,2026-09-11,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-04,ETH,2026-09-11,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-04,SOL,2026-09-11,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-04,TRX,2026-09-11,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-04,XLM,2026-09-11,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-04,XMR,2026-09-11,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-04,XRP,2026-09-11,Strong Uptrend,1,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-05,BTC,2026-09-12,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-05,DOGE,2026-09-12,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-05,ETH,2026-09-12,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-05,SOL,2026-09-12,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-05,TRX,2026-09-12,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-05,XLM,2026-09-12,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-05,XMR,2026-09-12,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-05,XRP,2026-09-12,Strong Uptrend,1,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-06,BTC,2026-09-13,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-06,DOGE,2026-09-13,Strong Uptrend,1,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-06,ETH,2026-09-13,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-06,SOL,2026-09-13,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-06,TRX,2026-09-13,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-06,XLM,2026-09-13,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-06,XMR,2026-09-13,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-06,XRP,2026-09-13,Strong Uptrend,1,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-07,BTC,2026-09-14,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-07,DOGE,2026-09-14,Strong Uptrend,1,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-07,ETH,2026-09-14,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-07,SOL,2026-09-14,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-07,TRX,2026-09-14,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-07,XLM,2026-09-14,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-07,XMR,2026-09-14,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-07,XRP,2026-09-14,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-08,BTC,2026-09-15,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-08,DOGE,2026-09-15,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-08,ETH,2026-09-15,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-08,SOL,2026-09-15,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-08,TRX,2026-09-15,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-08,XLM,2026-09-15,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-08,XMR,2026-09-15,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-08,XRP,2026-09-15,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-09,BTC,2026-09-16,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-09,DOGE,2026-09-16,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-09,ETH,2026-09-16,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-09,SOL,2026-09-16,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-09,TRX,2026-09-16,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-09,XLM,2026-09-16,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-09,XMR,2026-09-16,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-09,XRP,2026-09-16,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-10,BTC,2026-09-17,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-10,DOGE,2026-09-17,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-10,ETH,2026-09-17,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-10,SOL,2026-09-17,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-10,TRX,2026-09-17,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-10,XLM,2026-09-17,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-10,XMR,2026-09-17,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-10,XRP,2026-09-17,Downtrend,1,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-11,BTC,2026-09-18,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-11,DOGE,2026-09-18,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-11,ETH,2026-09-18,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-11,SOL,2026-09-18,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-11,TRX,2026-09-18,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-11,XLM,2026-09-18,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-11,XMR,2026-09-18,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-11,XRP,2026-09-18,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-12,BTC,2026-09-19,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-12,DOGE,2026-09-19,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-12,ETH,2026-09-19,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-12,SOL,2026-09-19,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-12,TRX,2026-09-19,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-12,XLM,2026-09-19,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-12,XMR,2026-09-19,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-12,XRP,2026-09-19,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-13,BTC,2026-09-20,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-13,DOGE,2026-09-20,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-13,ETH,2026-09-20,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-13,SOL,2026-09-20,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-13,TRX,2026-09-20,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-13,XLM,2026-09-20,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-13,XMR,2026-09-20,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-13,XRP,2026-09-20,Downtrend,2,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-14,BTC,2026-09-21,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-14,DOGE,2026-09-21,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-14,ETH,2026-09-21,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-14,SOL,2026-09-21,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-14,TRX,2026-09-21,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-14,XLM,2026-09-21,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-14,XMR,2026-09-21,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-14,XRP,2026-09-21,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-15,BTC,2026-09-22,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-15,DOGE,2026-09-22,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-15,ETH,2026-09-22,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-15,SOL,2026-09-22,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-15,TRX,2026-09-22,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-15,XLM,2026-09-22,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-15,XMR,2026-09-22,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-15,XRP,2026-09-22,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-16,BTC,2026-09-23,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-16,DOGE,2026-09-23,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-16,ETH,2026-09-23,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-16,SOL,2026-09-23,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-16,TRX,2026-09-23,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-16,XLM,2026-09-23,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-16,XMR,2026-09-23,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-16,XRP,2026-09-23,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-17,BTC,2026-09-24,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-17,DOGE,2026-09-24,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-17,ETH,2026-09-24,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-17,SOL,2026-09-24,Downtrend,4,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-17,TRX,2026-09-24,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-17,XLM,2026-09-24,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-17,XMR,2026-09-24,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-17,XRP,2026-09-24,Downtrend,3,1,Downtrend,1.0,0.0,1.0,0.0,0.0,0.0
+2026-09-18,BTC,2026-09-25,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-18,DOGE,2026-09-25,Sideways,4,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-18,ETH,2026-09-25,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-18,SOL,2026-09-25,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-18,TRX,2026-09-25,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-18,XLM,2026-09-25,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-18,XMR,2026-09-25,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-18,XRP,2026-09-25,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-19,BTC,2026-09-26,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-19,DOGE,2026-09-26,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-19,ETH,2026-09-26,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-19,SOL,2026-09-26,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-19,TRX,2026-09-26,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-19,XLM,2026-09-26,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-19,XMR,2026-09-26,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-19,XRP,2026-09-26,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-20,BTC,2026-09-27,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-20,DOGE,2026-09-27,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-20,ETH,2026-09-27,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-20,SOL,2026-09-27,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-20,TRX,2026-09-27,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-20,XLM,2026-09-27,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-20,XMR,2026-09-27,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-20,XRP,2026-09-27,Sideways,3,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-21,BTC,2026-09-28,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-21,DOGE,2026-09-28,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-21,ETH,2026-09-28,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-21,SOL,2026-09-28,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-21,TRX,2026-09-28,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-21,XLM,2026-09-28,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-21,XMR,2026-09-28,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-21,XRP,2026-09-28,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-22,BTC,2026-09-29,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-22,DOGE,2026-09-29,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-22,ETH,2026-09-29,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-22,SOL,2026-09-29,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-22,TRX,2026-09-29,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-22,XLM,2026-09-29,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-22,XMR,2026-09-29,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-22,XRP,2026-09-29,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-23,BTC,2026-09-30,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-23,DOGE,2026-09-30,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-23,ETH,2026-09-30,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-23,SOL,2026-09-30,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-23,TRX,2026-09-30,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-23,XLM,2026-09-30,Uptrend,4,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-23,XMR,2026-09-30,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-23,XRP,2026-09-30,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-24,BTC,2026-10-01,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-24,DOGE,2026-10-01,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-24,ETH,2026-10-01,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-24,SOL,2026-10-01,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-24,TRX,2026-10-01,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-24,XLM,2026-10-01,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-24,XMR,2026-10-01,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-24,XRP,2026-10-01,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-25,BTC,2026-10-02,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-25,DOGE,2026-10-02,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-25,ETH,2026-10-02,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-25,SOL,2026-10-02,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-25,TRX,2026-10-02,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-25,XLM,2026-10-02,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-25,XMR,2026-10-02,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-25,XRP,2026-10-02,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-26,BTC,2026-10-03,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-26,DOGE,2026-10-03,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-26,ETH,2026-10-03,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-26,SOL,2026-10-03,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-26,TRX,2026-10-03,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-26,XLM,2026-10-03,Strong Uptrend,4,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-26,XMR,2026-10-03,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-26,XRP,2026-10-03,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-27,BTC,2026-10-04,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-27,DOGE,2026-10-04,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-27,ETH,2026-10-04,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-27,SOL,2026-10-04,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-27,TRX,2026-10-04,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-27,XLM,2026-10-04,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-27,XMR,2026-10-04,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-27,XRP,2026-10-04,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-28,BTC,2026-10-05,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-28,DOGE,2026-10-05,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-28,ETH,2026-10-05,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-28,SOL,2026-10-05,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-28,TRX,2026-10-05,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-28,XLM,2026-10-05,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-28,XMR,2026-10-05,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-28,XRP,2026-10-05,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-29,BTC,2026-10-06,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-29,DOGE,2026-10-06,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-29,ETH,2026-10-06,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-29,SOL,2026-10-06,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-29,TRX,2026-10-06,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-29,XLM,2026-10-06,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-29,XMR,2026-10-06,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-29,XRP,2026-10-06,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-30,BTC,2026-10-07,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-30,DOGE,2026-10-07,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-30,ETH,2026-10-07,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-30,SOL,2026-10-07,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-30,TRX,2026-10-07,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-09-30,XLM,2026-10-07,Strong Uptrend,3,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-09-30,XMR,2026-10-07,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-09-30,XRP,2026-10-07,Uptrend,3,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-10-01,BTC,2026-10-08,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-10-01,DOGE,2026-10-08,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-10-01,ETH,2026-10-08,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-10-01,SOL,2026-10-08,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-10-01,TRX,2026-10-08,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-10-01,XLM,2026-10-08,Strong Uptrend,2,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-10-01,XMR,2026-10-08,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-10-01,XRP,2026-10-08,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-10-02,BTC,2026-10-09,Uptrend,2,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-10-02,DOGE,2026-10-09,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-10-02,ETH,2026-10-09,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-10-02,SOL,2026-10-09,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
+2026-10-02,TRX,2026-10-09,Sideways,2,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-10-02,XLM,2026-10-09,Strong Uptrend,1,4,Strong Uptrend,1.0,0.0,0.0,0.0,0.0,1.0
+2026-10-02,XMR,2026-10-09,Sideways,1,2,Sideways,1.0,0.0,0.0,1.0,0.0,0.0
+2026-10-02,XRP,2026-10-09,Uptrend,1,3,Uptrend,1.0,0.0,0.0,0.0,1.0,0.0
