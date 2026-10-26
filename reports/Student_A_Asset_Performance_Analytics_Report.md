@@ -304,14 +304,14 @@ To verify that the microservice architecture and data ingestion generalize beyon
 
 | Token | Asset Name | Live API Prediction Score | Prediction Date | Feature Provenance (`feature_sources`) | Verified HTTP Status |
 | :--- | :--- | :---: | :---: | :--- | :---: |
-| **BTC** | Bitcoin | **52.58** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
-| **ETH** | Ethereum | **45.71** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
-| **XRP** | Ripple | **43.98** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
-| **SOL** | Solana | **44.79** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
-| **DOGE** | Dogecoin | **40.68** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
-| **XMR** | Monero | **70.92** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
-| **XLM** | Stellar | **37.43** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
-| **TRX** | Tron | **53.95** | 2026-10-21 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **BTC** | Bitcoin | **52.60** | 2026-10-22 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **ETH** | Ethereum | **44.91** | 2026-10-22 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **XRP** | Ripple | **44.67** | 2026-10-22 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **SOL** | Solana | **44.56** | 2026-10-22 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **DOGE** | Dogecoin | **40.83** | 2026-10-22 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **XMR** | Monero | **70.66** | 2026-10-22 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **XLM** | Stellar | **36.96** | 2026-10-22 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
+| **TRX** | Tron | **53.57** | 2026-10-22 | `Return20: owned_student_a`, peers: `peer_student_b_api`, `peer_student_d_api` | **HTTP 200 (Live)** |
 
 *Audit Insight:* Live HTTP calls successfully fetch peer features across the network (`TrendStrength` from Student B and `RelativeVolume` from Student D over live REST contracts), while Student C's `Volatility20` gracefully falls back to local calculation as Student C was unallocated within Group 06. All eight tokens return HTTP 200 with non-trivial scores.
 

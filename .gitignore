@@ -48,6 +48,7 @@ htmlcov/
 # OS files
 .DS_Store
 Thumbs.db
+*.bak
 
 # Independent API Repository
 36120-26SP-AT3-Group06-StudentA-api/
