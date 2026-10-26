@@ -7,6 +7,7 @@ HD standard: Worked example, exploratory analysis with macro shift,
 stakeholder matrix, risk register, and APA academic references.
 """
 
+from pathlib import Path
 from docx import Document
 from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH
@@ -550,8 +551,9 @@ def create_report():
           "Tiakiwai, S. J., Hudson, M., & Carroll, S. R. (2020). The CARE Principles for Indigenous Data Governance. Research Data Alliance International Indigenous Data Sovereignty Interest Group.")
 
     # Save Word document
-    output_path = "/Users/aryan/AT3_AML/Student_A_Asset_Performance_Analytics_Report.docx"
-    doc.save(output_path)
+    root_dir = Path(__file__).resolve().parent.parent
+    output_path = root_dir / "Student_A_Asset_Performance_Analytics_Report.docx"
+    doc.save(str(output_path))
     print(f"Report successfully saved to: {output_path}")
 
 if __name__ == "__main__":
