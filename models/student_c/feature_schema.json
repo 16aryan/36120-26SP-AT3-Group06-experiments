@@ -1,0 +1,20 @@
+{
+  "features": [
+    "MA5",
+    "MA20",
+    "Return20"
+  ],
+  "dtype": "float64",
+  "order_required": true,
+  "units": {
+    "MA5": "USD",
+    "MA20": "USD",
+    "Return20": "fraction"
+  },
+  "feature_owners": {
+    "MA5": "Student B",
+    "MA20": "Student B",
+    "Return20": "Student A"
+  },
+  "missing_value": "NaN; native routing, outage behavior measured separately"
+}

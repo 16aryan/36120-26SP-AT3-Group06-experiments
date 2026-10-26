@@ -1,0 +1,16 @@
+{
+  "labels": [
+    "Strong Downtrend",
+    "Downtrend",
+    "Sideways",
+    "Uptrend",
+    "Strong Uptrend"
+  ],
+  "label_to_id": {
+    "Strong Downtrend": 0,
+    "Downtrend": 1,
+    "Sideways": 2,
+    "Uptrend": 3,
+    "Strong Uptrend": 4
+  }
+}
