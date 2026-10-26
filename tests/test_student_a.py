@@ -130,3 +130,94 @@ def test_xgboost_missing_value_tolerance():
         preds = model.predict(X_test)
         assert len(preds) == 10
         assert not np.isnan(preds).any()
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Additional tests: target alignment, no look-ahead leakage, metrics, outage masking, cleaning counts
+# ---------------------------------------------------------------------------------------------------------------
+from src.student_a.features import (  # noqa: E402
+    CORE_MODEL_FEATURES,
+    WINDOW,
+    build_panel_dataset,
+    get_clean_supervised_dataset,
+)
+from src.student_a.modeling import evaluate_regression, normalised_gain_importance  # noqa: E402
+
+
+def _ohlcv(days: int = 90, token: str = "BTC", seed: int = 3) -> pd.DataFrame:
+    rng = np.random.default_rng(seed)
+    close = 100 * np.exp(np.cumsum(rng.normal(0.001, 0.02, days)))
+    return pd.DataFrame(
+        {
+            "date": pd.date_range("2026-01-01", periods=days, tz="UTC"),
+            "open": close,
+            "high": close * 1.01,
+            "low": close * 0.99,
+            "close": close,
+            "volume": rng.uniform(900, 1100, days),
+            "token": token,
+        }
+    )
+
+
+def test_target_is_current_api_shifted_seven_days():
+    """The label at day t must equal the index observed at day t+7 (a genuine forecast, not a leak)."""
+    out = compute_token_features(_ohlcv()).reset_index(drop=True)
+    valid = out["target_api_t7"].notna()
+    shifted = out["CurrentAPI"].shift(-HORIZON)
+    pd.testing.assert_series_equal(out.loc[valid, "target_api_t7"], shifted[valid], check_names=False)
+    assert out["target_api_t7"].iloc[-HORIZON:].isna().all()  # the last 7 days have no label
+
+
+def test_features_at_day_t_ignore_future_prices():
+    """Shocking prices after day t must not change any model feature at or before day t."""
+    base = compute_token_features(_ohlcv())
+    shocked_input = _ohlcv()
+    shocked_input.loc[60:, "close"] *= 5
+    shocked = compute_token_features(shocked_input)
+    for feature in CORE_MODEL_FEATURES:
+        pd.testing.assert_series_equal(base[feature].iloc[:60], shocked[feature].iloc[:60])
+
+
+def test_clean_dataset_drops_warmup_and_unlabelled_rows_per_token():
+    raw = pd.concat([_ohlcv(90, "BTC", 1), _ohlcv(90, "ETH", 2)], ignore_index=True)
+    clean = get_clean_supervised_dataset(build_panel_dataset(raw))
+    per_token = clean.groupby("token").size()
+    assert (per_token == 90 - WINDOW - HORIZON).all()  # 63 labelled rows per coin
+    assert clean[CORE_MODEL_FEATURES + ["target_api_t7"]].notna().all().all()
+
+
+def test_evaluate_regression_matches_reference_metrics_and_clips():
+    y_true = np.array([20.0, 50.0, 70.0, 90.0])
+    y_pred = np.array([30.0, 40.0, 150.0, 60.0])  # 150 must be clipped to 100
+    metrics = evaluate_regression(y_true, y_pred)
+    clipped = np.clip(y_pred, 0, 100)
+    assert metrics["RMSE"] == pytest.approx(float(np.sqrt(np.mean((y_true - clipped) ** 2))), abs=1e-4)
+    assert metrics["MAE"] == pytest.approx(float(np.mean(np.abs(y_true - clipped))), abs=1e-4)
+    assert metrics["Recall_High"] == pytest.approx(0.5)  # 70 caught, 90 missed (predicted 60)
+
+
+def test_recall_is_one_when_no_high_performers_exist():
+    assert evaluate_regression(np.array([10.0, 20.0]), np.array([15.0, 25.0]))["Recall_High"] == 1.0
+
+
+def test_normalised_importance_sums_to_one_and_covers_all_features():
+    rng = np.random.default_rng(0)
+    X = pd.DataFrame(rng.normal(size=(200, 4)), columns=CORE_MODEL_FEATURES)
+    y = 40 + 10 * X["Return20"] + 5 * X["TrendStrength"] + rng.normal(size=200)
+    model = fit_xgboost(X, y, params={"n_estimators": 30, "max_depth": 2})
+    importance = normalised_gain_importance(model, CORE_MODEL_FEATURES)
+    assert set(importance) == set(CORE_MODEL_FEATURES)
+    assert sum(importance.values()) == pytest.approx(1.0, abs=0.01)
+    assert importance["Return20"] > importance["Volatility20"]
+
+
+def test_outage_simulation_masks_only_peer_columns_and_rejects_unknown_scenarios():
+    frame = compute_token_features(_ohlcv()).dropna(subset=CORE_MODEL_FEATURES)
+    out = simulate_outage_data(frame, "student_b_down")
+    assert out["TrendStrength"].isna().all()
+    pd.testing.assert_series_equal(out["Return20"], frame["Return20"])
+    pd.testing.assert_series_equal(out["RelativeVolume"], frame["RelativeVolume"])
+    assert not frame["TrendStrength"].isna().any()  # the input frame is not modified
+    with pytest.raises(ValueError, match="Unknown outage scenario"):
+        simulate_outage_data(frame, "student_z_down")

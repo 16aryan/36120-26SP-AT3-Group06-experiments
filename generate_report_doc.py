@@ -474,21 +474,21 @@ def create_report():
     doc.add_paragraph().paragraph_format.space_after = Pt(6)
 
     add_h3("Multi-Asset Live Operational Verification Table")
-    add_p("Live HTTP calls to the deployed /predict endpoint across all eight cryptocurrencies returned HTTP 200 with valid, non-trivial scores and identical live Kraken candle dates (2026-10-21). Provenance logging verified that owned features were tagged owned_student_a, while peer features TrendStrength and RelativeVolume were resolved via live HTTP calls to peer microservices (peer_student_b_api and peer_student_d_api). Student C's Volatility20 utilized the resilient fallback_local_calculation because Student C was unallocated within Group 06:")
+    add_p("Live HTTP calls to the deployed /predict endpoint across all eight cryptocurrencies returned HTTP 200 with valid, non-trivial scores and identical live Kraken candle dates (2026-10-22). Provenance logging verified that owned features were tagged owned_student_a, while peer features TrendStrength and RelativeVolume were resolved via live HTTP calls to peer microservices (peer_student_b_api and peer_student_d_api). Student C's Volatility20 utilized the resilient fallback_local_calculation because Student C was unallocated within Group 06:")
     table_live = doc.add_table(rows=1, cols=6)
     format_table(
         table_live,
         [1.0, 1.3, 1.1, 1.1, 1.8, 1.2],
         ["Token", "Asset Name", "Live Score", "Date", "Feature Provenance", "HTTP Status"],
         [
-            ["BTC", "Bitcoin", "52.58", "2026-10-21", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"],
-            ["ETH", "Ethereum", "45.71", "2026-10-21", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"],
-            ["XRP", "Ripple", "43.98", "2026-10-21", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"],
-            ["SOL", "Solana", "44.79", "2026-10-21", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"],
-            ["DOGE", "Dogecoin", "40.68", "2026-10-21", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"],
-            ["XMR", "Monero", "70.92", "2026-10-21", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"],
-            ["XLM", "Stellar", "37.43", "2026-10-21", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"],
-            ["TRX", "Tron", "53.95", "2026-10-21", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"]
+            ["BTC", "Bitcoin", "52.60", "2026-10-22", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"],
+            ["ETH", "Ethereum", "44.91", "2026-10-22", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"],
+            ["XRP", "Ripple", "44.67", "2026-10-22", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"],
+            ["SOL", "Solana", "44.56", "2026-10-22", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"],
+            ["DOGE", "Dogecoin", "40.83", "2026-10-22", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"],
+            ["XMR", "Monero", "70.66", "2026-10-22", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"],
+            ["XLM", "Stellar", "36.96", "2026-10-22", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"],
+            ["TRX", "Tron", "53.57", "2026-10-22", "B & D live peer APIs; C fallback", "HTTP 200 (Live)"]
         ]
     )
 
