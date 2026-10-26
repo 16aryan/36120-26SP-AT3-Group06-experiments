@@ -19,25 +19,48 @@ import pandas as pd
 from sklearn.linear_model import Ridge
 from sklearn.metrics import mean_squared_error
 
-from .data import audit_ohlcv, load_raw_data
-from .features import (
-    ALL_CANDIDATE_FEATURES,
-    CORE_MODEL_FEATURES,
-    HORIZON,
-    STUDENT_A_OWNED_FEATURES,
-    build_panel_dataset,
-    get_clean_supervised_dataset,
-)
-from .modeling import (
-    PEER_OUTAGES,
-    SEARCH_SPACE,
-    SEED,
-    date_split,
-    evaluate_regression,
-    fit_xgboost,
-    normalised_gain_importance,
-    simulate_outage_data,
-)
+if __package__ is None or __package__ == "":
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+    from src.student_a.data import audit_ohlcv, load_raw_data
+    from src.student_a.features import (
+        ALL_CANDIDATE_FEATURES,
+        CORE_MODEL_FEATURES,
+        HORIZON,
+        STUDENT_A_OWNED_FEATURES,
+        build_panel_dataset,
+        get_clean_supervised_dataset,
+    )
+    from src.student_a.modeling import (
+        PEER_OUTAGES,
+        SEARCH_SPACE,
+        SEED,
+        date_split,
+        evaluate_regression,
+        fit_xgboost,
+        normalised_gain_importance,
+        simulate_outage_data,
+    )
+else:
+    from .data import audit_ohlcv, load_raw_data
+    from .features import (
+        ALL_CANDIDATE_FEATURES,
+        CORE_MODEL_FEATURES,
+        HORIZON,
+        STUDENT_A_OWNED_FEATURES,
+        build_panel_dataset,
+        get_clean_supervised_dataset,
+    )
+    from .modeling import (
+        PEER_OUTAGES,
+        SEARCH_SPACE,
+        SEED,
+        date_split,
+        evaluate_regression,
+        fit_xgboost,
+        normalised_gain_importance,
+        simulate_outage_data,
+    )
 
 # Suppress Optuna info logs
 optuna.logging.set_verbosity(optuna.logging.WARNING)
