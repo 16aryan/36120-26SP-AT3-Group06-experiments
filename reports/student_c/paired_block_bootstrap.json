@@ -1,0 +1,8 @@
+{
+  "metric": "model minus persistence macro_f1",
+  "block_days": 14,
+  "replicates": 500,
+  "ci_low": -0.09565552781796852,
+  "ci_high": -0.03796948816826209,
+  "interpretation": "Descriptive 95% percentile interval; not an IID significance test"
+}

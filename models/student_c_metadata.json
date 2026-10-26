@@ -1,0 +1,136 @@
+{
+  "student": {
+    "name": "Malhar Bhavik Brahmbhatt",
+    "id": "26150110",
+    "group": "06"
+  },
+  "target": "Trend Category at t+7",
+  "target_formula": "0.7*(MA5/MA20-1)+0.3*Return20 at target_date",
+  "class_intervals": [
+    "score < -0.10",
+    "-0.10 <= score < -0.02",
+    "-0.02 <= score <= 0.02",
+    "0.02 < score <= 0.10",
+    "score > 0.10"
+  ],
+  "forecast_horizon": 7,
+  "algorithm": "XGBoost Classifier",
+  "objective": "multi:softprob",
+  "features": [
+    "MA5",
+    "MA20",
+    "Return20"
+  ],
+  "owned_features": [
+    "Volatility20",
+    "MaxPrice20",
+    "MaxDrawdown",
+    "GR"
+  ],
+  "labels": [
+    "Strong Downtrend",
+    "Downtrend",
+    "Sideways",
+    "Uptrend",
+    "Strong Uptrend"
+  ],
+  "label_to_id": {
+    "Strong Downtrend": 0,
+    "Downtrend": 1,
+    "Sideways": 2,
+    "Uptrend": 3,
+    "Strong Uptrend": 4
+  },
+  "feature_importance": {
+    "MA5": 0.09241820765946561,
+    "MA20": 0.0881891983849852,
+    "Return20": 0.8193925939555492
+  },
+  "feature_importance_type": "normalized average split gain; correlated MA5/MA20 can share importance",
+  "selection": {
+    "selected": "XGBoost Optuna",
+    "criterion": "highest validation macro_f1 among prescribed XGBoost candidates; ties prefer default",
+    "selected_params": {
+      "n_estimators": 350,
+      "max_depth": 2,
+      "learning_rate": 0.021983555794639977,
+      "min_child_weight": 4.511930698826521,
+      "subsample": 0.8843065646930582,
+      "colsample_bytree": 0.9397176176773707,
+      "reg_alpha": 0.013609009796586833,
+      "reg_lambda": 18.60340708038033
+    },
+    "optuna_best_params": {
+      "n_estimators": 350,
+      "max_depth": 2,
+      "learning_rate": 0.021983555794639977,
+      "min_child_weight": 4.511930698826521,
+      "subsample": 0.8843065646930582,
+      "colsample_bytree": 0.9397176176773707,
+      "reg_alpha": 0.013609009796586833,
+      "reg_lambda": 18.60340708038033
+    },
+    "best_cv_macro_f1": 0.35660952198932944,
+    "n_trials": 30,
+    "seed": 42,
+    "search_space": {
+      "n_estimators": "int 100..500, step 50; ensemble capacity",
+      "max_depth": "int 2..6; restrict regime-specific overfitting",
+      "learning_rate": "float 0.01..0.20, log; boosting shrinkage",
+      "min_child_weight": "float 1..20, log; minimum leaf Hessian mass",
+      "subsample": "float 0.6..1.0; stochastic row sampling",
+      "colsample_bytree": "float 0.7..1.0; retain at least two of three predictors per tree",
+      "reg_alpha": "float 1e-4..10, log; L1 regularization",
+      "reg_lambda": "float 1e-3..20, log; L2 regularization"
+    }
+  },
+  "test_metrics": {
+    "macro_f1": 0.38722740858189103,
+    "balanced_accuracy": 0.4139058968400445,
+    "accuracy": 0.4193097014925373,
+    "log_loss": 1.330447934973143,
+    "multiclass_brier": 0.6924729799603571
+  },
+  "confidence": {
+    "test_ece_10_bins": 0.04742810256476721,
+    "validation_ece_10_bins": 0.04694927245779483,
+    "test_mean_confidence": 0.37193158854781694,
+    "test_accuracy": 0.4193097014925373,
+    "calibrated": false,
+    "method": "Raw predicted-class probability; fixed-width top-label reliability bins. No post-hoc calibration or threshold changes.",
+    "limitation": "Overlapping targets and co-moving tokens make row-level IID confidence intervals inappropriate; bin counts are descriptive."
+  },
+  "training": {
+    "source": "course-provided CoinMarketCap history; no Kraken test rows in fit",
+    "rows": 28541,
+    "origin_start": "2014-12-17",
+    "origin_end": "2025-12-24",
+    "last_label_date": "2025-12-31"
+  },
+  "test": {
+    "source": "committed Kraken public API snapshot",
+    "rows": 2144,
+    "origin_start": "2026-01-08",
+    "origin_end": "2026-10-02"
+  },
+  "source_hashes_file": "student_c/training_sources.json (relative to models directory)",
+  "data_assumptions": {
+    "GR_window": "20 trailing days; unspecified in brief",
+    "volatility_ddof": 1,
+    "as_of": "after UTC daily candle closes; no unfinished candles"
+  },
+  "production_requirement": "Future service must retrieve fresh public API data and peer features; no API implemented in Stage 2",
+  "library_versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.3.0",
+    "optuna": "4.9.0",
+    "joblib": "1.5.3",
+    "python": "3.12.14"
+  },
+  "required_python": "3.12.13",
+  "runtime_deviation": "Experiment executed on available Python 3.12.14, not exact 3.12.13",
+  "model_sha256": "69270e23a67d0c963cc308d5622f59f63ca24aaebe06baf15f25cc216dc936f5",
+  "test_rows_used_for_training_or_selection": false
+}

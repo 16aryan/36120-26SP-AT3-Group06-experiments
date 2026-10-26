@@ -1,0 +1,13 @@
+reports/student_c/notebook-execution-console.txt
+reports/student_c/reconciliation-test-results.xml
+reports/student_c/reconciliation_changed_files.csv
+reports/student_c/reconciliation_python_environment.json
+reports/student_c/stage1-default-encoding-test-results.xml
+reports/student_c/stage1-test-results.xml
+reports/student_c/stage2-aborted-environment-console.txt
+reports/student_c/stage2-test-results.xml
+reports/student_c/stage2-training-console.txt
+reports/student_c/stage2_file_inventory.csv
+reports/student_c/stage5a-tests-final.xml
+reports/student_c/stage5a-tests-initial.xml
+reports/student_c/validation_environment.txt

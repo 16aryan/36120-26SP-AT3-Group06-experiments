@@ -1,0 +1,67 @@
+{
+  "status": "proposal only; no API/frontend implementation",
+  "availability_states": {
+    "all_available": {
+      "quality_status": "available_inputs",
+      "degraded": false,
+      "missing_features": []
+    },
+    "student_a_down": {
+      "quality_status": "degraded_missing_student_a",
+      "degraded": true,
+      "missing_features": [
+        "Return20"
+      ]
+    },
+    "student_b_down": {
+      "quality_status": "degraded_missing_student_b",
+      "degraded": true,
+      "missing_features": [
+        "MA5",
+        "MA20"
+      ]
+    },
+    "both_down": {
+      "quality_status": "degraded_no_model_inputs",
+      "degraded": true,
+      "missing_features": [
+        "MA5",
+        "MA20",
+        "Return20"
+      ]
+    }
+  },
+  "recommended_response_fields": [
+    "degraded",
+    "quality_status",
+    "missing_features",
+    "feature_sources",
+    "peer_status",
+    "as_of_date",
+    "forecast_horizon",
+    "prediction_date",
+    "confidence",
+    "confidence_calibrated",
+    "warning",
+    "prediction_basis"
+  ],
+  "representation": {
+    "transport": "Missing owned/peer feature values are JSON null, not nonstandard NaN/Infinity.",
+    "model": "Convert unavailable, invalid or stale values to numpy.nan in an ordered float matrix [MA5,MA20,Return20].",
+    "forbidden": "Do not replace missing prices/returns with 0, means, invented values, unrelated dates, another token, or a fabricated current trend."
+  },
+  "operational_handling": [
+    "Attempt required Student A/B feature APIs with timeouts and validate token, currency/units, finite values and matching closed-candle as-of dates.",
+    "Continue numerical classification using available inputs/NaNs where the brief requires it, but always distinguish degraded outputs from normal forecasts.",
+    "If no predictors are available, identify the output as a featureless native-routing result; do not imply asset-specific analysis.",
+    "Preserve raw predicted-class probability; mark confidence_calibrated=false. Never cap or inflate it to disguise unreliability.",
+    "If observed trend cannot be computed from valid available indicators, return/display unknown rather than substituting the t+7 forecast or Sideways.",
+    "Do not silently drop MA5/MA20 permanently because one outage diagnostic improved pooled accuracy; macro-F1 was worse and the required schema stays fixed."
+  ],
+  "warnings": {
+    "student_a_down": "Student A is unavailable: Return20 is missing. This degraded forecast has not demonstrated reliable fallback performance; its confidence is uncalibrated.",
+    "student_b_down": "Student B is unavailable: moving averages are missing. Interpret this forecast as degraded, with uncalibrated confidence.",
+    "both_down": "No required model predictors are available. The returned model output is not asset-specific and must not be presented as a normal forecast."
+  },
+  "decision_needed_before_stage3": "Agree how prominently to label or suppress actionable use of degraded predictions while satisfying the brief requirement to continue operating. No model retraining or confidence threshold tuning was performed."
+}

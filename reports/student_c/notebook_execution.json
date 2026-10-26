@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "execution_runtime": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "mode": "clean-kernel artifact replay",
+  "protected_cells": 34,
+  "training_repeated": false,
+  "executed_code_cells": 92,
+  "stored_error_outputs": 0,
+  "elapsed_seconds": 8.42200000000048
+}

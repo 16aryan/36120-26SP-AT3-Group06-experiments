@@ -1,0 +1,42 @@
+{
+  "mode": "verification only; fit and optimization methods guarded against execution",
+  "counts": {
+    "provided_observed_token_days": 28784,
+    "provided_calendar_rows": 29116,
+    "inserted_calendar_rows": 332,
+    "rows_missing_required_predictors": 512,
+    "rows_missing_future_label": 512,
+    "rows_missing_both": 449,
+    "excluded_calendar_rows_union": 575,
+    "provided_supervised_rows": 28541,
+    "train": 23653,
+    "validation": 4832,
+    "restored_embargo": 56,
+    "final_refit": 28541,
+    "kraken_observed": 5760,
+    "kraken_supervised": 5544,
+    "kraken_test": 2144,
+    "restored_origin_start": "2024-04-23",
+    "restored_origin_end": "2024-04-29",
+    "final_fit_position_first": 0,
+    "final_fit_position_last": 28540
+  },
+  "final_fit_manifest_sha256": "5c0f4036ead479f1f4fe23d79e53605a25cc6049cbacca3cd999cb0d86002f67",
+  "fit_predictor_matrix_sha256": "3081be4bfe738f0fc33433a1df4c5576d2c44d47c88a7e7c25829bbdebab9e39",
+  "fit_labels_sha256": "e97081fd472879aa84b0b52909c4aa3edd15851eb06995991589d9881777d412",
+  "model_sha256": "69270e23a67d0c963cc308d5622f59f63ca24aaebe06baf15f25cc216dc936f5",
+  "model_unchanged": true,
+  "recorded_probability_max_absolute_delta": 9.71445146547012e-17,
+  "recomputed_test_metrics": {
+    "macro_f1": 0.38722740858189103,
+    "balanced_accuracy": 0.4139058968400445,
+    "accuracy": 0.4193097014925373,
+    "log_loss": 1.330447934973143,
+    "multiclass_brier": 0.6924729799603571
+  },
+  "test_keys_in_final_fit": 0,
+  "last_fit_label_date": "2025-12-31",
+  "first_test_origin_date": "2026-01-08",
+  "fit_lineage_evidence_limit": "Exact fit indices reconstructed from hashed inputs and the recorded pipeline filter. The original run did not persist a fit-row manifest, and native XGBoost JSON does not store row identities; no retrospective assertion of an embedded index audit trail is made.",
+  "test_label_access": "Test labels were inspected for the explicitly requested preflight class-coverage audit and for scoring; they were not inputs to fitting, the Optuna objective, or validation candidate ranking."
+}

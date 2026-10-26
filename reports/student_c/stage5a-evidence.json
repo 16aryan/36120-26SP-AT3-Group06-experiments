@@ -1,0 +1,37 @@
+{
+  "mode": "frozen-model verification; fitting and optimisation forbidden",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "model_sha256": "69270e23a67d0c963cc308d5622f59f63ca24aaebe06baf15f25cc216dc936f5",
+  "source_files_verified": 87,
+  "split_rows": {
+    "train": 23653,
+    "val": 4832,
+    "test": 2144
+  },
+  "final_fit_rows": 28541,
+  "test_keys_in_fit": 0,
+  "purged_cv_folds": 5,
+  "complete_optuna_trials": 30,
+  "selected_metrics": {
+    "macro_f1": 0.38722740858189103,
+    "balanced_accuracy": 0.4139058968400445,
+    "accuracy": 0.4193097014925373,
+    "log_loss": 1.330447934973143,
+    "multiclass_brier": 0.6924729799603571
+  },
+  "persistence_macro_f1": 0.4546233760145896,
+  "template_cells": 162,
+  "protected_cells": 34,
+  "original_template_available": true,
+  "notebook_stored_error_outputs": 0,
+  "notebook_execution": {
+    "success": true,
+    "execution_runtime": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "mode": "clean-kernel artifact replay",
+    "protected_cells": 34,
+    "training_repeated": false,
+    "executed_code_cells": 92,
+    "stored_error_outputs": 0,
+    "elapsed_seconds": 8.42200000000048
+  }
+}
